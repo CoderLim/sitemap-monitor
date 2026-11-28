@@ -1,8 +1,14 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-11-27T23:56:33.943562+00:00",
+  "fetched_at": "2026-11-28T22:25:00.478131+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/moncloas-fighter",
+      "keywords": [
+        "moncloas fighter"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/road-brawl",
       "keywords": [
@@ -793,12 +799,6 @@
       "url": "https://www.miniplay.com/game/drive-for-speed-simulator",
       "keywords": [
         "drive for speed simulator"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/moncloas-fighter",
-      "keywords": [
-        "moncloas fighter"
       ]
     },
     {

@@ -1,57 +1,84 @@
 {
   "status": "completed",
-  "started_at": "2026-11-27T23:56:33.941287+00:00",
-  "finished_at": "2026-11-27T23:56:40.991499+00:00",
+  "started_at": "2026-11-28T22:25:00.475183+00:00",
+  "finished_at": "2026-11-28T22:25:11.059465+00:00",
   "exit_code": 0,
   "message": "Monitor run finished",
   "site_results": [
     {
       "site_id": "poki",
       "is_baseline": false,
-      "new_url_count": 0,
-      "new_keyword_count": 0,
-      "new_keywords": [],
+      "new_url_count": 2,
+      "new_keyword_count": 2,
+      "new_keywords": [
+        "ramp car chase",
+        "snake 2048"
+      ],
       "error": null
     },
     {
       "site_id": "crazygames",
       "is_baseline": false,
-      "new_url_count": 12,
-      "new_keyword_count": 11,
+      "new_url_count": 14,
+      "new_keyword_count": 12,
       "new_keywords": [
-        "state connect",
-        "animal warfare",
-        "king and socery",
-        "penalty clash mdg",
-        "army battalion zombie defense fao",
-        "city tycoon 2 0",
-        "stick arsenal qqq",
-        "keycap cats",
-        "nail art asmr manicure salon",
-        "dig to china vny",
-        "mechamagnet io jby"
+        "truck wars build and battle",
+        "hiddenobject investigative reporter",
+        "dino frenzy",
+        "dirty planet drv",
+        "boom arena lmj",
+        "snowed inc",
+        "artemis space rocket",
+        "toy drift rc car racing",
+        "dude vs winter",
+        "nova town",
+        "pet lab lsm",
+        "fleece factory"
       ],
       "error": null
     },
     {
       "site_id": "gamepix",
       "is_baseline": false,
-      "new_url_count": 1,
-      "new_keyword_count": 1,
+      "new_url_count": 20,
+      "new_keyword_count": 20,
       "new_keywords": [
-        "planet bloom"
+        "pix grow",
+        "balloon weave",
+        "zoober",
+        "tap to the core",
+        "digdrop",
+        "math face arithmetic shooter",
+        "pocket strike bowling",
+        "cleaning games house designer",
+        "boba tea maker diy",
+        "wall wars",
+        "turret train",
+        "maze dash",
+        "nutty rush",
+        "water park simulator",
+        "67 blocks",
+        "the cat in yellow",
+        "apex moto",
+        "zupi season 1",
+        "jellyman flow",
+        "hyperfoot football manager"
       ],
       "error": null
     },
     {
       "site_id": "lagged",
       "is_baseline": false,
-      "new_url_count": 3,
-      "new_keyword_count": 3,
+      "new_url_count": 7,
+      "new_keyword_count": 7,
       "new_keywords": [
-        "army evolution merge tactics",
-        "bullseye idle",
-        "mine way"
+        "beast balls",
+        "nitro burnout",
+        "jelly drop merge sell",
+        "last chair",
+        "railroad magnate",
+        "bloomtrail",
+        "the keyway escape puzzle"
       ],
       "error": null
     },
@@ -74,24 +101,22 @@
     {
       "site_id": "miniplay",
       "is_baseline": false,
-      "new_url_count": 3,
-      "new_keyword_count": 3,
-      "new_keywords": [
-        "cartoon network vs nickelodeon",
-        "idle fantasy",
-        "capy cafe"
-      ],
+      "new_url_count": 0,
+      "new_keyword_count": 0,
+      "new_keywords": [],
       "error": null
     },
     {
       "site_id": "playhop",
       "is_baseline": false,
-      "new_url_count": 4,
-      "new_keyword_count": 3,
+      "new_url_count": 5,
+      "new_keyword_count": 5,
       "new_keywords": [
-        "1 grass cutting become stronger",
-        "whoosh out",
-        "heroes and puzzles match3 rpg"
+        "petal puzzle",
+        "super car parking master",
+        "galaxy strike alien assault",
+        "ambulance rescue parking simulator",
+        "third front"
       ],
       "error": null
     }

@@ -1,0 +1,45 @@
+{
+  "site_id": "playhop",
+  "date": "2026-11-28",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/petal-puzzle-502719",
+      "keywords": [
+        "petal puzzle"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/super-car-parking-master-503147",
+      "keywords": [
+        "super car parking master"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/galaxy-strike-alien-assault-503150",
+      "keywords": [
+        "galaxy strike alien assault"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/ambulance-rescue-parking-simulator-505822",
+      "keywords": [
+        "ambulance rescue parking simulator"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/third-front-649712",
+      "keywords": [
+        "third front"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "petal puzzle",
+    "super car parking master",
+    "galaxy strike alien assault",
+    "ambulance rescue parking simulator",
+    "third front"
+  ]
+}

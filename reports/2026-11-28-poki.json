@@ -1,0 +1,24 @@
+{
+  "site_id": "poki",
+  "date": "2026-11-28",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://poki.com/en/g/ramp-car-chase",
+      "keywords": [
+        "ramp car chase"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/snake-2048",
+      "keywords": [
+        "snake 2048"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "ramp car chase",
+    "snake 2048"
+  ]
+}

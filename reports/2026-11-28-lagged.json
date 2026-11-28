@@ -1,0 +1,59 @@
+{
+  "site_id": "lagged",
+  "date": "2026-11-28",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/beast-balls",
+      "keywords": [
+        "beast balls"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/nitro-burnout",
+      "keywords": [
+        "nitro burnout"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/jelly-drop-merge--sell",
+      "keywords": [
+        "jelly drop merge sell"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/last-chair",
+      "keywords": [
+        "last chair"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/railroad-magnate",
+      "keywords": [
+        "railroad magnate"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/bloomtrail",
+      "keywords": [
+        "bloomtrail"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/the-keyway-escape-puzzle",
+      "keywords": [
+        "the keyway escape puzzle"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "beast balls",
+    "nitro burnout",
+    "jelly drop merge sell",
+    "last chair",
+    "railroad magnate",
+    "bloomtrail",
+    "the keyway escape puzzle"
+  ]
+}
