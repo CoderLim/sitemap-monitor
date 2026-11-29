@@ -1,0 +1,38 @@
+{
+  "site_id": "lagged",
+  "date": "2026-11-29",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/speed-chaos-crazy-race",
+      "keywords": [
+        "speed chaos crazy race"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/cheat-and-dont-get-caught",
+      "keywords": [
+        "cheat and dont get caught"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/claw-master",
+      "keywords": [
+        "claw master"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/desert-gunship",
+      "keywords": [
+        "desert gunship"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "speed chaos crazy race",
+    "cheat and dont get caught",
+    "claw master",
+    "desert gunship"
+  ]
+}

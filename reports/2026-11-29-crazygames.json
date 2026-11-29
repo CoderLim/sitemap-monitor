@@ -1,0 +1,80 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-11-29",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/voxplode-destruction-sim",
+      "keywords": [
+        "voxplode destruction sim"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/bolt-bounty",
+      "keywords": [
+        "bolt bounty"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/dragon-fighters-arena",
+      "keywords": [
+        "dragon fighters arena"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/leaf-cleanup-simulator",
+      "keywords": [
+        "leaf cleanup simulator"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/deep-digger-bac",
+      "keywords": [
+        "deep digger bac"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/ragdoll-overdrive-jpt",
+      "keywords": [
+        "ragdoll overdrive jpt"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/siege-steel",
+      "keywords": [
+        "siege steel"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/one-bullet-mvg",
+      "keywords": [
+        "one bullet mvg"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/kaiju-grow",
+      "keywords": [
+        "kaiju grow"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/orc-chase-whj",
+      "keywords": [
+        "orc chase whj"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "voxplode destruction sim",
+    "bolt bounty",
+    "dragon fighters arena",
+    "leaf cleanup simulator",
+    "deep digger bac",
+    "ragdoll overdrive jpt",
+    "siege steel",
+    "one bullet mvg",
+    "kaiju grow",
+    "orc chase whj"
+  ]
+}
