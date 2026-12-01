@@ -1,0 +1,38 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-01",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/laser-aim-zombie-showdown-505088",
+      "keywords": [
+        "laser aim zombie showdown"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/domino-vibe-555246",
+      "keywords": [
+        "domino vibe"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/spinner-arena-620717",
+      "keywords": [
+        "spinner arena"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/tile-match-mania-635470",
+      "keywords": [
+        "tile match mania"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "laser aim zombie showdown",
+    "domino vibe",
+    "spinner arena",
+    "tile match mania"
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-01",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/emergency-dispatcher-911",
+      "keywords": [
+        "emergency dispatcher 911"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zombie-mission-11",
+      "keywords": [
+        "zombie mission 11"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stacktris-2048",
+      "keywords": [
+        "stacktris 2048"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hunting-simulator",
+      "keywords": [
+        "hunting simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/math-face-arithmetic-shooter",
+      "keywords": [
+        "math face arithmetic shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blend-fruits",
+      "keywords": [
+        "blend fruits"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/resize-mahjong",
+      "keywords": [
+        "resize mahjong"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/suitcase-snap",
+      "keywords": [
+        "suitcase snap"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sand-block-puzzle",
+      "keywords": [
+        "sand block puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/garden-master",
+      "keywords": [
+        "garden master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/motorbike-clicker",
+      "keywords": [
+        "motorbike clicker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bottle-flip",
+      "keywords": [
+        "bottle flip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gobble-hole-toy-town",
+      "keywords": [
+        "gobble hole toy town"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-airport-simulator",
+      "keywords": [
+        "tiny airport simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/solo-survivor",
+      "keywords": [
+        "solo survivor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stop-the-tsunami",
+      "keywords": [
+        "stop the tsunami"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-strike-bowling",
+      "keywords": [
+        "pocket strike bowling"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tap-to-the-core",
+      "keywords": [
+        "tap to the core"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/don-t-touch-the-water",
+      "keywords": [
+        "don t touch the water"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rombo",
+      "keywords": [
+        "rombo"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-isekai-world",
+      "keywords": [
+        "the isekai world"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bmx-backflip",
+      "keywords": [
+        "bmx backflip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puzzle-math",
+      "keywords": [
+        "puzzle math"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbit-space",
+      "keywords": [
+        "orbit space"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/elemental-archers",
+      "keywords": [
+        "elemental archers"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stylish-nail-art",
+      "keywords": [
+        "stylish nail art"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/brick-balls-bounce",
+      "keywords": [
+        "brick balls bounce"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/don-t-trust-the-child",
+      "keywords": [
+        "don t trust the child"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/taxi-brainrot",
+      "keywords": [
+        "taxi brainrot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parcel-panic",
+      "keywords": [
+        "parcel panic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chaos-zone-space-shooter",
+      "keywords": [
+        "chaos zone space shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merge-dock",
+      "keywords": [
+        "merge dock"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tasty-triple-challenge",
+      "keywords": [
+        "tasty triple challenge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pitchbound",
+      "keywords": [
+        "pitchbound"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stiky-2",
+      "keywords": [
+        "stiky 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/4x4-fury-offroad-jeep",
+      "keywords": [
+        "4x4 fury offroad jeep"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mystery-town",
+      "keywords": [
+        "mystery town"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cannon-minimal",
+      "keywords": [
+        "cannon minimal"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/eggdog-tralalero-tralala-flappy",
+      "keywords": [
+        "eggdog tralalero tralala flappy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/monster-meltdown",
+      "keywords": [
+        "monster meltdown"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cubic-rush",
+      "keywords": [
+        "cubic rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/squid-impostor-golden-key",
+      "keywords": [
+        "squid impostor golden key"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/star-cannon",
+      "keywords": [
+        "star cannon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/break-ice",
+      "keywords": [
+        "break ice"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stickman-fall",
+      "keywords": [
+        "stickman fall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gum-tycoon",
+      "keywords": [
+        "gum tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/danger-sides",
+      "keywords": [
+        "danger sides"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mazes-draw-the-path",
+      "keywords": [
+        "mazes draw the path"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/block-puzzle-master",
+      "keywords": [
+        "block puzzle master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/panic-potato",
+      "keywords": [
+        "panic potato"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nebulings",
+      "keywords": [
+        "nebulings"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-assault",
+      "keywords": [
+        "the assault"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/alien-war",
+      "keywords": [
+        "alien war"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zombie-war",
+      "keywords": [
+        "zombie war"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stacky-build",
+      "keywords": [
+        "stacky build"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pets-puzzle",
+      "keywords": [
+        "pets puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gullo-2",
+      "keywords": [
+        "gullo 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sweety-mania",
+      "keywords": [
+        "sweety mania"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kim-cat",
+      "keywords": [
+        "kim cat"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sport-memory",
+      "keywords": [
+        "sport memory"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dots-attack",
+      "keywords": [
+        "dots attack"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hole-bump",
+      "keywords": [
+        "hole bump"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-shooter-pro",
+      "keywords": [
+        "the shooter pro"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/halloween-shooter",
+      "keywords": [
+        "halloween shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dinosaur-kingdom-colors-page",
+      "keywords": [
+        "dinosaur kingdom colors page"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fairy-woods",
+      "keywords": [
+        "fairy woods"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rest-stop-tycoon",
+      "keywords": [
+        "rest stop tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gemfront",
+      "keywords": [
+        "gemfront"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spellshard-arcane-brick-breaker",
+      "keywords": [
+        "spellshard arcane brick breaker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fibo-zoo",
+      "keywords": [
+        "fibo zoo"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/huss-town",
+      "keywords": [
+        "huss town"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crossfire-legends",
+      "keywords": [
+        "crossfire legends"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-walls-blink",
+      "keywords": [
+        "the walls blink"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pachinko-royale",
+      "keywords": [
+        "pachinko royale"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/help-me-brain-tricky-story",
+      "keywords": [
+        "help me brain tricky story"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/poodle-glam-rescue",
+      "keywords": [
+        "poodle glam rescue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tricky-square-roots",
+      "keywords": [
+        "tricky square roots"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snowlark-summit",
+      "keywords": [
+        "snowlark summit"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rivetoria-bunker-reborn",
+      "keywords": [
+        "rivetoria bunker reborn"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/diy-interior-consultant",
+      "keywords": [
+        "diy interior consultant"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/voidrush",
+      "keywords": [
+        "voidrush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/short-fuse",
+      "keywords": [
+        "short fuse"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ika-survivor",
+      "keywords": [
+        "ika survivor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/needle-quest-haystack-secrets",
+      "keywords": [
+        "needle quest haystack secrets"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/war-tactics-by-agentstack",
+      "keywords": [
+        "war tactics by agentstack"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/block-storm",
+      "keywords": [
+        "block storm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/splinter-kick",
+      "keywords": [
+        "splinter kick"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/funny-rescue-electrician",
+      "keywords": [
+        "funny rescue electrician"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paper-dragons",
+      "keywords": [
+        "paper dragons"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bobo-jump-jungle-swing",
+      "keywords": [
+        "bobo jump jungle swing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/archery-target-master",
+      "keywords": [
+        "archery target master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lantern-lure",
+      "keywords": [
+        "lantern lure"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zaho-bot",
+      "keywords": [
+        "zaho bot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bingo-bloom",
+      "keywords": [
+        "bingo bloom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crazy-yarn",
+      "keywords": [
+        "crazy yarn"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tank-artillery-duel",
+      "keywords": [
+        "tank artillery duel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deep-claw",
+      "keywords": [
+        "deep claw"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/squad-split-rush",
+      "keywords": [
+        "squad split rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/xfps",
+      "keywords": [
+        "xfps"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pyramid-builders",
+      "keywords": [
+        "pyramid builders"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/moto-xgboost",
+      "keywords": [
+        "moto xgboost"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flappy-cloudy",
+      "keywords": [
+        "flappy cloudy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fix-it-garage",
+      "keywords": [
+        "fix it garage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loot-exile-idle-party-rpg",
+      "keywords": [
+        "loot exile idle party rpg"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/harbor-strike",
+      "keywords": [
+        "harbor strike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spaghettify-io",
+      "keywords": [
+        "spaghettify io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-perfect-heist",
+      "keywords": [
+        "the perfect heist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/piano-tiles-rush",
+      "keywords": [
+        "piano tiles rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bungeoppang-tycoon",
+      "keywords": [
+        "bungeoppang tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sea-swarm",
+      "keywords": [
+        "sea swarm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/festival-rivals",
+      "keywords": [
+        "festival rivals"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/anglecut",
+      "keywords": [
+        "anglecut"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-ai-workshop",
+      "keywords": [
+        "santa s ai workshop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kingdom-cup",
+      "keywords": [
+        "kingdom cup"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/droplet-dive",
+      "keywords": [
+        "droplet dive"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dogfight-islands",
+      "keywords": [
+        "dogfight islands"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/squarejump-colour-rush",
+      "keywords": [
+        "squarejump colour rush"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "emergency dispatcher 911",
+    "zombie mission 11",
+    "stacktris 2048",
+    "hunting simulator",
+    "math face arithmetic shooter",
+    "blend fruits",
+    "resize mahjong",
+    "suitcase snap",
+    "sand block puzzle",
+    "garden master",
+    "motorbike clicker",
+    "bottle flip",
+    "gobble hole toy town",
+    "tiny airport simulator",
+    "solo survivor",
+    "stop the tsunami",
+    "pocket strike bowling",
+    "tap to the core",
+    "don t touch the water",
+    "rombo",
+    "the isekai world",
+    "bmx backflip",
+    "puzzle math",
+    "orbit space",
+    "elemental archers",
+    "stylish nail art",
+    "brick balls bounce",
+    "don t trust the child",
+    "taxi brainrot",
+    "parcel panic",
+    "chaos zone space shooter",
+    "merge dock",
+    "tasty triple challenge",
+    "pitchbound",
+    "stiky 2",
+    "4x4 fury offroad jeep",
+    "mystery town",
+    "cannon minimal",
+    "eggdog tralalero tralala flappy",
+    "monster meltdown",
+    "cubic rush",
+    "squid impostor golden key",
+    "star cannon",
+    "break ice",
+    "stickman fall",
+    "gum tycoon",
+    "danger sides",
+    "mazes draw the path",
+    "block puzzle master",
+    "panic potato",
+    "nebulings",
+    "the assault",
+    "alien war",
+    "zombie war",
+    "stacky build",
+    "pets puzzle",
+    "gullo 2",
+    "sweety mania",
+    "kim cat",
+    "sport memory",
+    "dots attack",
+    "hole bump",
+    "the shooter pro",
+    "halloween shooter",
+    "dinosaur kingdom colors page",
+    "fairy woods",
+    "rest stop tycoon",
+    "gemfront",
+    "spellshard arcane brick breaker",
+    "fibo zoo",
+    "huss town",
+    "crossfire legends",
+    "the walls blink",
+    "pachinko royale",
+    "help me brain tricky story",
+    "poodle glam rescue",
+    "tricky square roots",
+    "snowlark summit",
+    "rivetoria bunker reborn",
+    "diy interior consultant",
+    "voidrush",
+    "short fuse",
+    "ika survivor",
+    "needle quest haystack secrets",
+    "war tactics by agentstack",
+    "block storm",
+    "splinter kick",
+    "funny rescue electrician",
+    "paper dragons",
+    "bobo jump jungle swing",
+    "archery target master",
+    "lantern lure",
+    "zaho bot",
+    "bingo bloom",
+    "crazy yarn",
+    "tank artillery duel",
+    "deep claw",
+    "squad split rush",
+    "xfps",
+    "pyramid builders",
+    "moto xgboost",
+    "flappy cloudy",
+    "fix it garage",
+    "loot exile idle party rpg",
+    "harbor strike",
+    "spaghettify io",
+    "the perfect heist",
+    "piano tiles rush",
+    "bungeoppang tycoon",
+    "sea swarm",
+    "festival rivals",
+    "anglecut",
+    "santa s ai workshop",
+    "kingdom cup",
+    "droplet dive",
+    "dogfight islands",
+    "squarejump colour rush"
+  ]
+}

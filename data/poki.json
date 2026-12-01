@@ -1,8 +1,32 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-11-29T22:33:32.652877+00:00",
+  "fetched_at": "2026-12-01T06:34:05.134074+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/mahjong-riddles-egypt",
+      "keywords": [
+        "mahjong riddles egypt"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/ninja-slash",
+      "keywords": [
+        "ninja slash"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/tap-away-arrows",
+      "keywords": [
+        "tap away arrows"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/speedway-racing",
+      "keywords": [
+        "speedway racing"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/love-match-calculator",
       "keywords": [
@@ -268,12 +292,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/tap-away-arrows",
-      "keywords": [
-        "tap away arrows"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/idle-pocket-planet",
       "keywords": [
         "idle pocket planet"
@@ -367,12 +385,6 @@
       "url": "https://poki.com/en/g/reroute",
       "keywords": [
         "reroute"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/ninja-slash",
-      "keywords": [
-        "ninja slash"
       ]
     },
     {
