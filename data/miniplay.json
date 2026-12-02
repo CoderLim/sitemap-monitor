@@ -1,8 +1,56 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-01T06:34:05.134074+00:00",
+  "fetched_at": "2026-12-02T13:40:07.223293+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/zombie-army-rush",
+      "keywords": [
+        "zombie army rush"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/dont-splash",
+      "keywords": [
+        "dont splash"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/adventure-racing",
+      "keywords": [
+        "adventure racing"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/last-embers-fire-hero",
+      "keywords": [
+        "last embers fire hero"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/grand-city-auto-vi",
+      "keywords": [
+        "grand city auto vi"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/trust-issue-hotel",
+      "keywords": [
+        "trust issue hotel"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/number-match-pairs-and-pictures",
+      "keywords": [
+        "number match pairs and pictures"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/key-of-sum",
+      "keywords": [
+        "key of sum"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/moncloas-fighter",
       "keywords": [

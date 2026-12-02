@@ -1,0 +1,899 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-02",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/tinypon-garden",
+      "keywords": [
+        "tinypon garden"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sideways",
+      "keywords": [
+        "sideways"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tinypon-dungeon",
+      "keywords": [
+        "tinypon dungeon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lumark-clash",
+      "keywords": [
+        "lumark clash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tile-glide",
+      "keywords": [
+        "tile glide"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/calculated-carnage",
+      "keywords": [
+        "calculated carnage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/supershot-bullet-time-shooter",
+      "keywords": [
+        "supershot bullet time shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dead-frequency-ep-1",
+      "keywords": [
+        "dead frequency ep 1"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/grandma-s-dumplings",
+      "keywords": [
+        "grandma s dumplings"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-switchyard",
+      "keywords": [
+        "fruit switchyard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-loops",
+      "keywords": [
+        "tiny loops"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/courier-rush-food-delivery",
+      "keywords": [
+        "courier rush food delivery"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zen-hexa-garden",
+      "keywords": [
+        "zen hexa garden"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bag-farm",
+      "keywords": [
+        "bag farm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cowboy-duel-twelve-paces",
+      "keywords": [
+        "cowboy duel twelve paces"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/x-ray-depot",
+      "keywords": [
+        "x ray depot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/breakfast-master-3d-pro",
+      "keywords": [
+        "breakfast master 3d pro"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jaque-tomate",
+      "keywords": [
+        "jaque tomate"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pin-alley",
+      "keywords": [
+        "pin alley"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-swarm-below",
+      "keywords": [
+        "the swarm below"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-cyber-obby-3d",
+      "keywords": [
+        "sky cyber obby 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mutant-survivor",
+      "keywords": [
+        "mutant survivor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/find-cats-in-doodle-world",
+      "keywords": [
+        "find cats in doodle world"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/color-sort-puzzle-quest",
+      "keywords": [
+        "color sort puzzle quest"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/water-sort-color-puzzle",
+      "keywords": [
+        "water sort color puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/buildcity-io",
+      "keywords": [
+        "buildcity io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/glimmerift-match-merge",
+      "keywords": [
+        "glimmerift match merge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ashes-of-camelot",
+      "keywords": [
+        "ashes of camelot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paintbox-army",
+      "keywords": [
+        "paintbox army"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/terrain-golf",
+      "keywords": [
+        "terrain golf"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stickninja-stealth-assassin",
+      "keywords": [
+        "stickninja stealth assassin"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/emoji-memory-challenge",
+      "keywords": [
+        "emoji memory challenge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gulp-city",
+      "keywords": [
+        "gulp city"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dojo-empire",
+      "keywords": [
+        "dojo empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hexa-drop",
+      "keywords": [
+        "hexa drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pursuit-unit-police-chase",
+      "keywords": [
+        "pursuit unit police chase"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-royal-game-of-ur",
+      "keywords": [
+        "the royal game of ur"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pixa-pop",
+      "keywords": [
+        "pixa pop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vibebolts",
+      "keywords": [
+        "vibebolts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/continental-order",
+      "keywords": [
+        "continental order"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/galaxy-black-hole-rush",
+      "keywords": [
+        "galaxy black hole rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hamster-pixel-puzzle",
+      "keywords": [
+        "hamster pixel puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ahia",
+      "keywords": [
+        "ahia"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/brickverse",
+      "keywords": [
+        "brickverse"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fireworks-simulator",
+      "keywords": [
+        "fireworks simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/swarmfold",
+      "keywords": [
+        "swarmfold"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dawn-count-prison-escape-room",
+      "keywords": [
+        "dawn count prison escape room"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loop-courier",
+      "keywords": [
+        "loop courier"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/green-bunker",
+      "keywords": [
+        "green bunker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-rooftop-rush",
+      "keywords": [
+        "santa s rooftop rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-starfall",
+      "keywords": [
+        "neon starfall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/geo-dash",
+      "keywords": [
+        "geo dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/glowabyss",
+      "keywords": [
+        "glowabyss"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-yarn-blanket",
+      "keywords": [
+        "santa s yarn blanket"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/capybara-fest",
+      "keywords": [
+        "capybara fest"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mumbai-zombie-auto",
+      "keywords": [
+        "mumbai zombie auto"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/block-blast-pixel",
+      "keywords": [
+        "block blast pixel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/splash-karts",
+      "keywords": [
+        "splash karts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/star-swarm",
+      "keywords": [
+        "star swarm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/twin-scenes",
+      "keywords": [
+        "twin scenes"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lars-stars",
+      "keywords": [
+        "lars stars"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jhunko-bot-2",
+      "keywords": [
+        "jhunko bot 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/starbreaker",
+      "keywords": [
+        "starbreaker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dogfight-squadron",
+      "keywords": [
+        "dogfight squadron"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/auto-battle-power-picks",
+      "keywords": [
+        "auto battle power picks"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-highway-cursus",
+      "keywords": [
+        "neon highway cursus"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/navakankari-nine-men-s-morris",
+      "keywords": [
+        "navakankari nine men s morris"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/funny-rescue-rider",
+      "keywords": [
+        "funny rescue rider"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cupcake-factory-game",
+      "keywords": [
+        "cupcake factory game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spud-duty",
+      "keywords": [
+        "spud duty"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dead-frequency",
+      "keywords": [
+        "dead frequency"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/street-penalty",
+      "keywords": [
+        "street penalty"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/anime-mom-family-life-simulator",
+      "keywords": [
+        "anime mom family life simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zoogol",
+      "keywords": [
+        "zoogol"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/makeup-game-for-girls-beauty-salon",
+      "keywords": [
+        "makeup game for girls beauty salon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tower-stacker",
+      "keywords": [
+        "tower stacker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/harbor-greens",
+      "keywords": [
+        "harbor greens"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/funny-puppy-accident",
+      "keywords": [
+        "funny puppy accident"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tribal-mahjong",
+      "keywords": [
+        "tribal mahjong"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/holiday-cookie-rush",
+      "keywords": [
+        "holiday cookie rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/break-the-barriers",
+      "keywords": [
+        "break the barriers"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cat-bond",
+      "keywords": [
+        "cat bond"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/splishmix-color-mixing-puzzle",
+      "keywords": [
+        "splishmix color mixing puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/unsent",
+      "keywords": [
+        "unsent"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/us-road-trip",
+      "keywords": [
+        "us road trip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pang-s-treat-match",
+      "keywords": [
+        "pang s treat match"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/funny-rescue-survivor",
+      "keywords": [
+        "funny rescue survivor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hop",
+      "keywords": [
+        "hop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tower-of-oaths",
+      "keywords": [
+        "tower of oaths"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stoneveil",
+      "keywords": [
+        "stoneveil"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/eat-evolve",
+      "keywords": [
+        "eat evolve"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/12-minutes-to-midnight",
+      "keywords": [
+        "12 minutes to midnight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/trap-castle-troll-platformer",
+      "keywords": [
+        "trap castle troll platformer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/brasord-multiplayer-games-and-virtual-worlds",
+      "keywords": [
+        "brasord multiplayer games and virtual worlds"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tap-bat",
+      "keywords": [
+        "tap bat"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sunset-apex",
+      "keywords": [
+        "sunset apex"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mission-santa-deliver-the-gifts",
+      "keywords": [
+        "mission santa deliver the gifts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/survival-io-kingdoms",
+      "keywords": [
+        "survival io kingdoms"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rc-rumble",
+      "keywords": [
+        "rc rumble"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/remember-november-polar-bear-run",
+      "keywords": [
+        "remember november polar bear run"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/slide-cover",
+      "keywords": [
+        "slide cover"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bolt-workshop",
+      "keywords": [
+        "bolt workshop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/slaughterama",
+      "keywords": [
+        "slaughterama"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/number-shooter",
+      "keywords": [
+        "number shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gravigrid-kinetic-alchemy",
+      "keywords": [
+        "gravigrid kinetic alchemy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drift-rush-car-drift-racing",
+      "keywords": [
+        "drift rush car drift racing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wormarena",
+      "keywords": [
+        "wormarena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bellhop-heights",
+      "keywords": [
+        "bellhop heights"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/super-memecoin-wars-enter-the-arena",
+      "keywords": [
+        "super memecoin wars enter the arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stamp-of-the-underworld",
+      "keywords": [
+        "stamp of the underworld"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/playsurf",
+      "keywords": [
+        "playsurf"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drift-and-destroy",
+      "keywords": [
+        "drift and destroy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/seven-rush",
+      "keywords": [
+        "seven rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/echo-courier",
+      "keywords": [
+        "echo courier"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-guesthouse-at-closing",
+      "keywords": [
+        "the guesthouse at closing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paw-goal",
+      "keywords": [
+        "paw goal"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hide-and-snipe",
+      "keywords": [
+        "hide and snipe"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-arrow",
+      "keywords": [
+        "fruit arrow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/death-drive",
+      "keywords": [
+        "death drive"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cubbo-gem-quest",
+      "keywords": [
+        "cubbo gem quest"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drone-simulator-fpv-racing",
+      "keywords": [
+        "drone simulator fpv racing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-gaming-gym",
+      "keywords": [
+        "the gaming gym"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bites-back",
+      "keywords": [
+        "bites back"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nested-boxes",
+      "keywords": [
+        "nested boxes"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/forkwake",
+      "keywords": [
+        "forkwake"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/toasthop",
+      "keywords": [
+        "toasthop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/boxjelly-2",
+      "keywords": [
+        "boxjelly 2"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "tinypon garden",
+    "sideways",
+    "tinypon dungeon",
+    "lumark clash",
+    "tile glide",
+    "calculated carnage",
+    "supershot bullet time shooter",
+    "dead frequency ep 1",
+    "grandma s dumplings",
+    "fruit switchyard",
+    "tiny loops",
+    "courier rush food delivery",
+    "zen hexa garden",
+    "bag farm",
+    "cowboy duel twelve paces",
+    "x ray depot",
+    "breakfast master 3d pro",
+    "jaque tomate",
+    "pin alley",
+    "the swarm below",
+    "sky cyber obby 3d",
+    "mutant survivor",
+    "find cats in doodle world",
+    "color sort puzzle quest",
+    "water sort color puzzle",
+    "buildcity io",
+    "glimmerift match merge",
+    "ashes of camelot",
+    "paintbox army",
+    "terrain golf",
+    "stickninja stealth assassin",
+    "emoji memory challenge",
+    "gulp city",
+    "dojo empire",
+    "hexa drop",
+    "pursuit unit police chase",
+    "the royal game of ur",
+    "pixa pop",
+    "vibebolts",
+    "continental order",
+    "galaxy black hole rush",
+    "hamster pixel puzzle",
+    "ahia",
+    "brickverse",
+    "fireworks simulator",
+    "swarmfold",
+    "dawn count prison escape room",
+    "loop courier",
+    "green bunker",
+    "santa s rooftop rush",
+    "neon starfall",
+    "geo dash",
+    "glowabyss",
+    "santa s yarn blanket",
+    "capybara fest",
+    "mumbai zombie auto",
+    "block blast pixel",
+    "splash karts",
+    "star swarm",
+    "twin scenes",
+    "lars stars",
+    "jhunko bot 2",
+    "starbreaker",
+    "dogfight squadron",
+    "auto battle power picks",
+    "neon highway cursus",
+    "navakankari nine men s morris",
+    "funny rescue rider",
+    "cupcake factory game",
+    "spud duty",
+    "dead frequency",
+    "street penalty",
+    "anime mom family life simulator",
+    "zoogol",
+    "makeup game for girls beauty salon",
+    "tower stacker",
+    "harbor greens",
+    "funny puppy accident",
+    "tribal mahjong",
+    "holiday cookie rush",
+    "break the barriers",
+    "cat bond",
+    "splishmix color mixing puzzle",
+    "unsent",
+    "us road trip",
+    "pang s treat match",
+    "funny rescue survivor",
+    "hop",
+    "tower of oaths",
+    "stoneveil",
+    "eat evolve",
+    "12 minutes to midnight",
+    "trap castle troll platformer",
+    "brasord multiplayer games and virtual worlds",
+    "tap bat",
+    "sunset apex",
+    "mission santa deliver the gifts",
+    "survival io kingdoms",
+    "rc rumble",
+    "remember november polar bear run",
+    "slide cover",
+    "bolt workshop",
+    "slaughterama",
+    "number shooter",
+    "gravigrid kinetic alchemy",
+    "drift rush car drift racing",
+    "wormarena",
+    "bellhop heights",
+    "super memecoin wars enter the arena",
+    "stamp of the underworld",
+    "playsurf",
+    "drift and destroy",
+    "seven rush",
+    "echo courier",
+    "the guesthouse at closing",
+    "paw goal",
+    "hide and snipe",
+    "fruit arrow",
+    "death drive",
+    "cubbo gem quest",
+    "drone simulator fpv racing",
+    "the gaming gym",
+    "bites back",
+    "nested boxes",
+    "forkwake",
+    "toasthop",
+    "boxjelly 2"
+  ]
+}

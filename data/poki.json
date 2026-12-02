@@ -1,8 +1,20 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-01T06:34:05.134074+00:00",
+  "fetched_at": "2026-12-02T13:40:07.223293+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/crown-city",
+      "keywords": [
+        "crown city"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/cola-simulator",
+      "keywords": [
+        "cola simulator"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/mahjong-riddles-egypt",
       "keywords": [
@@ -211,12 +223,6 @@
       "url": "https://poki.com/en/g/police-vs-thief",
       "keywords": [
         "police vs thief"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/cola-simulator",
-      "keywords": [
-        "cola simulator"
       ]
     },
     {
@@ -2560,12 +2566,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/chess-multiplayer",
-      "keywords": [
-        "chess multiplayer"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/cook-house",
       "keywords": [
         "cook house"
@@ -3709,12 +3709,6 @@
       "url": "https://poki.com/en/g/save-dogogo",
       "keywords": [
         "save dogogo"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/classic-chess",
-      "keywords": [
-        "classic chess"
       ]
     },
     {
@@ -6388,12 +6382,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/casual-chess",
-      "keywords": [
-        "casual chess"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/mahjong-sweet-connection",
       "keywords": [
         "mahjong sweet connection"
@@ -6835,12 +6823,6 @@
       "url": "https://poki.com/en/g/classic-minesweeper",
       "keywords": [
         "classic minesweeper"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/chess-grandmaster",
-      "keywords": [
-        "chess grandmaster"
       ]
     },
     {
@@ -9101,12 +9083,6 @@
       "url": "https://poki.com/en/g/duck-life-battle",
       "keywords": [
         "duck life battle"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/jr-chess",
-      "keywords": [
-        "jr chess"
       ]
     },
     {

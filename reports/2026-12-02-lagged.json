@@ -1,0 +1,45 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-02",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/geometry-tower-defense",
+      "keywords": [
+        "geometry tower defense"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/colourtris",
+      "keywords": [
+        "colourtris"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/christmas-beats",
+      "keywords": [
+        "christmas beats"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/christmas-geo-dash",
+      "keywords": [
+        "christmas geo dash"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/beauties-goblincore-aesthetic-fashion",
+      "keywords": [
+        "beauties goblincore aesthetic fashion"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "geometry tower defense",
+    "colourtris",
+    "christmas beats",
+    "christmas geo dash",
+    "beauties goblincore aesthetic fashion"
+  ]
+}
