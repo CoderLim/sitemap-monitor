@@ -1,0 +1,24 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-03",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/obby-steal-an-egg",
+      "keywords": [
+        "obby steal an egg"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/grand-tour-auto-vibe-city",
+      "keywords": [
+        "grand tour auto vibe city"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "obby steal an egg",
+    "grand tour auto vibe city"
+  ]
+}

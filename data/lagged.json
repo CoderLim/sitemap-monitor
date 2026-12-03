@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-02T13:40:07.223293+00:00",
+  "fetched_at": "2026-12-03T17:56:23.688606+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68614,6 +68614,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/obby-steal-an-egg",
+      "keywords": [
+        "obby steal an egg"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/babylife",
       "keywords": [
         "babylife"
@@ -68713,6 +68719,12 @@
       "url": "https://lagged.com/en/g/beauties-goblincore-aesthetic-fashion",
       "keywords": [
         "beauties goblincore aesthetic fashion"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/grand-tour-auto-vibe-city",
+      "keywords": [
+        "grand tour auto vibe city"
       ]
     },
     {

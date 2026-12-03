@@ -1,0 +1,70 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-12-03",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/tinywind",
+      "keywords": [
+        "tinywind"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/merge-lagoon",
+      "keywords": [
+        "merge lagoon"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/taco-tuesday---idle-tycoon",
+      "keywords": [
+        "taco tuesday idle tycoon"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/soviet-car-derby",
+      "keywords": [
+        "soviet car derby"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/dummy-smash-arena",
+      "keywords": [
+        "dummy smash arena"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/tank-clash-3d",
+      "keywords": [
+        "tank clash 3d"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/wobrix-io",
+      "keywords": [
+        "wobrix io"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/button-bounty",
+      "keywords": [
+        "button bounty"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/c/puzzle/12",
+      "keywords": []
+    }
+  ],
+  "new_keywords": [
+    "tinywind",
+    "merge lagoon",
+    "taco tuesday idle tycoon",
+    "soviet car derby",
+    "dummy smash arena",
+    "tank clash 3d",
+    "wobrix io",
+    "button bounty"
+  ]
+}

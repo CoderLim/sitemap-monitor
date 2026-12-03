@@ -1,8 +1,20 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-02T13:40:07.223293+00:00",
+  "fetched_at": "2026-12-03T17:56:23.688606+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/war-the-knights",
+      "keywords": [
+        "war the knights"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/claw-defense",
+      "keywords": [
+        "claw defense"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/crown-city",
       "keywords": [
@@ -181,12 +193,6 @@
       "url": "https://poki.com/en/g/butterfly-catch",
       "keywords": [
         "butterfly catch"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/claw-defense",
-      "keywords": [
-        "claw defense"
       ]
     },
     {

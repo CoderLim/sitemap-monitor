@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-02T13:40:07.223293+00:00",
+  "fetched_at": "2026-12-03T17:56:23.688606+00:00",
   "baseline": false,
   "urls": [
     {
@@ -26988,6 +26988,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/tinywind",
+      "keywords": [
+        "tinywind"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/doner-boss",
       "keywords": [
         "doner boss"
@@ -27045,6 +27051,12 @@
       "url": "https://www.crazygames.com/game/cyberpunk-taxi-driver",
       "keywords": [
         "cyberpunk taxi driver"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/merge-lagoon",
+      "keywords": [
+        "merge lagoon"
       ]
     },
     {
@@ -28068,6 +28080,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/taco-tuesday---idle-tycoon",
+      "keywords": [
+        "taco tuesday idle tycoon"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/saltyseas-io",
       "keywords": [
         "saltyseas io"
@@ -28692,6 +28710,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/soviet-car-derby",
+      "keywords": [
+        "soviet car derby"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/slowmo-sniper",
       "keywords": [
         "slowmo sniper"
@@ -29298,6 +29322,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/dummy-smash-arena",
+      "keywords": [
+        "dummy smash arena"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/nail-art-asmr-manicure-salon",
       "keywords": [
         "nail art asmr manicure salon"
@@ -29319,6 +29349,12 @@
       "url": "https://www.crazygames.com/game/fly-up",
       "keywords": [
         "fly up"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/tank-clash-3d",
+      "keywords": [
+        "tank clash 3d"
       ]
     },
     {
@@ -29478,6 +29514,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/wobrix-io",
+      "keywords": [
+        "wobrix io"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/mechamagnet-io-jby",
       "keywords": [
         "mechamagnet io jby"
@@ -29499,6 +29541,12 @@
       "url": "https://www.crazygames.com/game/eldritch-mob",
       "keywords": [
         "eldritch mob"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/button-bounty",
+      "keywords": [
+        "button bounty"
       ]
     },
     {
@@ -32571,6 +32619,10 @@
     },
     {
       "url": "https://www.crazygames.com/c/puzzle/11",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/c/puzzle/12",
       "keywords": []
     },
     {
