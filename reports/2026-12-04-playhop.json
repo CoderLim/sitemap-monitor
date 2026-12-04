@@ -1,0 +1,38 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-04",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/teni-drevnikh-313192",
+      "keywords": [
+        "teni drevnikh"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/flower-manor-623300",
+      "keywords": [
+        "flower manor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/merry-christmas-2027-660433",
+      "keywords": [
+        "merry christmas 2027"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fantasy-sport-663165",
+      "keywords": [
+        "fantasy sport"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "teni drevnikh",
+    "flower manor",
+    "merry christmas 2027",
+    "fantasy sport"
+  ]
+}

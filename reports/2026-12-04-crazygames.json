@@ -1,0 +1,88 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-12-04",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/obby-kart-racing",
+      "keywords": [
+        "obby kart racing"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/cut-the-rope-2-lav",
+      "keywords": [
+        "cut the rope 2 lav"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/open-floor-plan",
+      "keywords": [
+        "open floor plan"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/indian-bike-driving-3d",
+      "keywords": [
+        "indian bike driving 3d"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rusty-roadtrip",
+      "keywords": [
+        "rusty roadtrip"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/bear-s-fish-farm",
+      "keywords": [
+        "bear s fish farm"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/sunrise-hotel",
+      "keywords": [
+        "sunrise hotel"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/monster-grinder-tcv",
+      "keywords": [
+        "monster grinder tcv"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/london-tube-simulator-3d",
+      "keywords": [
+        "london tube simulator 3d"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/pool-rescue",
+      "keywords": [
+        "pool rescue"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/idle/11",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/incremental/10",
+      "keywords": []
+    }
+  ],
+  "new_keywords": [
+    "obby kart racing",
+    "cut the rope 2 lav",
+    "open floor plan",
+    "indian bike driving 3d",
+    "rusty roadtrip",
+    "bear s fish farm",
+    "sunrise hotel",
+    "monster grinder tcv",
+    "london tube simulator 3d",
+    "pool rescue"
+  ]
+}

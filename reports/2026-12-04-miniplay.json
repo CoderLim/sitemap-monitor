@@ -1,0 +1,87 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-04",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/funcraft",
+      "keywords": [
+        "funcraft"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/caveman-tower-battle",
+      "keywords": [
+        "caveman tower battle"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/bonk-royale",
+      "keywords": [
+        "bonk royale"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/jurassic-monster-world",
+      "keywords": [
+        "jurassic monster world"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/last-mob-war",
+      "keywords": [
+        "last mob war"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/bonk-islands",
+      "keywords": [
+        "bonk islands"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/dummy-archers",
+      "keywords": [
+        "dummy archers"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/gta",
+      "keywords": [
+        "gta"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/lamplighter",
+      "keywords": [
+        "lamplighter"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/just-blow-up",
+      "keywords": [
+        "just blow up"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/keyboard-escape-speed-parkour",
+      "keywords": [
+        "keyboard escape speed parkour"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "funcraft",
+    "caveman tower battle",
+    "bonk royale",
+    "jurassic monster world",
+    "last mob war",
+    "bonk islands",
+    "dummy archers",
+    "gta",
+    "lamplighter",
+    "just blow up",
+    "keyboard escape speed parkour"
+  ]
+}

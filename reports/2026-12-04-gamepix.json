@@ -1,0 +1,521 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-04",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/mochi-munch",
+      "keywords": [
+        "mochi munch"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vacucat",
+      "keywords": [
+        "vacucat"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/squishy-dumpling-board-game",
+      "keywords": [
+        "squishy dumpling board game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/curio-tile",
+      "keywords": [
+        "curio tile"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/animal-merge-3d",
+      "keywords": [
+        "animal merge 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sudoku-logic-puzzle",
+      "keywords": [
+        "sudoku logic puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/delta-express",
+      "keywords": [
+        "delta express"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-last-letter-of-echowood",
+      "keywords": [
+        "the last letter of echowood"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crazy-drop",
+      "keywords": [
+        "crazy drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kitty-running-lanterns-on-the-way-home",
+      "keywords": [
+        "kitty running lanterns on the way home"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/air-hockey-champ",
+      "keywords": [
+        "air hockey champ"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gorbo-the-orc-crown-quest",
+      "keywords": [
+        "gorbo the orc crown quest"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/brick-arrow-escape-puzzle",
+      "keywords": [
+        "brick arrow escape puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/contraption-lab",
+      "keywords": [
+        "contraption lab"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/canopy-fling",
+      "keywords": [
+        "canopy fling"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crash-dummy-lab",
+      "keywords": [
+        "crash dummy lab"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cosmico",
+      "keywords": [
+        "cosmico"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spellbook-scramble",
+      "keywords": [
+        "spellbook scramble"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crazy-office-fight-punch-the-boss",
+      "keywords": [
+        "crazy office fight punch the boss"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/berry-burst-bubble-rescue",
+      "keywords": [
+        "berry burst bubble rescue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zodoku-a-binary-puzzle",
+      "keywords": [
+        "zodoku a binary puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/whirlpop",
+      "keywords": [
+        "whirlpop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dewturn",
+      "keywords": [
+        "dewturn"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/word-search-daily",
+      "keywords": [
+        "word search daily"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lampshot",
+      "keywords": [
+        "lampshot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/temperblue",
+      "keywords": [
+        "temperblue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rope-rescue-defense",
+      "keywords": [
+        "rope rescue defense"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kashmir-to-kanyakumari",
+      "keywords": [
+        "kashmir to kanyakumari"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/scampurr",
+      "keywords": [
+        "scampurr"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cairo-street-chase-3d",
+      "keywords": [
+        "cairo street chase 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tile-tuck",
+      "keywords": [
+        "tile tuck"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wood-block-10x10",
+      "keywords": [
+        "wood block 10x10"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pin-rescue-pull-the-pins-save-the-gold",
+      "keywords": [
+        "pin rescue pull the pins save the gold"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/haymaker",
+      "keywords": [
+        "haymaker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bricks-balls-roguelite-blitz",
+      "keywords": [
+        "bricks balls roguelite blitz"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rescue-build-tiny-worlds",
+      "keywords": [
+        "rescue build tiny worlds"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ningxia-fangqi-square-chess",
+      "keywords": [
+        "ningxia fangqi square chess"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/yawn-wave",
+      "keywords": [
+        "yawn wave"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/yeti-rush",
+      "keywords": [
+        "yeti rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gulp-glide",
+      "keywords": [
+        "gulp glide"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sweet-cakes-classic",
+      "keywords": [
+        "sweet cakes classic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sheep-dash",
+      "keywords": [
+        "sheep dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/burn-line",
+      "keywords": [
+        "burn line"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/super-connect-king",
+      "keywords": [
+        "super connect king"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/anime-brawl-heroes-survivors",
+      "keywords": [
+        "anime brawl heroes survivors"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sharks-minnows-kart",
+      "keywords": [
+        "sharks minnows kart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hood-wars",
+      "keywords": [
+        "hood wars"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hydro-stunt-odyssey",
+      "keywords": [
+        "hydro stunt odyssey"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-run-eat-grow",
+      "keywords": [
+        "snake run eat grow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sumo-curling",
+      "keywords": [
+        "sumo curling"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-ink-courtyard",
+      "keywords": [
+        "the ink courtyard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/quantum-rush",
+      "keywords": [
+        "quantum rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ragdoll-fighting-simulator",
+      "keywords": [
+        "ragdoll fighting simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/themed-word-searches",
+      "keywords": [
+        "themed word searches"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lunarleap",
+      "keywords": [
+        "lunarleap"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/insert-hunt",
+      "keywords": [
+        "insert hunt"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/memory-tiles",
+      "keywords": [
+        "memory tiles"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paws-down",
+      "keywords": [
+        "paws down"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/torchfall",
+      "keywords": [
+        "torchfall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/goal-guard-2",
+      "keywords": [
+        "goal guard 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kitty-run-prologue",
+      "keywords": [
+        "kitty run prologue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/penalty-kick-star",
+      "keywords": [
+        "penalty kick star"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stickman-runner-3d",
+      "keywords": [
+        "stickman runner 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/royal-gambit-chess",
+      "keywords": [
+        "royal gambit chess"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/digzy",
+      "keywords": [
+        "digzy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/marble-legend",
+      "keywords": [
+        "marble legend"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-arena-io",
+      "keywords": [
+        "snake arena io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/in-a-beeline",
+      "keywords": [
+        "in a beeline"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rodents-sports",
+      "keywords": [
+        "rodents sports"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gourmet-street",
+      "keywords": [
+        "gourmet street"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/alchemy-drop",
+      "keywords": [
+        "alchemy drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-air-hockey-pro",
+      "keywords": [
+        "neon air hockey pro"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jetpackboy-shooter",
+      "keywords": [
+        "jetpackboy shooter"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "mochi munch",
+    "vacucat",
+    "squishy dumpling board game",
+    "curio tile",
+    "animal merge 3d",
+    "sudoku logic puzzle",
+    "delta express",
+    "the last letter of echowood",
+    "crazy drop",
+    "kitty running lanterns on the way home",
+    "air hockey champ",
+    "gorbo the orc crown quest",
+    "brick arrow escape puzzle",
+    "contraption lab",
+    "canopy fling",
+    "crash dummy lab",
+    "cosmico",
+    "spellbook scramble",
+    "crazy office fight punch the boss",
+    "berry burst bubble rescue",
+    "zodoku a binary puzzle",
+    "whirlpop",
+    "dewturn",
+    "word search daily",
+    "lampshot",
+    "temperblue",
+    "rope rescue defense",
+    "kashmir to kanyakumari",
+    "scampurr",
+    "cairo street chase 3d",
+    "tile tuck",
+    "wood block 10x10",
+    "pin rescue pull the pins save the gold",
+    "haymaker",
+    "bricks balls roguelite blitz",
+    "rescue build tiny worlds",
+    "ningxia fangqi square chess",
+    "yawn wave",
+    "yeti rush",
+    "gulp glide",
+    "sweet cakes classic",
+    "sheep dash",
+    "burn line",
+    "super connect king",
+    "anime brawl heroes survivors",
+    "sharks minnows kart",
+    "hood wars",
+    "hydro stunt odyssey",
+    "snake run eat grow",
+    "sumo curling",
+    "the ink courtyard",
+    "quantum rush",
+    "ragdoll fighting simulator",
+    "themed word searches",
+    "lunarleap",
+    "insert hunt",
+    "memory tiles",
+    "paws down",
+    "torchfall",
+    "goal guard 2",
+    "kitty run prologue",
+    "penalty kick star",
+    "stickman runner 3d",
+    "royal gambit chess",
+    "digzy",
+    "marble legend",
+    "snake arena io",
+    "in a beeline",
+    "rodents sports",
+    "gourmet street",
+    "alchemy drop",
+    "neon air hockey pro",
+    "jetpackboy shooter"
+  ]
+}

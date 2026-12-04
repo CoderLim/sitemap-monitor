@@ -1,6 +1,6 @@
 {
   "site_id": "playhop",
-  "fetched_at": "2026-12-03T17:56:23.688606+00:00",
+  "fetched_at": "2026-12-04T23:01:52.147538+00:00",
   "baseline": false,
   "urls": [
     {
@@ -38346,6 +38346,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/teni-drevnikh-313192",
+      "keywords": [
+        "teni drevnikh"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/kart-hooligans-313200",
       "keywords": [
         "kart hooligans"
@@ -51231,12 +51237,6 @@
       "url": "https://playhop.com/app/construction-crash-jumping-384051",
       "keywords": [
         "construction crash jumping"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/magical-cats-384054",
-      "keywords": [
-        "magical cats"
       ]
     },
     {
@@ -119688,12 +119688,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/smash-speed-595857",
-      "keywords": [
-        "smash speed"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/uluchshai-pushku-595876",
       "keywords": [
         "uluchshai pushku"
@@ -123708,6 +123702,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/flower-manor-623300",
+      "keywords": [
+        "flower manor"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/detective-clues-and-puzzles-623305",
       "keywords": [
         "detective clues and puzzles"
@@ -124287,6 +124287,18 @@
       "url": "https://playhop.com/app/heroes-and-puzzles-match3-rpg-655097",
       "keywords": [
         "heroes and puzzles match3 rpg"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/merry-christmas-2027-660433",
+      "keywords": [
+        "merry christmas 2027"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fantasy-sport-663165",
+      "keywords": [
+        "fantasy sport"
       ]
     }
   ]
