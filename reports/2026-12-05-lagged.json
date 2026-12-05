@@ -1,0 +1,59 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-05",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/park-tycoon",
+      "keywords": [
+        "park tycoon"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/try-again",
+      "keywords": [
+        "try again"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/notebook-physics-endless-quest",
+      "keywords": [
+        "notebook physics endless quest"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/save-nemo",
+      "keywords": [
+        "save nemo"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/cozy-carpet",
+      "keywords": [
+        "cozy carpet"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/triple-tides",
+      "keywords": [
+        "triple tides"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/web-swing-obby-aqualand",
+      "keywords": [
+        "web swing obby aqualand"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "park tycoon",
+    "try again",
+    "notebook physics endless quest",
+    "save nemo",
+    "cozy carpet",
+    "triple tides",
+    "web swing obby aqualand"
+  ]
+}

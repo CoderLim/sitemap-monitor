@@ -1,8 +1,26 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-04T23:01:52.147538+00:00",
+  "fetched_at": "2026-12-05T22:38:23.236192+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/my-super-tiny-gas-station",
+      "keywords": [
+        "my super tiny gas station"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/market-mahjong",
+      "keywords": [
+        "market mahjong"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/nick-parkour-3d",
+      "keywords": [
+        "nick parkour 3d"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/sudoku-hanko",
       "keywords": [
@@ -220,12 +238,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/market-mahjong",
-      "keywords": [
-        "market mahjong"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/ragdoll-shooter",
       "keywords": [
         "ragdoll shooter"
@@ -247,12 +259,6 @@
       "url": "https://poki.com/en/g/splat-rumble",
       "keywords": [
         "splat rumble"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/nick-parkour-3d",
-      "keywords": [
-        "nick parkour 3d"
       ]
     },
     {

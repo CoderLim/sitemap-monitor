@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-04T23:01:52.147538+00:00",
+  "fetched_at": "2026-12-05T22:38:23.236192+00:00",
   "baseline": false,
   "urls": [
     {
@@ -32132,6 +32132,10 @@
       "keywords": [
         "leaderboards"
       ]
+    },
+    {
+      "url": "https://www.crazygames.com/leaderboards/2",
+      "keywords": []
     },
     {
       "url": "https://www.crazygames.com/t/spiderman",
