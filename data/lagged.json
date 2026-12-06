@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-05T22:38:23.236192+00:00",
+  "fetched_at": "2026-12-06T22:41:02.552174+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68728,6 +68728,36 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/ragdoll-arena",
+      "keywords": [
+        "ragdoll arena"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/turballio",
+      "keywords": [
+        "turballio"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/dead-zone",
+      "keywords": [
+        "dead zone"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/rock-scissors-board",
+      "keywords": [
+        "rock scissors board"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/park-fever",
+      "keywords": [
+        "park fever"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/halloween-snake",
       "keywords": [
         "halloween snake"
@@ -68743,6 +68773,12 @@
       "url": "https://lagged.com/en/g/cozy-carpet",
       "keywords": [
         "cozy carpet"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/critter-beat-3d",
+      "keywords": [
+        "critter beat 3d"
       ]
     },
     {
@@ -68767,6 +68803,12 @@
       "url": "https://lagged.com/en/g/beauties-goblincore-aesthetic-fashion",
       "keywords": [
         "beauties goblincore aesthetic fashion"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/noob-car-builder",
+      "keywords": [
+        "noob car builder"
       ]
     },
     {

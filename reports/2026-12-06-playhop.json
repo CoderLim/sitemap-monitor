@@ -1,0 +1,24 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-06",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/be-be-bears-my-best-friend-553417",
+      "keywords": [
+        "be be bears my best friend"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/steal-a-pet-online-662956",
+      "keywords": [
+        "steal a pet online"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "be be bears my best friend",
+    "steal a pet online"
+  ]
+}

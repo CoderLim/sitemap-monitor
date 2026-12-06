@@ -1,0 +1,59 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-06",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/ragdoll-arena",
+      "keywords": [
+        "ragdoll arena"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/turballio",
+      "keywords": [
+        "turballio"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/dead-zone",
+      "keywords": [
+        "dead zone"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/rock-scissors-board",
+      "keywords": [
+        "rock scissors board"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/park-fever",
+      "keywords": [
+        "park fever"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/critter-beat-3d",
+      "keywords": [
+        "critter beat 3d"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/noob-car-builder",
+      "keywords": [
+        "noob car builder"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "ragdoll arena",
+    "turballio",
+    "dead zone",
+    "rock scissors board",
+    "park fever",
+    "critter beat 3d",
+    "noob car builder"
+  ]
+}
