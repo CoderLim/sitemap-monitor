@@ -1,0 +1,73 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-08",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/maze-mice",
+      "keywords": [
+        "maze mice"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/egg-thief",
+      "keywords": [
+        "egg thief"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/moon-dust-simulator",
+      "keywords": [
+        "moon dust simulator"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/celebrity-prom-night-glam-looks",
+      "keywords": [
+        "celebrity prom night glam looks"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/duck-dock",
+      "keywords": [
+        "duck dock"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/noobs-sand-art",
+      "keywords": [
+        "noobs sand art"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/avatar-world-adventure",
+      "keywords": [
+        "avatar world adventure"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/splash-rivals231",
+      "keywords": [
+        "splash rivals231"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/loot-hole",
+      "keywords": [
+        "loot hole"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "maze mice",
+    "egg thief",
+    "moon dust simulator",
+    "celebrity prom night glam looks",
+    "duck dock",
+    "noobs sand art",
+    "avatar world adventure",
+    "splash rivals231",
+    "loot hole"
+  ]
+}

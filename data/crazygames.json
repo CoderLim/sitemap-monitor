@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-06T22:41:02.552174+00:00",
+  "fetched_at": "2026-12-08T04:51:50.176855+00:00",
   "baseline": false,
   "urls": [
     {
@@ -245,6 +245,10 @@
     },
     {
       "url": "https://www.crazygames.com/sitemap/games/49",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/sitemap/games/50",
       "keywords": []
     },
     {
@@ -9993,12 +9997,6 @@
       "url": "https://www.crazygames.com/game/animalon-epic-monsters-battle",
       "keywords": [
         "animalon epic monsters battle"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/game/cube-commander",
-      "keywords": [
-        "cube commander"
       ]
     },
     {
@@ -20538,12 +20536,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/game/driveoff",
-      "keywords": [
-        "driveoff"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/game/the-queen-s-jewels",
       "keywords": [
         "the queen s jewels"
@@ -20571,12 +20563,6 @@
       "url": "https://www.crazygames.com/game/smash-defense",
       "keywords": [
         "smash defense"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/game/john-mambo---pixel-arcade-shooter-xdn",
-      "keywords": [
-        "john mambo pixel arcade shooter xdn"
       ]
     },
     {
@@ -28218,6 +28204,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/storm-breach",
+      "keywords": [
+        "storm breach"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/stickman-death-fight",
       "keywords": [
         "stickman death fight"
@@ -28317,6 +28309,12 @@
       "url": "https://www.crazygames.com/game/tnt-boom-world",
       "keywords": [
         "tnt boom world"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/crazy-kick-ztu",
+      "keywords": [
+        "crazy kick ztu"
       ]
     },
     {
@@ -28938,6 +28936,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/tamingio",
+      "keywords": [
+        "tamingio"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/setup-tycoon",
       "keywords": [
         "setup tycoon"
@@ -29352,6 +29356,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/wizardos-io",
+      "keywords": [
+        "wizardos io"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/dummy-smash-arena",
       "keywords": [
         "dummy smash arena"
@@ -29361,6 +29371,12 @@
       "url": "https://www.crazygames.com/game/nail-art-asmr-manicure-salon",
       "keywords": [
         "nail art asmr manicure salon"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/ragdoll-realm",
+      "keywords": [
+        "ragdoll realm"
       ]
     },
     {
@@ -29526,9 +29542,21 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/loot-hole-hjh",
+      "keywords": [
+        "loot hole hjh"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/popcorn-palace-cinema-tycoon-dxm",
       "keywords": [
         "popcorn palace cinema tycoon dxm"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/cars-trucks-for-sale",
+      "keywords": [
+        "cars trucks for sale"
       ]
     },
     {
@@ -29616,9 +29644,27 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/mow-money-mow-problems",
+      "keywords": [
+        "mow money mow problems"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/kingdom-war-idle-defense",
       "keywords": [
         "kingdom war idle defense"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/have-you-eaten",
+      "keywords": [
+        "have you eaten"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/crazy-hangman",
+      "keywords": [
+        "crazy hangman"
       ]
     },
     {
@@ -31923,6 +31969,10 @@
     },
     {
       "url": "https://www.crazygames.com/t/premium/4",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/premium/5",
       "keywords": []
     },
     {

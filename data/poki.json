@@ -1,8 +1,32 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-06T22:41:02.552174+00:00",
+  "fetched_at": "2026-12-08T04:51:50.176855+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/liz-world",
+      "keywords": [
+        "liz world"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/cleaning-simulator",
+      "keywords": [
+        "cleaning simulator"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/moorko",
+      "keywords": [
+        "moorko"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/real-bus-driving",
+      "keywords": [
+        "real bus driving"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/crush-collect-b6992c7e",
       "keywords": [
