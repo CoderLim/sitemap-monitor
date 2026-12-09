@@ -1,0 +1,528 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-09",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/chicco-s-trucking",
+      "keywords": [
+        "chicco s trucking"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pizza-rush",
+      "keywords": [
+        "pizza rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flux-puzzle-by-sufet",
+      "keywords": [
+        "flux puzzle by sufet"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/squishy-dumplings",
+      "keywords": [
+        "squishy dumplings"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jinxed-jump",
+      "keywords": [
+        "jinxed jump"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fletchfight",
+      "keywords": [
+        "fletchfight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ant-carry-party",
+      "keywords": [
+        "ant carry party"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parking-jam-red-car-escape",
+      "keywords": [
+        "parking jam red car escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/black-signal-last-extraction",
+      "keywords": [
+        "black signal last extraction"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/disaster-island-last-one-standing",
+      "keywords": [
+        "disaster island last one standing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/clear-snow-town-simulator",
+      "keywords": [
+        "clear snow town simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/core-drill",
+      "keywords": [
+        "core drill"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vector-rush",
+      "keywords": [
+        "vector rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/darts-pro-challenge",
+      "keywords": [
+        "darts pro challenge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/how-to-catch-a-human",
+      "keywords": [
+        "how to catch a human"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gulp-jam",
+      "keywords": [
+        "gulp jam"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crossy-hopper",
+      "keywords": [
+        "crossy hopper"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/darts-master",
+      "keywords": [
+        "darts master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/codonauts",
+      "keywords": [
+        "codonauts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-lantern-diver",
+      "keywords": [
+        "the lantern diver"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rainline",
+      "keywords": [
+        "rainline"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/backyard-gridiron",
+      "keywords": [
+        "backyard gridiron"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/storm-golf",
+      "keywords": [
+        "storm golf"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cue-quest-8-ball-pool",
+      "keywords": [
+        "cue quest 8 ball pool"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paper-plane-wind-path",
+      "keywords": [
+        "paper plane wind path"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/storm-the-wall",
+      "keywords": [
+        "storm the wall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/suika-merge-fruit-drop",
+      "keywords": [
+        "suika merge fruit drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/balkanska-pravila",
+      "keywords": [
+        "balkanska pravila"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hungry-snail",
+      "keywords": [
+        "hungry snail"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blink-test-odd-one-out",
+      "keywords": [
+        "blink test odd one out"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tap-arcade",
+      "keywords": [
+        "tap arcade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drone-simulator-fpv-racing",
+      "keywords": [
+        "drone simulator fpv racing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/not-an-archaeologist",
+      "keywords": [
+        "not an archaeologist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/obby-keyboard-ride",
+      "keywords": [
+        "obby keyboard ride"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chameleon",
+      "keywords": [
+        "chameleon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-games",
+      "keywords": [
+        "christmas games"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pinball-pit",
+      "keywords": [
+        "pinball pit"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sunset-katana-2",
+      "keywords": [
+        "sunset katana 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/convoy-jam",
+      "keywords": [
+        "convoy jam"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hardwood-hustle",
+      "keywords": [
+        "hardwood hustle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/night-checkpoint",
+      "keywords": [
+        "night checkpoint"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/safe-cracker",
+      "keywords": [
+        "safe cracker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-dino-park",
+      "keywords": [
+        "tiny dino park"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kompang-hero",
+      "keywords": [
+        "kompang hero"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/torchfall",
+      "keywords": [
+        "torchfall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/le-tailleur-de-nuages",
+      "keywords": [
+        "le tailleur de nuages"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/door-tech-simulator",
+      "keywords": [
+        "door tech simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/steam-warriors-arcade",
+      "keywords": [
+        "steam warriors arcade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/regolith",
+      "keywords": [
+        "regolith"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drift-race-2",
+      "keywords": [
+        "drift race 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-heist",
+      "keywords": [
+        "pocket heist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/timeline-conqueror",
+      "keywords": [
+        "timeline conqueror"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/turbo-hills-rider",
+      "keywords": [
+        "turbo hills rider"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mini-golf-tour",
+      "keywords": [
+        "mini golf tour"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/color-by-number-petal",
+      "keywords": [
+        "color by number petal"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vial-sort",
+      "keywords": [
+        "vial sort"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/coinfall-fantasy-idle",
+      "keywords": [
+        "coinfall fantasy idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rocky-canyon",
+      "keywords": [
+        "rocky canyon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/granny-vs-grandpa-living-room-battles",
+      "keywords": [
+        "granny vs grandpa living room battles"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fragile-freight",
+      "keywords": [
+        "fragile freight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gakkul-2",
+      "keywords": [
+        "gakkul 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mancala-online-classic-board-game",
+      "keywords": [
+        "mancala online classic board game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-arena-io",
+      "keywords": [
+        "snake arena io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-survivor-swarm",
+      "keywords": [
+        "neon survivor swarm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ocean-speed-bingo-relaxed-11",
+      "keywords": [
+        "ocean speed bingo relaxed 11"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lagoon-resort-tycoon",
+      "keywords": [
+        "lagoon resort tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lemon-empire",
+      "keywords": [
+        "lemon empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tasty-penguin",
+      "keywords": [
+        "tasty penguin"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-football-league",
+      "keywords": [
+        "pocket football league"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bouncler",
+      "keywords": [
+        "bouncler"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kingdom-cup",
+      "keywords": [
+        "kingdom cup"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-weave",
+      "keywords": [
+        "neon weave"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flappy-rocket",
+      "keywords": [
+        "flappy rocket"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/molecule-3d",
+      "keywords": [
+        "molecule 3d"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "chicco s trucking",
+    "pizza rush",
+    "flux puzzle by sufet",
+    "squishy dumplings",
+    "jinxed jump",
+    "fletchfight",
+    "ant carry party",
+    "parking jam red car escape",
+    "black signal last extraction",
+    "disaster island last one standing",
+    "clear snow town simulator",
+    "core drill",
+    "vector rush",
+    "darts pro challenge",
+    "how to catch a human",
+    "gulp jam",
+    "crossy hopper",
+    "darts master",
+    "codonauts",
+    "the lantern diver",
+    "rainline",
+    "backyard gridiron",
+    "storm golf",
+    "cue quest 8 ball pool",
+    "paper plane wind path",
+    "storm the wall",
+    "suika merge fruit drop",
+    "balkanska pravila",
+    "hungry snail",
+    "blink test odd one out",
+    "tap arcade",
+    "drone simulator fpv racing",
+    "not an archaeologist",
+    "obby keyboard ride",
+    "chameleon",
+    "christmas games",
+    "pinball pit",
+    "sunset katana 2",
+    "convoy jam",
+    "hardwood hustle",
+    "night checkpoint",
+    "safe cracker",
+    "tiny dino park",
+    "kompang hero",
+    "torchfall",
+    "le tailleur de nuages",
+    "door tech simulator",
+    "steam warriors arcade",
+    "regolith",
+    "drift race 2",
+    "pocket heist",
+    "timeline conqueror",
+    "turbo hills rider",
+    "mini golf tour",
+    "color by number petal",
+    "vial sort",
+    "coinfall fantasy idle",
+    "rocky canyon",
+    "granny vs grandpa living room battles",
+    "fragile freight",
+    "gakkul 2",
+    "mancala online classic board game",
+    "snake arena io",
+    "neon survivor swarm",
+    "ocean speed bingo relaxed 11",
+    "lagoon resort tycoon",
+    "lemon empire",
+    "tasty penguin",
+    "pocket football league",
+    "bouncler",
+    "kingdom cup",
+    "neon weave",
+    "flappy rocket",
+    "molecule 3d"
+  ]
+}

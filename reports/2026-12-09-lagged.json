@@ -1,0 +1,45 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-09",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/little-city-merge",
+      "keywords": [
+        "little city merge"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/xmas-shift-run",
+      "keywords": [
+        "xmas shift run"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/honey-hex",
+      "keywords": [
+        "honey hex"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/glam-chic-corporate-aesthetic",
+      "keywords": [
+        "glam chic corporate aesthetic"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/tablanette",
+      "keywords": [
+        "tablanette"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "little city merge",
+    "xmas shift run",
+    "honey hex",
+    "glam chic corporate aesthetic",
+    "tablanette"
+  ]
+}
