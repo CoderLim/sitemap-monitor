@@ -1,0 +1,24 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-10",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/cookie-runner",
+      "keywords": [
+        "cookie runner"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/tiny-fossil-hunter",
+      "keywords": [
+        "tiny fossil hunter"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "cookie runner",
+    "tiny fossil hunter"
+  ]
+}

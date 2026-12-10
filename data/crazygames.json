@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-09T01:43:39.675899+00:00",
+  "fetched_at": "2026-12-10T06:08:40.532943+00:00",
   "baseline": false,
   "urls": [
     {
@@ -245,6 +245,10 @@
     },
     {
       "url": "https://www.crazygames.com/sitemap/games/49",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/sitemap/games/50",
       "keywords": []
     },
     {
@@ -2763,6 +2767,12 @@
       "url": "https://www.crazygames.com/game/grow-defense",
       "keywords": [
         "grow defense"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/forward-assault",
+      "keywords": [
+        "forward assault"
       ]
     },
     {
@@ -16056,12 +16066,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/game/mystic-soccer",
-      "keywords": [
-        "mystic soccer"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/game/rovercraft",
       "keywords": [
         "rovercraft"
@@ -25506,6 +25510,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/travel-merge-family",
+      "keywords": [
+        "travel merge family"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/world-conquest",
       "keywords": [
         "world conquest"
@@ -28884,6 +28894,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/cozy-thread",
+      "keywords": [
+        "cozy thread"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/1-gun-dmg",
       "keywords": [
         "1 gun dmg"
@@ -29148,9 +29164,21 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/palm-isles-csj",
+      "keywords": [
+        "palm isles csj"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/waste-to-wow",
       "keywords": [
         "waste to wow"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/gravity-sandbox-hd-luo",
+      "keywords": [
+        "gravity sandbox hd luo"
       ]
     },
     {
@@ -29199,6 +29227,12 @@
       "url": "https://www.crazygames.com/game/wizardos-io",
       "keywords": [
         "wizardos io"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/bolt-spell",
+      "keywords": [
+        "bolt spell"
       ]
     },
     {
@@ -29340,6 +29374,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/star-reign-tpd",
+      "keywords": [
+        "star reign tpd"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/london-tube-simulator-3d",
       "keywords": [
         "london tube simulator 3d"
@@ -29382,15 +29422,33 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/police-car-simulator-openworld",
+      "keywords": [
+        "police car simulator openworld"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/galaxy-chaos-sandbox",
       "keywords": [
         "galaxy chaos sandbox"
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/rallyx-badminton",
+      "keywords": [
+        "rallyx badminton"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/runebound-depths-emc",
       "keywords": [
         "runebound depths emc"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/bloom-market-tycoon",
+      "keywords": [
+        "bloom market tycoon"
       ]
     },
     {
@@ -29472,6 +29530,18 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/mini-troops-of-tower-siege-bul",
+      "keywords": [
+        "mini troops of tower siege bul"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/coastfall-drone-strike-ypa",
+      "keywords": [
+        "coastfall drone strike ypa"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/pool-rescue",
       "keywords": [
         "pool rescue"
@@ -29538,6 +29608,30 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/dig-and-discover",
+      "keywords": [
+        "dig and discover"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/full-send-moto-adw",
+      "keywords": [
+        "full send moto adw"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/red-bus-simulator-3d",
+      "keywords": [
+        "red bus simulator 3d"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rat-with-a-gun-xje",
+      "keywords": [
+        "rat with a gun xje"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/obby-scan-for-egg",
       "keywords": [
         "obby scan for egg"
@@ -29568,15 +29662,33 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/asmr-christmas-makeover",
+      "keywords": [
+        "asmr christmas makeover"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/medieval-army-conquest",
       "keywords": [
         "medieval army conquest"
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/last-frontier-cym",
+      "keywords": [
+        "last frontier cym"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/planefire-ww2-dogfight",
       "keywords": [
         "planefire ww2 dogfight"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/funny-battle-simulator-3",
+      "keywords": [
+        "funny battle simulator 3"
       ]
     },
     {
@@ -30898,6 +31010,10 @@
       "keywords": []
     },
     {
+      "url": "https://www.crazygames.com/t/gun/6",
+      "keywords": []
+    },
+    {
       "url": "https://www.crazygames.com/t/animal",
       "keywords": [
         "animal"
@@ -31249,6 +31365,10 @@
     },
     {
       "url": "https://www.crazygames.com/t/business/3",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/business/4",
       "keywords": []
     },
     {
@@ -31874,6 +31994,10 @@
       "keywords": []
     },
     {
+      "url": "https://www.crazygames.com/t/premium/5",
+      "keywords": []
+    },
+    {
       "url": "https://www.crazygames.com/t/quiz",
       "keywords": [
         "quiz"
@@ -31936,16 +32060,6 @@
       "keywords": [
         "sniper"
       ]
-    },
-    {
-      "url": "https://www.crazygames.com/t/play-and-upgrade",
-      "keywords": [
-        "play and upgrade"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/t/play-and-upgrade/2",
-      "keywords": []
     },
     {
       "url": "https://www.crazygames.com/t/battle-royale",
@@ -32306,6 +32420,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/t/play-and-upgrade",
+      "keywords": [
+        "play and upgrade"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/t/mmo1",
       "keywords": [
         "mmo1"
@@ -32519,6 +32639,10 @@
     },
     {
       "url": "https://www.crazygames.com/c/action/13",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/c/action/14",
       "keywords": []
     },
     {

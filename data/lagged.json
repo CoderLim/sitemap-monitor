@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-09T01:43:39.675899+00:00",
+  "fetched_at": "2026-12-10T06:08:40.532943+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68770,6 +68770,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/cookie-runner",
+      "keywords": [
+        "cookie runner"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/halloween-snake",
       "keywords": [
         "halloween snake"
@@ -68863,6 +68869,12 @@
       "url": "https://lagged.com/en/g/loot-hole",
       "keywords": [
         "loot hole"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/tiny-fossil-hunter",
+      "keywords": [
+        "tiny fossil hunter"
       ]
     },
     {

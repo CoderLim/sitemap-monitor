@@ -1,8 +1,26 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-09T01:43:39.675899+00:00",
+  "fetched_at": "2026-12-10T06:08:40.532943+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/block-rp",
+      "keywords": [
+        "block rp"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/tidy-up-store",
+      "keywords": [
+        "tidy up store"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/windlings",
+      "keywords": [
+        "windlings"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/lumatopia",
       "keywords": [
@@ -268,12 +286,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/windlings",
-      "keywords": [
-        "windlings"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/butterfly-catch",
       "keywords": [
         "butterfly catch"
@@ -343,12 +355,6 @@
       "url": "https://poki.com/en/g/city-coloring",
       "keywords": [
         "city coloring"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/block-rp",
-      "keywords": [
-        "block rp"
       ]
     },
     {
