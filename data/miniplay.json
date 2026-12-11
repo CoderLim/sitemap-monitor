@@ -1,8 +1,38 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-10T06:08:40.532943+00:00",
+  "fetched_at": "2026-12-11T07:57:44.672139+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/the-2011-jupiter-incident",
+      "keywords": [
+        "the 2011 jupiter incident"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/meme-dash-battle-2",
+      "keywords": [
+        "meme dash battle 2"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/underground-2-revived",
+      "keywords": [
+        "underground 2 revived"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/basket-blitz",
+      "keywords": [
+        "basket blitz"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/sonic-rhythm-rush",
+      "keywords": [
+        "sonic rhythm rush"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/funcraft",
       "keywords": [
@@ -17518,12 +17548,6 @@
       ]
     },
     {
-      "url": "https://www.miniplay.com/game/basket-blitz-2",
-      "keywords": [
-        "basket blitz 2"
-      ]
-    },
-    {
       "url": "https://www.miniplay.com/game/motor-tour",
       "keywords": [
         "motor tour"
@@ -25919,12 +25943,6 @@
       "url": "https://www.miniplay.com/game/nubik-shooting-master",
       "keywords": [
         "nubik shooting master"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/rainbow-obby",
-      "keywords": [
-        "rainbow obby"
       ]
     },
     {

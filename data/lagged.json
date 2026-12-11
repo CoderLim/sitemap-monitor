@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-10T06:08:40.532943+00:00",
+  "fetched_at": "2026-12-11T07:57:44.672139+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68626,6 +68626,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/stretchy-santa",
+      "keywords": [
+        "stretchy santa"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/colourtris",
       "keywords": [
         "colourtris"
@@ -68875,6 +68881,12 @@
       "url": "https://lagged.com/en/g/tiny-fossil-hunter",
       "keywords": [
         "tiny fossil hunter"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/barbershop-simulator",
+      "keywords": [
+        "barbershop simulator"
       ]
     },
     {

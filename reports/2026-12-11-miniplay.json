@@ -1,0 +1,45 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-11",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/the-2011-jupiter-incident",
+      "keywords": [
+        "the 2011 jupiter incident"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/meme-dash-battle-2",
+      "keywords": [
+        "meme dash battle 2"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/underground-2-revived",
+      "keywords": [
+        "underground 2 revived"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/basket-blitz",
+      "keywords": [
+        "basket blitz"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/sonic-rhythm-rush",
+      "keywords": [
+        "sonic rhythm rush"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "the 2011 jupiter incident",
+    "meme dash battle 2",
+    "underground 2 revived",
+    "basket blitz",
+    "sonic rhythm rush"
+  ]
+}

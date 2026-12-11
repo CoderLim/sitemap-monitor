@@ -1,0 +1,24 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-11",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/stretchy-santa",
+      "keywords": [
+        "stretchy santa"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/barbershop-simulator",
+      "keywords": [
+        "barbershop simulator"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "stretchy santa",
+    "barbershop simulator"
+  ]
+}
