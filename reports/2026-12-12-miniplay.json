@@ -1,0 +1,52 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-12",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/multimon-io",
+      "keywords": [
+        "multimon io"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/dont-swim",
+      "keywords": [
+        "dont swim"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/auto-rush",
+      "keywords": [
+        "auto rush"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/meow-sudoku",
+      "keywords": [
+        "meow sudoku"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/supermarket-brawl",
+      "keywords": [
+        "supermarket brawl"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/mafia-life",
+      "keywords": [
+        "mafia life"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "multimon io",
+    "dont swim",
+    "auto rush",
+    "meow sudoku",
+    "supermarket brawl",
+    "mafia life"
+  ]
+}

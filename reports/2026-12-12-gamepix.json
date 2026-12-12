@@ -1,0 +1,619 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-12",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/monster-front",
+      "keywords": [
+        "monster front"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-tree-decorating",
+      "keywords": [
+        "christmas tree decorating"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/survival-desert",
+      "keywords": [
+        "survival desert"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/three-kingdoms-rush",
+      "keywords": [
+        "three kingdoms rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/heartbeat-chronicles",
+      "keywords": [
+        "heartbeat chronicles"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/grid-crush",
+      "keywords": [
+        "grid crush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-tile-master",
+      "keywords": [
+        "fruit tile master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/silence-the-bell-the-five-relics",
+      "keywords": [
+        "silence the bell the five relics"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/food-truck-rush-street-grill",
+      "keywords": [
+        "food truck rush street grill"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/screw-jam-nuts-bolts",
+      "keywords": [
+        "screw jam nuts bolts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/umbra-link",
+      "keywords": [
+        "umbra link"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/street-combat",
+      "keywords": [
+        "street combat"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-war-nations",
+      "keywords": [
+        "snake war nations"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stumps-sixes-3d",
+      "keywords": [
+        "stumps sixes 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/elemental-flow",
+      "keywords": [
+        "elemental flow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drillosaur",
+      "keywords": [
+        "drillosaur"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/razefall",
+      "keywords": [
+        "razefall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-apprentice",
+      "keywords": [
+        "the apprentice"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mosaic-grove",
+      "keywords": [
+        "mosaic grove"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rangoli-turns",
+      "keywords": [
+        "rangoli turns"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/minecart-mayhem",
+      "keywords": [
+        "minecart mayhem"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/star-garden",
+      "keywords": [
+        "star garden"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/save-the-duck-screw-puzzle",
+      "keywords": [
+        "save the duck screw puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zazamagnet",
+      "keywords": [
+        "zazamagnet"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/skyscraper-baron",
+      "keywords": [
+        "skyscraper baron"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/just-one",
+      "keywords": [
+        "just one"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/star-soccer",
+      "keywords": [
+        "star soccer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/last-broadcast",
+      "keywords": [
+        "last broadcast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/butterfly-inc",
+      "keywords": [
+        "butterfly inc"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/scale-the-wall",
+      "keywords": [
+        "scale the wall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/evergrove",
+      "keywords": [
+        "evergrove"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rocket-yard",
+      "keywords": [
+        "rocket yard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cube-crime",
+      "keywords": [
+        "cube crime"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wall-smash-run",
+      "keywords": [
+        "wall smash run"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-blade-wave",
+      "keywords": [
+        "neon blade wave"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sudoku-zen-classic",
+      "keywords": [
+        "sudoku zen classic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/alchemist-drop",
+      "keywords": [
+        "alchemist drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sand-portrait",
+      "keywords": [
+        "sand portrait"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rust-shine",
+      "keywords": [
+        "rust shine"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pawtisserie-idle-bakery",
+      "keywords": [
+        "pawtisserie idle bakery"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-drift-cyber-run",
+      "keywords": [
+        "neon drift cyber run"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dragon-feast",
+      "keywords": [
+        "dragon feast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/apex-velocity-3d",
+      "keywords": [
+        "apex velocity 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/planet-merge-drop",
+      "keywords": [
+        "planet merge drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/polarity-panic",
+      "keywords": [
+        "polarity panic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/monster-hotel",
+      "keywords": [
+        "monster hotel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nitrovenant-2",
+      "keywords": [
+        "nitrovenant 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-parkour-3d-island-platformer-adventure",
+      "keywords": [
+        "sky parkour 3d island platformer adventure"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-sixth-bell",
+      "keywords": [
+        "the sixth bell"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-dance-party",
+      "keywords": [
+        "santa dance party"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/road-to-president",
+      "keywords": [
+        "road to president"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vorbly",
+      "keywords": [
+        "vorbly"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-breaker-arcade",
+      "keywords": [
+        "neon breaker arcade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/knockout-alley",
+      "keywords": [
+        "knockout alley"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/maple-line-dispatch",
+      "keywords": [
+        "maple line dispatch"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/resolution-voxel-idle",
+      "keywords": [
+        "resolution voxel idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stacky-tower",
+      "keywords": [
+        "stacky tower"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/word-guess",
+      "keywords": [
+        "word guess"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crane-crash",
+      "keywords": [
+        "crane crash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/aadu-puli-attam-the-tiger-and-goat-game",
+      "keywords": [
+        "aadu puli attam the tiger and goat game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/home-interior-design",
+      "keywords": [
+        "home interior design"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pc-workshop-tycoon",
+      "keywords": [
+        "pc workshop tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/word-hangman-free-online-hangman-word-game",
+      "keywords": [
+        "word hangman free online hangman word game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/meow-sudoku-mania",
+      "keywords": [
+        "meow sudoku mania"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lot-escape-3d",
+      "keywords": [
+        "lot escape 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/click-and-color-dinosaur-2",
+      "keywords": [
+        "click and color dinosaur 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-hardest-ride-western-edition",
+      "keywords": [
+        "the hardest ride western edition"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kart-racing-cup",
+      "keywords": [
+        "kart racing cup"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/real-gun-sound-simulator",
+      "keywords": [
+        "real gun sound simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cocina-expres",
+      "keywords": [
+        "cocina expres"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/street-dash",
+      "keywords": [
+        "street dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pipelume",
+      "keywords": [
+        "pipelume"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/penki-2",
+      "keywords": [
+        "penki 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/anime-brawl-heroes-survivors",
+      "keywords": [
+        "anime brawl heroes survivors"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frontline-soldiers",
+      "keywords": [
+        "frontline soldiers"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/torqvale",
+      "keywords": [
+        "torqvale"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/moto-rush-highway-escape",
+      "keywords": [
+        "moto rush highway escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/saltlamp-cove",
+      "keywords": [
+        "saltlamp cove"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-hidden-objects",
+      "keywords": [
+        "christmas hidden objects"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/coin-clicker-empire",
+      "keywords": [
+        "coin clicker empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/subsidence",
+      "keywords": [
+        "subsidence"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snacklight-street",
+      "keywords": [
+        "snacklight street"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pastel-knots",
+      "keywords": [
+        "pastel knots"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cube",
+      "keywords": [
+        "cube"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frost-bridge-rivals",
+      "keywords": [
+        "frost bridge rivals"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/one-more-catnap",
+      "keywords": [
+        "one more catnap"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/still-lake",
+      "keywords": [
+        "still lake"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "monster front",
+    "christmas tree decorating",
+    "survival desert",
+    "three kingdoms rush",
+    "heartbeat chronicles",
+    "grid crush",
+    "fruit tile master",
+    "silence the bell the five relics",
+    "food truck rush street grill",
+    "screw jam nuts bolts",
+    "umbra link",
+    "street combat",
+    "snake war nations",
+    "stumps sixes 3d",
+    "elemental flow",
+    "drillosaur",
+    "razefall",
+    "the apprentice",
+    "mosaic grove",
+    "rangoli turns",
+    "minecart mayhem",
+    "star garden",
+    "save the duck screw puzzle",
+    "zazamagnet",
+    "skyscraper baron",
+    "just one",
+    "star soccer",
+    "last broadcast",
+    "butterfly inc",
+    "scale the wall",
+    "evergrove",
+    "rocket yard",
+    "cube crime",
+    "wall smash run",
+    "neon blade wave",
+    "sudoku zen classic",
+    "alchemist drop",
+    "sand portrait",
+    "rust shine",
+    "pawtisserie idle bakery",
+    "neon drift cyber run",
+    "dragon feast",
+    "apex velocity 3d",
+    "planet merge drop",
+    "polarity panic",
+    "monster hotel",
+    "nitrovenant 2",
+    "sky parkour 3d island platformer adventure",
+    "the sixth bell",
+    "santa dance party",
+    "road to president",
+    "vorbly",
+    "neon breaker arcade",
+    "knockout alley",
+    "maple line dispatch",
+    "resolution voxel idle",
+    "stacky tower",
+    "word guess",
+    "crane crash",
+    "aadu puli attam the tiger and goat game",
+    "home interior design",
+    "pc workshop tycoon",
+    "word hangman free online hangman word game",
+    "meow sudoku mania",
+    "lot escape 3d",
+    "click and color dinosaur 2",
+    "the hardest ride western edition",
+    "kart racing cup",
+    "real gun sound simulator",
+    "cocina expres",
+    "street dash",
+    "pipelume",
+    "penki 2",
+    "anime brawl heroes survivors",
+    "frontline soldiers",
+    "torqvale",
+    "moto rush highway escape",
+    "saltlamp cove",
+    "christmas hidden objects",
+    "coin clicker empire",
+    "subsidence",
+    "snacklight street",
+    "pastel knots",
+    "cube",
+    "frost bridge rivals",
+    "one more catnap",
+    "still lake"
+  ]
+}

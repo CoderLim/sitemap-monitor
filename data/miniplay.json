@@ -1,8 +1,56 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-11T07:57:44.672139+00:00",
+  "fetched_at": "2026-12-12T08:04:14.491652+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/route-66-town",
+      "keywords": [
+        "route 66 town"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/multimon-io",
+      "keywords": [
+        "multimon io"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/dont-swim",
+      "keywords": [
+        "dont swim"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/auto-rush",
+      "keywords": [
+        "auto rush"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/meow-sudoku",
+      "keywords": [
+        "meow sudoku"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/supermarket-brawl",
+      "keywords": [
+        "supermarket brawl"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/mafia-life",
+      "keywords": [
+        "mafia life"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/underground-2-revived",
+      "keywords": [
+        "underground 2 revived"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/the-2011-jupiter-incident",
       "keywords": [
@@ -13,12 +61,6 @@
       "url": "https://www.miniplay.com/game/meme-dash-battle-2",
       "keywords": [
         "meme dash battle 2"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/underground-2-revived",
-      "keywords": [
-        "underground 2 revived"
       ]
     },
     {
@@ -121,12 +163,6 @@
       "url": "https://www.miniplay.com/game/potato-peeler-tycoon",
       "keywords": [
         "potato peeler tycoon"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/route-66-town",
-      "keywords": [
-        "route 66 town"
       ]
     },
     {

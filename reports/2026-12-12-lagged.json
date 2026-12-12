@@ -1,0 +1,24 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-12",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/4x4-parking",
+      "keywords": [
+        "4x4 parking"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/octo-market-underwater-supermarket",
+      "keywords": [
+        "octo market underwater supermarket"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "4x4 parking",
+    "octo market underwater supermarket"
+  ]
+}

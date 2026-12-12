@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-11T07:57:44.672139+00:00",
+  "fetched_at": "2026-12-12T08:04:14.491652+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68680,6 +68680,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/4x4-parking",
+      "keywords": [
+        "4x4 parking"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/christmas-beats",
       "keywords": [
         "christmas beats"
@@ -68887,6 +68893,12 @@
       "url": "https://lagged.com/en/g/barbershop-simulator",
       "keywords": [
         "barbershop simulator"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/octo-market-underwater-supermarket",
+      "keywords": [
+        "octo market underwater supermarket"
       ]
     },
     {

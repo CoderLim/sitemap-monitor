@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-11T07:57:44.672139+00:00",
+  "fetched_at": "2026-12-12T08:04:14.491652+00:00",
   "baseline": false,
   "urls": [
     {
@@ -30078,6 +30078,10 @@
       "keywords": []
     },
     {
+      "url": "https://www.crazygames.com/t/mobile/52",
+      "keywords": []
+    },
+    {
       "url": "https://www.crazygames.com/t/classic",
       "keywords": [
         "classic"
@@ -30663,6 +30667,10 @@
     },
     {
       "url": "https://www.crazygames.com/t/3d/29",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/3d/30",
       "keywords": []
     },
     {
@@ -31743,6 +31751,10 @@
     },
     {
       "url": "https://www.crazygames.com/t/grow/2",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/grow/3",
       "keywords": []
     },
     {
