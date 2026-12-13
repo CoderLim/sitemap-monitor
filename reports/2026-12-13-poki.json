@@ -1,0 +1,24 @@
+{
+  "site_id": "poki",
+  "date": "2026-12-13",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://poki.com/en/g/sweet-bakery-cake-decoration",
+      "keywords": [
+        "sweet bakery cake decoration"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/pop-the-cube",
+      "keywords": [
+        "pop the cube"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "sweet bakery cake decoration",
+    "pop the cube"
+  ]
+}

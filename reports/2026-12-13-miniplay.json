@@ -1,0 +1,24 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-13",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/multimon-toss-and-tame",
+      "keywords": [
+        "multimon toss and tame"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/mine-shooter-2-noob-vs-mobs",
+      "keywords": [
+        "mine shooter 2 noob vs mobs"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "multimon toss and tame",
+    "mine shooter 2 noob vs mobs"
+  ]
+}

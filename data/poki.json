@@ -1,8 +1,20 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-12T08:04:14.491652+00:00",
+  "fetched_at": "2026-12-13T06:17:07.923312+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/sweet-bakery-cake-decoration",
+      "keywords": [
+        "sweet bakery cake decoration"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/pop-the-cube",
+      "keywords": [
+        "pop the cube"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/crazy-kaiju-3d",
       "keywords": [

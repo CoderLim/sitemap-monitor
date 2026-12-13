@@ -1,8 +1,26 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-12T08:04:14.491652+00:00",
+  "fetched_at": "2026-12-13T06:17:07.923312+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/my-perfect-theme-park-idle-tycoon",
+      "keywords": [
+        "my perfect theme park idle tycoon"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/multimon-toss-and-tame",
+      "keywords": [
+        "multimon toss and tame"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/mine-shooter-2-noob-vs-mobs",
+      "keywords": [
+        "mine shooter 2 noob vs mobs"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/route-66-town",
       "keywords": [
@@ -1843,12 +1861,6 @@
       "url": "https://www.miniplay.com/game/pizza-now",
       "keywords": [
         "pizza now"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/my-perfect-theme-park-idle-tycoon",
-      "keywords": [
-        "my perfect theme park idle tycoon"
       ]
     },
     {

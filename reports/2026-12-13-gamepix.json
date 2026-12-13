@@ -1,0 +1,913 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-13",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/can-i-leave-early",
+      "keywords": [
+        "can i leave early"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/4rids",
+      "keywords": [
+        "4rids"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/star-cricket",
+      "keywords": [
+        "star cricket"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frost-harbor",
+      "keywords": [
+        "frost harbor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/twisted-gossip",
+      "keywords": [
+        "twisted gossip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/shadow-gun-fu",
+      "keywords": [
+        "shadow gun fu"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tenfold-lane",
+      "keywords": [
+        "tenfold lane"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/switchworks",
+      "keywords": [
+        "switchworks"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/streamer-tycoon-idle",
+      "keywords": [
+        "streamer tycoon idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/another-bus-simulator",
+      "keywords": [
+        "another bus simulator"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jade-cut-tycoon",
+      "keywords": [
+        "jade cut tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-hole-3d",
+      "keywords": [
+        "neon hole 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kpgame",
+      "keywords": [
+        "kpgame"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/signal-tracker",
+      "keywords": [
+        "signal tracker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dead-internet-the-last-signal",
+      "keywords": [
+        "dead internet the last signal"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mini-golf-putt-putt-saga",
+      "keywords": [
+        "mini golf putt putt saga"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/glass-nonograms",
+      "keywords": [
+        "glass nonograms"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/my-potatoes-island",
+      "keywords": [
+        "my potatoes island"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrow-fever-tap-out-puzzle",
+      "keywords": [
+        "arrow fever tap out puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kingblue",
+      "keywords": [
+        "kingblue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zombie-war-2026",
+      "keywords": [
+        "zombie war 2026"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/escape-run-world-climb",
+      "keywords": [
+        "escape run world climb"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nutty-rush-adventure",
+      "keywords": [
+        "nutty rush adventure"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loco-workshop-build-model-trains",
+      "keywords": [
+        "loco workshop build model trains"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chesscareer",
+      "keywords": [
+        "chesscareer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vectatanks",
+      "keywords": [
+        "vectatanks"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ashen-tide",
+      "keywords": [
+        "ashen tide"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-survivors-apex-edition",
+      "keywords": [
+        "neon survivors apex edition"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cooking-utopia-restaurant-game",
+      "keywords": [
+        "cooking utopia restaurant game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/idle-game-empire",
+      "keywords": [
+        "idle game empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dash-and-slash",
+      "keywords": [
+        "dash and slash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nova-strike-escuadron-nova",
+      "keywords": [
+        "nova strike escuadron nova"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/idle-cafe-tycoon",
+      "keywords": [
+        "idle cafe tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/text-neon-jet",
+      "keywords": [
+        "text neon jet"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ludo-party",
+      "keywords": [
+        "ludo party"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/light-the-tree",
+      "keywords": [
+        "light the tree"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-buddy-idle",
+      "keywords": [
+        "pocket buddy idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/escape-from-the-chef-the-indie-runner-game",
+      "keywords": [
+        "escape from the chef the indie runner game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/harvest-rush",
+      "keywords": [
+        "harvest rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-hunt",
+      "keywords": [
+        "sky hunt"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loud-broke",
+      "keywords": [
+        "loud broke"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-tower-heist",
+      "keywords": [
+        "tiny tower heist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/night-tide-coin-pusher-dive",
+      "keywords": [
+        "night tide coin pusher dive"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/garage-hero",
+      "keywords": [
+        "garage hero"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blockquest-mystery-islands",
+      "keywords": [
+        "blockquest mystery islands"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parrcel-panic",
+      "keywords": [
+        "parrcel panic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/last-basket",
+      "keywords": [
+        "last basket"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stick-duel",
+      "keywords": [
+        "stick duel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/candy-coil",
+      "keywords": [
+        "candy coil"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/memory-game-card-flip",
+      "keywords": [
+        "memory game card flip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snow-spring-rush",
+      "keywords": [
+        "snow spring rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dotform",
+      "keywords": [
+        "dotform"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-katana",
+      "keywords": [
+        "fruit katana"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mountain-bus-driver-3d",
+      "keywords": [
+        "mountain bus driver 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cargo-cascade",
+      "keywords": [
+        "cargo cascade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mancala-online-classic-board-game",
+      "keywords": [
+        "mancala online classic board game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/super-turbo-volley",
+      "keywords": [
+        "super turbo volley"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/midnight-snack-raid",
+      "keywords": [
+        "midnight snack raid"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dark2dawn",
+      "keywords": [
+        "dark2dawn"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rooftop-royals",
+      "keywords": [
+        "rooftop royals"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stillwater",
+      "keywords": [
+        "stillwater"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/3-in-1",
+      "keywords": [
+        "3 in 1"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/haunted-mansion-escape",
+      "keywords": [
+        "haunted mansion escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tower-topple-3d",
+      "keywords": [
+        "tower topple 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/yarn-unravel",
+      "keywords": [
+        "yarn unravel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/umbral",
+      "keywords": [
+        "umbral"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/king-archery",
+      "keywords": [
+        "king archery"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wedding-buffet-tower",
+      "keywords": [
+        "wedding buffet tower"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vivafreeride-st-moritz",
+      "keywords": [
+        "vivafreeride st moritz"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/knife-bounce-tower-climb",
+      "keywords": [
+        "knife bounce tower climb"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/watch-repair-shop",
+      "keywords": [
+        "watch repair shop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/phantom-circuit-cover-strike-3d",
+      "keywords": [
+        "phantom circuit cover strike 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/black-friday-brawl",
+      "keywords": [
+        "black friday brawl"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/car-jam-escape",
+      "keywords": [
+        "car jam escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/last-lightpurple-woods-1",
+      "keywords": [
+        "last lightpurple woods 1"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stacky-delivery",
+      "keywords": [
+        "stacky delivery"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-rift-gravity-rush",
+      "keywords": [
+        "neon rift gravity rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pop-glow-clinic",
+      "keywords": [
+        "pop glow clinic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/skee-ball-clash-3d",
+      "keywords": [
+        "skee ball clash 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arany-runner",
+      "keywords": [
+        "arany runner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/quiver-strike",
+      "keywords": [
+        "quiver strike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gap-cut-mars",
+      "keywords": [
+        "gap cut mars"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jewel-rescue",
+      "keywords": [
+        "jewel rescue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jumpy-tails",
+      "keywords": [
+        "jumpy tails"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cut-spot-the-difference",
+      "keywords": [
+        "cut spot the difference"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pearl-tide",
+      "keywords": [
+        "pearl tide"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/death-signal",
+      "keywords": [
+        "death signal"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deadwood-rush",
+      "keywords": [
+        "deadwood rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mini-golf-online-free-9-hole-putting-game",
+      "keywords": [
+        "mini golf online free 9 hole putting game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrowmiz-puzzle",
+      "keywords": [
+        "arrowmiz puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merge-everything-balls",
+      "keywords": [
+        "merge everything balls"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dead-extraction-zero-hour",
+      "keywords": [
+        "dead extraction zero hour"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ring-hop-neon-pulse",
+      "keywords": [
+        "ring hop neon pulse"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gun-merge-mr-bullet",
+      "keywords": [
+        "gun merge mr bullet"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/piece-a-piece",
+      "keywords": [
+        "piece a piece"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crateworks",
+      "keywords": [
+        "crateworks"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/marzipan-lane",
+      "keywords": [
+        "marzipan lane"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/harvest-merchant",
+      "keywords": [
+        "harvest merchant"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tide-twins-merge",
+      "keywords": [
+        "tide twins merge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/basket-maze",
+      "keywords": [
+        "basket maze"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pipe-rush",
+      "keywords": [
+        "pipe rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/trap-castle-troll-platformer",
+      "keywords": [
+        "trap castle troll platformer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dead-signal-zombie-shooter-3d",
+      "keywords": [
+        "dead signal zombie shooter 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/a-line",
+      "keywords": [
+        "a line"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/farm-merge-empire",
+      "keywords": [
+        "farm merge empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deep-dig-tycoon-idle-miner",
+      "keywords": [
+        "deep dig tycoon idle miner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pro-billiards-8-ball",
+      "keywords": [
+        "pro billiards 8 ball"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/2048-steps",
+      "keywords": [
+        "2048 steps"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrow-puzzle-combo-battle",
+      "keywords": [
+        "arrow puzzle combo battle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flickhouse-darts",
+      "keywords": [
+        "flickhouse darts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/goal-guard",
+      "keywords": [
+        "goal guard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/football-goal-3d",
+      "keywords": [
+        "football goal 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/central-city",
+      "keywords": [
+        "central city"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paper-plane-sky-glide",
+      "keywords": [
+        "paper plane sky glide"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/prism-drop-relic-blast",
+      "keywords": [
+        "prism drop relic blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/master-of-the-eggs",
+      "keywords": [
+        "master of the eggs"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/word-scramble-free-online-word-scramble-game",
+      "keywords": [
+        "word scramble free online word scramble game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bubble-burrow",
+      "keywords": [
+        "bubble burrow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gridmate-chess",
+      "keywords": [
+        "gridmate chess"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bomb-blast",
+      "keywords": [
+        "bomb blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dust2dawn",
+      "keywords": [
+        "dust2dawn"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chomp-tennis",
+      "keywords": [
+        "chomp tennis"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/viking-berserker",
+      "keywords": [
+        "viking berserker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cheno-vs-reeno",
+      "keywords": [
+        "cheno vs reeno"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/abyssal-angler-pro-fishing-3d",
+      "keywords": [
+        "abyssal angler pro fishing 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbit-oddities",
+      "keywords": [
+        "orbit oddities"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cyber-cricket-mech-overdrive",
+      "keywords": [
+        "cyber cricket mech overdrive"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kiln-circuit",
+      "keywords": [
+        "kiln circuit"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dart-ranger",
+      "keywords": [
+        "dart ranger"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "can i leave early",
+    "4rids",
+    "star cricket",
+    "frost harbor",
+    "twisted gossip",
+    "shadow gun fu",
+    "tenfold lane",
+    "switchworks",
+    "streamer tycoon idle",
+    "another bus simulator",
+    "jade cut tycoon",
+    "neon hole 3d",
+    "kpgame",
+    "signal tracker",
+    "dead internet the last signal",
+    "mini golf putt putt saga",
+    "glass nonograms",
+    "my potatoes island",
+    "arrow fever tap out puzzle",
+    "kingblue",
+    "zombie war 2026",
+    "escape run world climb",
+    "nutty rush adventure",
+    "loco workshop build model trains",
+    "chesscareer",
+    "vectatanks",
+    "ashen tide",
+    "neon survivors apex edition",
+    "cooking utopia restaurant game",
+    "idle game empire",
+    "dash and slash",
+    "nova strike escuadron nova",
+    "idle cafe tycoon",
+    "text neon jet",
+    "ludo party",
+    "light the tree",
+    "pocket buddy idle",
+    "escape from the chef the indie runner game",
+    "harvest rush",
+    "sky hunt",
+    "loud broke",
+    "tiny tower heist",
+    "night tide coin pusher dive",
+    "garage hero",
+    "blockquest mystery islands",
+    "parrcel panic",
+    "last basket",
+    "stick duel",
+    "candy coil",
+    "memory game card flip",
+    "snow spring rush",
+    "dotform",
+    "fruit katana",
+    "mountain bus driver 3d",
+    "cargo cascade",
+    "mancala online classic board game",
+    "super turbo volley",
+    "midnight snack raid",
+    "dark2dawn",
+    "rooftop royals",
+    "stillwater",
+    "3 in 1",
+    "haunted mansion escape",
+    "tower topple 3d",
+    "yarn unravel",
+    "umbral",
+    "king archery",
+    "wedding buffet tower",
+    "vivafreeride st moritz",
+    "knife bounce tower climb",
+    "watch repair shop",
+    "phantom circuit cover strike 3d",
+    "black friday brawl",
+    "car jam escape",
+    "last lightpurple woods 1",
+    "stacky delivery",
+    "neon rift gravity rush",
+    "pop glow clinic",
+    "skee ball clash 3d",
+    "arany runner",
+    "quiver strike",
+    "gap cut mars",
+    "jewel rescue",
+    "jumpy tails",
+    "cut spot the difference",
+    "pearl tide",
+    "death signal",
+    "deadwood rush",
+    "mini golf online free 9 hole putting game",
+    "arrowmiz puzzle",
+    "merge everything balls",
+    "dead extraction zero hour",
+    "ring hop neon pulse",
+    "gun merge mr bullet",
+    "piece a piece",
+    "crateworks",
+    "marzipan lane",
+    "harvest merchant",
+    "tide twins merge",
+    "basket maze",
+    "pipe rush",
+    "trap castle troll platformer",
+    "dead signal zombie shooter 3d",
+    "a line",
+    "farm merge empire",
+    "deep dig tycoon idle miner",
+    "pro billiards 8 ball",
+    "2048 steps",
+    "arrow puzzle combo battle",
+    "flickhouse darts",
+    "goal guard",
+    "football goal 3d",
+    "central city",
+    "paper plane sky glide",
+    "prism drop relic blast",
+    "master of the eggs",
+    "word scramble free online word scramble game",
+    "bubble burrow",
+    "gridmate chess",
+    "bomb blast",
+    "dust2dawn",
+    "chomp tennis",
+    "viking berserker",
+    "cheno vs reeno",
+    "abyssal angler pro fishing 3d",
+    "orbit oddities",
+    "cyber cricket mech overdrive",
+    "kiln circuit",
+    "dart ranger"
+  ]
+}
