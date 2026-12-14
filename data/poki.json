@@ -1,8 +1,26 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-13T06:17:07.923312+00:00",
+  "fetched_at": "2026-12-14T06:10:47.130339+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/my-little-cafe-tycoon",
+      "keywords": [
+        "my little cafe tycoon"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/fashion-dress-up",
+      "keywords": [
+        "fashion dress up"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/sprint-bridge",
+      "keywords": [
+        "sprint bridge"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/sweet-bakery-cake-decoration",
       "keywords": [
@@ -262,12 +280,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/sprint-bridge",
-      "keywords": [
-        "sprint bridge"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/mahjong-ultimate",
       "keywords": [
         "mahjong ultimate"
@@ -301,12 +313,6 @@
       "url": "https://poki.com/en/g/power-line-tycoon",
       "keywords": [
         "power line tycoon"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/my-little-cafe-tycoon",
-      "keywords": [
-        "my little cafe tycoon"
       ]
     },
     {
