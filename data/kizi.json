@@ -1,6 +1,6 @@
 {
   "site_id": "kizi",
-  "fetched_at": "2026-12-14T06:10:47.130339+00:00",
+  "fetched_at": "2026-12-15T12:29:56.743629+00:00",
   "baseline": false,
   "urls": [
     {
@@ -36371,6 +36371,54 @@
       "url": "https://kizi.com/games/christmas-match",
       "keywords": [
         "christmas match"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/snow-fever",
+      "keywords": [
+        "snow fever"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/winter-park-3d-tile-match",
+      "keywords": [
+        "winter park 3d tile match"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/tennis-orbit",
+      "keywords": [
+        "tennis orbit"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/busy-bites-tycoon",
+      "keywords": [
+        "busy bites tycoon"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/potato-peeler-tycoon",
+      "keywords": [
+        "potato peeler tycoon"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/barbee-and-friends-cozy-winter",
+      "keywords": [
+        "barbee and friends cozy winter"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/ragdoll-throw-slingshot-3d",
+      "keywords": [
+        "ragdoll throw slingshot 3d"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/drownle",
+      "keywords": [
+        "drownle"
       ]
     }
   ]

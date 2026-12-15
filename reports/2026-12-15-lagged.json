@@ -1,0 +1,66 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-15",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/minecraft-going-balls",
+      "keywords": [
+        "minecraft going balls"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/smash-speed-2",
+      "keywords": [
+        "smash speed 2"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/fart-monkeys",
+      "keywords": [
+        "fart monkeys"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/bloxy-santa-rush",
+      "keywords": [
+        "bloxy santa rush"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/bloxy-last-stand",
+      "keywords": [
+        "bloxy last stand"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/kpop-hunters-christmas-party",
+      "keywords": [
+        "kpop hunters christmas party"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/barbee-and-friends-cozy-winter",
+      "keywords": [
+        "barbee and friends cozy winter"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/steal-a-dragon-egg",
+      "keywords": [
+        "steal a dragon egg"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "minecraft going balls",
+    "smash speed 2",
+    "fart monkeys",
+    "bloxy santa rush",
+    "bloxy last stand",
+    "kpop hunters christmas party",
+    "barbee and friends cozy winter",
+    "steal a dragon egg"
+  ]
+}

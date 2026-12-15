@@ -1,0 +1,66 @@
+{
+  "site_id": "kizi",
+  "date": "2026-12-15",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://kizi.com/games/snow-fever",
+      "keywords": [
+        "snow fever"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/winter-park-3d-tile-match",
+      "keywords": [
+        "winter park 3d tile match"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/tennis-orbit",
+      "keywords": [
+        "tennis orbit"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/busy-bites-tycoon",
+      "keywords": [
+        "busy bites tycoon"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/potato-peeler-tycoon",
+      "keywords": [
+        "potato peeler tycoon"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/barbee-and-friends-cozy-winter",
+      "keywords": [
+        "barbee and friends cozy winter"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/ragdoll-throw-slingshot-3d",
+      "keywords": [
+        "ragdoll throw slingshot 3d"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/drownle",
+      "keywords": [
+        "drownle"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "snow fever",
+    "winter park 3d tile match",
+    "tennis orbit",
+    "busy bites tycoon",
+    "potato peeler tycoon",
+    "barbee and friends cozy winter",
+    "ragdoll throw slingshot 3d",
+    "drownle"
+  ]
+}

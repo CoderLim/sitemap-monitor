@@ -1,6 +1,6 @@
 {
   "site_id": "playhop",
-  "fetched_at": "2026-12-14T06:10:47.130339+00:00",
+  "fetched_at": "2026-12-15T12:29:56.743629+00:00",
   "baseline": false,
   "urls": [
     {
@@ -2251,12 +2251,6 @@
       "url": "https://playhop.com/app/word-game-102228",
       "keywords": [
         "word game"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/hill-climb-moto-102229",
-      "keywords": [
-        "hill climb moto"
       ]
     },
     {
@@ -4745,12 +4739,6 @@
       "url": "https://playhop.com/app/chess-kings-168687",
       "keywords": [
         "chess kings"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/car-racing-168688",
-      "keywords": [
-        "car racing"
       ]
     },
     {
@@ -8045,12 +8033,6 @@
       "url": "https://playhop.com/app/girl-squad-bff-dress-up-188194",
       "keywords": [
         "girl squad bff dress up"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/anime-princess-dress-up-188196",
-      "keywords": [
-        "anime princess dress up"
       ]
     },
     {
@@ -15728,12 +15710,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/diggers-in-space-218540",
-      "keywords": [
-        "diggers in space"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/tanks-desert-war-218546",
       "keywords": [
         "tanks desert war"
@@ -21504,6 +21480,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/super-ferma-244530",
+      "keywords": [
+        "super ferma"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/robot-fighting-244624",
       "keywords": [
         "robot fighting"
@@ -22662,12 +22644,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/you-are-slime-251579",
-      "keywords": [
-        "you are slime"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/tycoon-dream-house-251587",
       "keywords": [
         "tycoon dream house"
@@ -23781,12 +23757,6 @@
       "url": "https://playhop.com/app/viktorina-klub-millionerov-257020",
       "keywords": [
         "viktorina klub millionerov"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/fun-ride-257023",
-      "keywords": [
-        "fun ride"
       ]
     },
     {
@@ -31464,12 +31434,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/russian-jcb-3d-truck-simulator-290842",
-      "keywords": [
-        "russian jcb 3d truck simulator"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/animal-kingdom-battle-simulator-3d-290845",
       "keywords": [
         "animal kingdom battle simulator 3d"
@@ -35088,12 +35052,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/detektiv-taina-doma-naprotiv-311889",
-      "keywords": [
-        "detektiv taina doma naprotiv"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/robot-designer-311896",
       "keywords": [
         "robot designer"
@@ -35721,12 +35679,6 @@
       "url": "https://playhop.com/app/face-chart-makeup-guru-327632",
       "keywords": [
         "face chart makeup guru"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/duel-tvarei-327663",
-      "keywords": [
-        "duel tvarei"
       ]
     },
     {
@@ -43998,12 +43950,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/robbie-build-ships-3d-370585",
-      "keywords": [
-        "robbie build ships 3d"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/rainbow-circle-boy-370590",
       "keywords": [
         "rainbow circle boy"
@@ -45129,12 +45075,6 @@
       "url": "https://playhop.com/app/ladybug-beauty-salon-375746",
       "keywords": [
         "ladybug beauty salon"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/stick-vs-zombies-city-escape-375767",
-      "keywords": [
-        "stick vs zombies city escape"
       ]
     },
     {
@@ -48882,12 +48822,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/prover-telefon-tantsuiushchego-zombi-388646",
-      "keywords": [
-        "prover telefon tantsuiushchego zombi"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/school-simulator-my-school-388648",
       "keywords": [
         "school simulator my school"
@@ -49368,12 +49302,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/plants-vs-zombies-yard-389875",
-      "keywords": [
-        "plants vs zombies yard"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/plants-vs-zombies-twilight-389897",
       "keywords": [
         "plants vs zombies twilight"
@@ -49599,12 +49527,6 @@
       "url": "https://playhop.com/app/super-udar-390793",
       "keywords": [
         "super udar"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/baldi-math-and-the-evil-teacher-390794",
-      "keywords": [
-        "baldi math and the evil teacher"
       ]
     },
     {
@@ -50847,12 +50769,6 @@
       "url": "https://playhop.com/app/king-of-drilling-gold-rush-394005",
       "keywords": [
         "king of drilling gold rush"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/fusion-horror-sprunki-394011",
-      "keywords": [
-        "fusion horror sprunki"
       ]
     },
     {
@@ -57996,12 +57912,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/obby-the-hole-digger-418352",
-      "keywords": [
-        "obby the hole digger"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/auto-empire-clicker-418421",
       "keywords": [
         "auto empire clicker"
@@ -58884,12 +58794,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/save-claire-421371",
-      "keywords": [
-        "save claire"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/dessert-maker-421403",
       "keywords": [
         "dessert maker"
@@ -59154,21 +59058,9 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/noob-3d-adventures-422522",
-      "keywords": [
-        "noob 3d adventures"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/defense-towers-422534",
       "keywords": [
         "defense towers"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/nabor-pasiansov-422542",
-      "keywords": [
-        "nabor pasiansov"
       ]
     },
     {
@@ -59769,12 +59661,6 @@
       "url": "https://playhop.com/app/checkers-online-whis-chat-425047",
       "keywords": [
         "checkers online whis chat"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/mobile-defense-zombie-attack-425052",
-      "keywords": [
-        "mobile defense zombie attack"
       ]
     },
     {
@@ -61207,12 +61093,6 @@
       "url": "https://playhop.com/app/among-as-430182",
       "keywords": [
         "among as"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/sprunki-sredi-nas-3d-priatki-430207",
-      "keywords": [
-        "sprunki sredi nas 3d priatki"
       ]
     },
     {
@@ -66190,12 +66070,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/kubiki-1000-3d-449326",
-      "keywords": [
-        "kubiki 1000 3d"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/nsr-street-car-racing-449371",
       "keywords": [
         "nsr street car racing"
@@ -68404,12 +68278,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/my-singing-sprunki-457530",
-      "keywords": [
-        "my singing sprunki"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/the-star-seeker-457532",
       "keywords": [
         "the star seeker"
@@ -68581,12 +68449,6 @@
       "url": "https://playhop.com/app/talking-tom-cat-calls-chat-prank-video-call-458110",
       "keywords": [
         "talking tom cat calls chat prank video call"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/squid-calls-game-chat-prank-video-call-live-458111",
-      "keywords": [
-        "squid calls game chat prank video call live"
       ]
     },
     {
@@ -69985,12 +69847,6 @@
       "url": "https://playhop.com/app/bloodmoney-463274",
       "keywords": [
         "bloodmoney"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/new-call-labubu-2048-463338",
-      "keywords": [
-        "new call labubu 2048"
       ]
     },
     {
@@ -72190,12 +72046,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/offroad-car-simulator-471489",
-      "keywords": [
-        "offroad car simulator"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/tyan-merge-471492",
       "keywords": [
         "tyan merge"
@@ -72469,12 +72319,6 @@
       "url": "https://playhop.com/app/schastlivchik-igrovye-avtomaty-472580",
       "keywords": [
         "schastlivchik igrovye avtomaty"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/naughty-baby-3d-daddy-zoo-fun-472581",
-      "keywords": [
-        "naughty baby 3d daddy zoo fun"
       ]
     },
     {
@@ -73288,12 +73132,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/asteroid-attack-475219",
-      "keywords": [
-        "asteroid attack"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/mahjong-super-match-475245",
       "keywords": [
         "mahjong super match"
@@ -73471,12 +73309,6 @@
       "url": "https://playhop.com/app/world-war-475929",
       "keywords": [
         "world war"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/survive-99-nights-in-forest-save-brainrot-online-475937",
-      "keywords": [
-        "survive 99 nights in forest save brainrot online"
       ]
     },
     {
@@ -79264,12 +79096,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/moi-sportzal-magnat-501634",
-      "keywords": [
-        "moi sportzal magnat"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/mermaid-muse-501660",
       "keywords": [
         "mermaid muse"
@@ -80998,12 +80824,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/winter-adventures-3-in-a-row-507241",
-      "keywords": [
-        "winter adventures 3 in a row"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/collect-and-remove-3-fruits-507286",
       "keywords": [
         "collect and remove 3 fruits"
@@ -81037,12 +80857,6 @@
       "url": "https://playhop.com/app/zombie-strike-507379",
       "keywords": [
         "zombie strike"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/find-7-differences-507407",
-      "keywords": [
-        "find 7 differences"
       ]
     },
     {
@@ -87648,12 +87462,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/riot-block-c-535875",
-      "keywords": [
-        "riot block c"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/1-keyboard-escape-asmr-candy-and-chocolate-535906",
       "keywords": [
         "1 keyboard escape asmr candy and chocolate"
@@ -89148,12 +88956,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/banana-mayhem-541005",
-      "keywords": [
-        "banana mayhem"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/potions-color-sorting-541026",
       "keywords": [
         "potions color sorting"
@@ -89673,12 +89475,6 @@
       "url": "https://playhop.com/app/simuliator-temshchika-542512",
       "keywords": [
         "simuliator temshchika"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/obby-1-speed-crunchy-butter-escape-542532",
-      "keywords": [
-        "obby 1 speed crunchy butter escape"
       ]
     },
     {
@@ -91686,12 +91482,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/shinobi-clicker-idle-549185",
-      "keywords": [
-        "shinobi clicker idle"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/sprunki-plants-vs-zombies-550179",
       "keywords": [
         "sprunki plants vs zombies"
@@ -91815,12 +91605,6 @@
       "url": "https://playhop.com/app/300-shkolnykh-voprosov-550345",
       "keywords": [
         "300 shkolnykh voprosov"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/kaplia-zhizni-550352",
-      "keywords": [
-        "kaplia zhizni"
       ]
     },
     {
@@ -93582,6 +93366,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/shellers-555323",
+      "keywords": [
+        "shellers"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/merge-pickaxes-555324",
       "keywords": [
         "merge pickaxes"
@@ -93615,12 +93405,6 @@
       "url": "https://playhop.com/app/spiral-ball-tower-bubble-fortress-555414",
       "keywords": [
         "spiral ball tower bubble fortress"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/color-sticks-idle-555419",
-      "keywords": [
-        "color sticks idle"
       ]
     },
     {
@@ -94050,12 +93834,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/knight-path-to-legend-557467",
-      "keywords": [
-        "knight path to legend"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/snake-autopilot-557623",
       "keywords": [
         "snake autopilot"
@@ -94419,12 +94197,6 @@
       "url": "https://playhop.com/app/clear-the-arrows-559399",
       "keywords": [
         "clear the arrows"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/supermarket-guard-559432",
-      "keywords": [
-        "supermarket guard"
       ]
     },
     {
@@ -95676,6 +95448,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/the-world-of-animals-collect-the-chains-563621",
+      "keywords": [
+        "the world of animals collect the chains"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/jewel-pixel-art-sort-puzzle-563634",
       "keywords": [
         "jewel pixel art sort puzzle"
@@ -95697,12 +95475,6 @@
       "url": "https://playhop.com/app/obby-1-shrink-per-step-563728",
       "keywords": [
         "obby 1 shrink per step"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/imperiia-67-pridorozhnyi-magnat-563729",
-      "keywords": [
-        "imperiia 67 pridorozhnyi magnat"
       ]
     },
     {
@@ -96108,12 +95880,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/juicy-drop-fruit-fusion-565246",
-      "keywords": [
-        "juicy drop fruit fusion"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/squish-fnaf-huggy-sprunki-digital-circus-pvz-565256",
       "keywords": [
         "squish fnaf huggy sprunki digital circus pvz"
@@ -96480,6 +96246,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/antomals-566634",
+      "keywords": [
+        "antomals"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/merge-soviet-cartoons-566649",
       "keywords": [
         "merge soviet cartoons"
@@ -96651,12 +96423,6 @@
       "url": "https://playhop.com/app/traffic-manager-567113",
       "keywords": [
         "traffic manager"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/boom-block-567124",
-      "keywords": [
-        "boom block"
       ]
     },
     {
@@ -98268,12 +98034,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/destroy-pixels-memes-and-your-photos-586900",
-      "keywords": [
-        "destroy pixels memes and your photos"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/cannon-chaos-smash-them-all-586912",
       "keywords": [
         "cannon chaos smash them all"
@@ -98562,6 +98322,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/rush-drop-online-589620",
+      "keywords": [
+        "rush drop online"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/kin-bekon-589777",
       "keywords": [
         "kin bekon"
@@ -98823,12 +98589,6 @@
       "url": "https://playhop.com/app/osman-tush-baldi-neighbor-591986",
       "keywords": [
         "osman tush baldi neighbor"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/malenkie-uzhasy-592031",
-      "keywords": [
-        "malenkie uzhasy"
       ]
     },
     {
@@ -99132,12 +98892,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/obbi-pobeg-iz-shkoly-1-skorost-594214",
-      "keywords": [
-        "obbi pobeg iz shkoly 1 skorost"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/alchemists-tower-594223",
       "keywords": [
         "alchemists tower"
@@ -99249,12 +99003,6 @@
       "url": "https://playhop.com/app/jump-and-smash-car-crash-test-595126",
       "keywords": [
         "jump and smash car crash test"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/squad-busters-evoliutsiia-595135",
-      "keywords": [
-        "squad busters evoliutsiia"
       ]
     },
     {
@@ -99750,6 +99498,12 @@
       ]
     },
     {
+      "url": "https://playhop.com/app/arena-rogalik-neonovye-tanki-598754",
+      "keywords": [
+        "arena rogalik neonovye tanki"
+      ]
+    },
+    {
       "url": "https://playhop.com/app/zombie-click-598776",
       "keywords": [
         "zombie click"
@@ -100188,12 +99942,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/city-drift-master-601901",
-      "keywords": [
-        "city drift master"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/ty-ne-proidesh-vse-30-601978",
       "keywords": [
         "ty ne proidesh vse 30"
@@ -100227,12 +99975,6 @@
       "url": "https://playhop.com/app/sell-ores-602264",
       "keywords": [
         "sell ores"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/scent-cipher-602268",
-      "keywords": [
-        "scent cipher"
       ]
     },
     {
@@ -100653,12 +100395,6 @@
       "url": "https://playhop.com/app/nefritovyi-khram-605660",
       "keywords": [
         "nefritovyi khram"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/ants-the-great-trail-605690",
-      "keywords": [
-        "ants the great trail"
       ]
     },
     {
@@ -101508,12 +101244,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/veiper-pobeg-iz-tiurmy-613146",
-      "keywords": [
-        "veiper pobeg iz tiurmy"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/death-race-car-destruction-613276",
       "keywords": [
         "death race car destruction"
@@ -101661,12 +101391,6 @@
       "url": "https://playhop.com/app/standcraft-614207",
       "keywords": [
         "standcraft"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/sabotage-on-the-ship-614343",
-      "keywords": [
-        "sabotage on the ship"
       ]
     },
     {
@@ -101823,6 +101547,12 @@
       "url": "https://playhop.com/app/skin-merge-cases-knives-and-battles-615993",
       "keywords": [
         "skin merge cases knives and battles"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/obby-run-and-collect-cars-616002",
+      "keywords": [
+        "obby run and collect cars"
       ]
     },
     {
@@ -102270,12 +102000,6 @@
       ]
     },
     {
-      "url": "https://playhop.com/app/merge-coffee-house-620126",
-      "keywords": [
-        "merge coffee house"
-      ]
-    },
-    {
       "url": "https://playhop.com/app/grand-drive-auto-vice-miami-620193",
       "keywords": [
         "grand drive auto vice miami"
@@ -102579,12 +102303,6 @@
       "url": "https://playhop.com/app/hidden-object-to-grandma-623622",
       "keywords": [
         "hidden object to grandma"
-      ]
-    },
-    {
-      "url": "https://playhop.com/app/car-evo-car-evolution-623863",
-      "keywords": [
-        "car evo car evolution"
       ]
     },
     {
@@ -103083,6 +102801,12 @@
       "url": "https://playhop.com/app/jurassic-monster-world-648140",
       "keywords": [
         "jurassic monster world"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/capybara-simulator-my-pets-649552",
+      "keywords": [
+        "capybara simulator my pets"
       ]
     },
     {

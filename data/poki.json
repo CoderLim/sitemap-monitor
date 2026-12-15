@@ -1,8 +1,20 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-14T06:10:47.130339+00:00",
+  "fetched_at": "2026-12-15T12:29:56.743629+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/shopping-cat-jam",
+      "keywords": [
+        "shopping cat jam"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/dino-survivor",
+      "keywords": [
+        "dino survivor"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/my-little-cafe-tycoon",
       "keywords": [
@@ -571,12 +583,6 @@
       "url": "https://poki.com/en/g/pilot-life",
       "keywords": [
         "pilot life"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/mountain-climb-stunt",
-      "keywords": [
-        "mountain climb stunt"
       ]
     },
     {
