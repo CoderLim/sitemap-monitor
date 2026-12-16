@@ -1,0 +1,24 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-16",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/obby--jump-for-animals",
+      "keywords": [
+        "obby jump for animals"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/deer-hunting-wild-hunter-3d",
+      "keywords": [
+        "deer hunting wild hunter 3d"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "obby jump for animals",
+    "deer hunting wild hunter 3d"
+  ]
+}

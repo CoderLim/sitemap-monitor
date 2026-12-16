@@ -1,8 +1,26 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-15T12:29:56.743629+00:00",
+  "fetched_at": "2026-12-16T07:38:28.198903+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/critters-evolution",
+      "keywords": [
+        "critters evolution"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/blocklifeio",
+      "keywords": [
+        "blocklifeio"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/snake-2048",
+      "keywords": [
+        "snake 2048"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/shopping-cat-jam",
       "keywords": [
@@ -238,12 +256,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/snake-2048",
-      "keywords": [
-        "snake 2048"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/machine-eater",
       "keywords": [
         "machine eater"
@@ -385,12 +397,6 @@
       "url": "https://poki.com/en/g/city-destruction",
       "keywords": [
         "city destruction"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/critters-evolution",
-      "keywords": [
-        "critters evolution"
       ]
     },
     {
@@ -586,12 +592,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/beat-builder",
-      "keywords": [
-        "beat builder"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/theft-city",
       "keywords": [
         "theft city"
@@ -613,12 +613,6 @@
       "url": "https://poki.com/en/g/ghost-rush",
       "keywords": [
         "ghost rush"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/the-last-living",
-      "keywords": [
-        "the last living"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-15T12:29:56.743629+00:00",
+  "fetched_at": "2026-12-16T07:38:28.198903+00:00",
   "baseline": false,
   "urls": [
     {
@@ -28168,12 +28168,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/game/nightz-io-jtj",
-      "keywords": [
-        "nightz io jtj"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/game/chest-captain-idle-rpg",
       "keywords": [
         "chest captain idle rpg"
@@ -32674,12 +32668,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/t/christmas",
-      "keywords": [
-        "christmas"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/t/mini",
       "keywords": [
         "mini"
@@ -32731,6 +32719,12 @@
       "url": "https://www.crazygames.com/t/halloween",
       "keywords": [
         "halloween"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/christmas",
+      "keywords": [
+        "christmas"
       ]
     },
     {
