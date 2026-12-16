@@ -3,6 +3,82 @@
   "date": "2026-12-16",
   "error": null,
   "is_baseline": false,
-  "new_urls": [],
-  "new_keywords": []
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/the-useless-game-eww",
+      "keywords": [
+        "the useless game eww"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/final-checkpoint-kpv",
+      "keywords": [
+        "final checkpoint kpv"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/helicopter-flight-pilot-simulator",
+      "keywords": [
+        "helicopter flight pilot simulator"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/nuke-boss",
+      "keywords": [
+        "nuke boss"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/powder-lab-sandbox",
+      "keywords": [
+        "powder lab sandbox"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rarest-wins-lpa",
+      "keywords": [
+        "rarest wins lpa"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rise-of-spider-king",
+      "keywords": [
+        "rise of spider king"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/pop-the-jelly-islands",
+      "keywords": [
+        "pop the jelly islands"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/eight-billion-gifts",
+      "keywords": [
+        "eight billion gifts"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/popstar-dress-up",
+      "keywords": [
+        "popstar dress up"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/tycoon/3",
+      "keywords": []
+    }
+  ],
+  "new_keywords": [
+    "the useless game eww",
+    "final checkpoint kpv",
+    "helicopter flight pilot simulator",
+    "nuke boss",
+    "powder lab sandbox",
+    "rarest wins lpa",
+    "rise of spider king",
+    "pop the jelly islands",
+    "eight billion gifts",
+    "popstar dress up"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-16T07:38:28.198903+00:00",
+  "fetched_at": "2026-12-16T22:56:49.851180+00:00",
   "baseline": false,
   "urls": [
     {
@@ -69058,6 +69058,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/chimney-challenge",
+      "keywords": [
+        "chimney challenge"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/barbee-and-friends-cozy-winter",
       "keywords": [
         "barbee and friends cozy winter"
@@ -69067,6 +69073,12 @@
       "url": "https://lagged.com/en/g/steal-a-dragon-egg",
       "keywords": [
         "steal a dragon egg"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/hidden-objects--the-holiday-heist",
+      "keywords": [
+        "hidden objects the holiday heist"
       ]
     },
     {

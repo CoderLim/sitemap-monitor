@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-16T07:38:28.198903+00:00",
+  "fetched_at": "2026-12-16T22:56:49.851180+00:00",
   "baseline": false,
   "urls": [
     {
@@ -27724,6 +27724,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/the-useless-game-eww",
+      "keywords": [
+        "the useless game eww"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/dalkom-cafe-vzm",
       "keywords": [
         "dalkom cafe vzm"
@@ -29476,6 +29482,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/final-checkpoint-kpv",
+      "keywords": [
+        "final checkpoint kpv"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/deep-dig-usj",
       "keywords": [
         "deep dig usj"
@@ -29701,6 +29713,12 @@
       "url": "https://www.crazygames.com/game/kaiju-grow",
       "keywords": [
         "kaiju grow"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/helicopter-flight-pilot-simulator",
+      "keywords": [
+        "helicopter flight pilot simulator"
       ]
     },
     {
@@ -29956,6 +29974,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/nuke-boss",
+      "keywords": [
+        "nuke boss"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/blacktop-3s-ppy",
       "keywords": [
         "blacktop 3s ppy"
@@ -30040,6 +30064,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/powder-lab-sandbox",
+      "keywords": [
+        "powder lab sandbox"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/crazy-hangman",
       "keywords": [
         "crazy hangman"
@@ -30073,6 +30103,12 @@
       "url": "https://www.crazygames.com/game/fish-the-sea",
       "keywords": [
         "fish the sea"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rarest-wins-lpa",
+      "keywords": [
+        "rarest wins lpa"
       ]
     },
     {
@@ -30115,6 +30151,12 @@
       "url": "https://www.crazygames.com/game/sky-stunt-race",
       "keywords": [
         "sky stunt race"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/rise-of-spider-king",
+      "keywords": [
+        "rise of spider king"
       ]
     },
     {
@@ -30178,6 +30220,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/pop-the-jelly-islands",
+      "keywords": [
+        "pop the jelly islands"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/happy-catch",
       "keywords": [
         "happy catch"
@@ -30199,6 +30247,18 @@
       "url": "https://www.crazygames.com/game/stamp-peel",
       "keywords": [
         "stamp peel"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/eight-billion-gifts",
+      "keywords": [
+        "eight billion gifts"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/popstar-dress-up",
+      "keywords": [
+        "popstar dress up"
       ]
     },
     {
@@ -31682,6 +31742,10 @@
       "keywords": []
     },
     {
+      "url": "https://www.crazygames.com/t/tycoon/3",
+      "keywords": []
+    },
+    {
       "url": "https://www.crazygames.com/t/management",
       "keywords": [
         "management"
@@ -32110,6 +32174,12 @@
     {
       "url": "https://www.crazygames.com/t/grow/3",
       "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/co-op",
+      "keywords": [
+        "co op"
+      ]
     },
     {
       "url": "https://www.crazygames.com/t/destroy",
@@ -32601,12 +32671,6 @@
       "url": "https://www.crazygames.com/t/boat",
       "keywords": [
         "boat"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/t/co-op",
-      "keywords": [
-        "co op"
       ]
     },
     {
