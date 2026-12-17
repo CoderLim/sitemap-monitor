@@ -1,0 +1,59 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-17",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/crazy-taxi",
+      "keywords": [
+        "crazy taxi"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/wobrix-io",
+      "keywords": [
+        "wobrix io"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/solar-smash-annihilation",
+      "keywords": [
+        "solar smash annihilation"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/fnf-multiplayer",
+      "keywords": [
+        "fnf multiplayer"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/nose-blackhead-removal",
+      "keywords": [
+        "nose blackhead removal"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/christmas-match",
+      "keywords": [
+        "christmas match"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/asmr-slice-relax",
+      "keywords": [
+        "asmr slice relax"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "crazy taxi",
+    "wobrix io",
+    "solar smash annihilation",
+    "fnf multiplayer",
+    "nose blackhead removal",
+    "christmas match",
+    "asmr slice relax"
+  ]
+}

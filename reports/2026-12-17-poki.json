@@ -1,0 +1,31 @@
+{
+  "site_id": "poki",
+  "date": "2026-12-17",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://poki.com/en/g/talking-tom-cooking-corner",
+      "keywords": [
+        "talking tom cooking corner"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/diva-bracelet-studio",
+      "keywords": [
+        "diva bracelet studio"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/brainrot-digger",
+      "keywords": [
+        "brainrot digger"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "talking tom cooking corner",
+    "diva bracelet studio",
+    "brainrot digger"
+  ]
+}

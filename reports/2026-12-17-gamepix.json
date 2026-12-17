@@ -1,0 +1,717 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-17",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/molecule-3d",
+      "keywords": [
+        "molecule 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/doodle-driver",
+      "keywords": [
+        "doodle driver"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/midnight-cascade",
+      "keywords": [
+        "midnight cascade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lost-sold",
+      "keywords": [
+        "lost sold"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merge-blaze",
+      "keywords": [
+        "merge blaze"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ant-kingdom-under-the-hill",
+      "keywords": [
+        "ant kingdom under the hill"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stick-shadow-legends",
+      "keywords": [
+        "stick shadow legends"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-prism-overdrive-100",
+      "keywords": [
+        "neon prism overdrive 100"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frost-trails",
+      "keywords": [
+        "frost trails"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/add-me-up",
+      "keywords": [
+        "add me up"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zendrive-sonsuz-otoban",
+      "keywords": [
+        "zendrive sonsuz otoban"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spark-swarm",
+      "keywords": [
+        "spark swarm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ant-trail",
+      "keywords": [
+        "ant trail"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deep-dig-3d",
+      "keywords": [
+        "deep dig 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zombie-forest-zombie-shooter",
+      "keywords": [
+        "zombie forest zombie shooter"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/coin-cascade",
+      "keywords": [
+        "coin cascade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/virus-takeover-io",
+      "keywords": [
+        "virus takeover io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cloud-floors",
+      "keywords": [
+        "cloud floors"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-moto-cyber-rush-3d",
+      "keywords": [
+        "neon moto cyber rush 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fourteen-grounds-cricket-3d",
+      "keywords": [
+        "fourteen grounds cricket 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lost-winter-flesh-and-frost",
+      "keywords": [
+        "lost winter flesh and frost"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbit-factory",
+      "keywords": [
+        "orbit factory"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lattice-run",
+      "keywords": [
+        "lattice run"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/castle-brick-blast",
+      "keywords": [
+        "castle brick blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lightpath",
+      "keywords": [
+        "lightpath"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/toward-the-summit",
+      "keywords": [
+        "toward the summit"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rickshaw-rumble-3d",
+      "keywords": [
+        "rickshaw rumble 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/one-oven-kitchen",
+      "keywords": [
+        "one oven kitchen"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/circle-kill",
+      "keywords": [
+        "circle kill"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nimbrelle-sky-paths",
+      "keywords": [
+        "nimbrelle sky paths"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/moon-cleaner-rockonaut",
+      "keywords": [
+        "moon cleaner rockonaut"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-merge-mania-watermelon-king",
+      "keywords": [
+        "fruit merge mania watermelon king"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/raft-days",
+      "keywords": [
+        "raft days"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sprouty-town",
+      "keywords": [
+        "sprouty town"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paws-pals-match-puzzle",
+      "keywords": [
+        "paws pals match puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/braces-boss",
+      "keywords": [
+        "braces boss"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cat-bowling-strike",
+      "keywords": [
+        "cat bowling strike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/glide-circuit",
+      "keywords": [
+        "glide circuit"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cat-rail-rescue",
+      "keywords": [
+        "cat rail rescue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/abhimart",
+      "keywords": [
+        "abhimart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/silverline",
+      "keywords": [
+        "silverline"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/slime-lab-merge",
+      "keywords": [
+        "slime lab merge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/we-come-in-peace",
+      "keywords": [
+        "we come in peace"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sausage-man-adventure",
+      "keywords": [
+        "sausage man adventure"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/upgrade-to-the-top-game",
+      "keywords": [
+        "upgrade to the top game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/void-vanguard",
+      "keywords": [
+        "void vanguard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cozy-screw-jam",
+      "keywords": [
+        "cozy screw jam"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/heliofront-war-command-2",
+      "keywords": [
+        "heliofront war command 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kart-battle-arena",
+      "keywords": [
+        "kart battle arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dragon-roost-merge-defense",
+      "keywords": [
+        "dragon roost merge defense"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbit-salvage",
+      "keywords": [
+        "orbit salvage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merge-gems",
+      "keywords": [
+        "merge gems"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tower-garden-defense",
+      "keywords": [
+        "tower garden defense"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-listener-wrong-door",
+      "keywords": [
+        "the listener wrong door"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/busy-ants",
+      "keywords": [
+        "busy ants"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blade-spinner-3d-6000-draw-arena-clash",
+      "keywords": [
+        "blade spinner 3d 6000 draw arena clash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/space-shooter-galaxy-blast",
+      "keywords": [
+        "space shooter galaxy blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mech-strike-frozen-sky",
+      "keywords": [
+        "mech strike frozen sky"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/may-mochi",
+      "keywords": [
+        "may mochi"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bastion-merge-tower-defense",
+      "keywords": [
+        "bastion merge tower defense"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deep-claw",
+      "keywords": [
+        "deep claw"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/x-ray-scanner",
+      "keywords": [
+        "x ray scanner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cute-aquarium-triple-match",
+      "keywords": [
+        "cute aquarium triple match"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/top-rush-car",
+      "keywords": [
+        "top rush car"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/laneway-links",
+      "keywords": [
+        "laneway links"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbix",
+      "keywords": [
+        "orbix"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/find-gatotopo",
+      "keywords": [
+        "find gatotopo"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merry-merge-ornament-drop",
+      "keywords": [
+        "merry merge ornament drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pull-io",
+      "keywords": [
+        "pull io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/triviaguess",
+      "keywords": [
+        "triviaguess"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tray",
+      "keywords": [
+        "tray"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/istanbul-corn-hero",
+      "keywords": [
+        "istanbul corn hero"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/veloce-gp",
+      "keywords": [
+        "veloce gp"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ducky-drift",
+      "keywords": [
+        "ducky drift"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chomp-tennis",
+      "keywords": [
+        "chomp tennis"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/card-club-369",
+      "keywords": [
+        "card club 369"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/clockwork-sanctum",
+      "keywords": [
+        "clockwork sanctum"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sliding-puzzle-portal-gardens",
+      "keywords": [
+        "sliding puzzle portal gardens"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parking-tangle",
+      "keywords": [
+        "parking tangle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/last-metro",
+      "keywords": [
+        "last metro"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/goal-guard",
+      "keywords": [
+        "goal guard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/missile-dodge-x",
+      "keywords": [
+        "missile dodge x"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stunt-bike",
+      "keywords": [
+        "stunt bike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/paw-post",
+      "keywords": [
+        "paw post"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/penalty-kick-master-3d",
+      "keywords": [
+        "penalty kick master 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-gift-drop",
+      "keywords": [
+        "santa s gift drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/starline-breaker",
+      "keywords": [
+        "starline breaker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/match-a-pose",
+      "keywords": [
+        "match a pose"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nadir-bathysphere-rpg",
+      "keywords": [
+        "nadir bathysphere rpg"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-piano-tiles-3d-cyber-beat",
+      "keywords": [
+        "neon piano tiles 3d cyber beat"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cozy-knit-3d-6000-yarn-sort-wool-jam",
+      "keywords": [
+        "cozy knit 3d 6000 yarn sort wool jam"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/language-broker",
+      "keywords": [
+        "language broker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/realistic-3d-bowling-strike-master-golden-championship",
+      "keywords": [
+        "realistic 3d bowling strike master golden championship"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cityhole",
+      "keywords": [
+        "cityhole"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fruit-arrow",
+      "keywords": [
+        "fruit arrow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrow-puzzle-combo-battle",
+      "keywords": [
+        "arrow puzzle combo battle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/putot",
+      "keywords": [
+        "putot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/knuckle-run",
+      "keywords": [
+        "knuckle run"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cursed-outfitters-no-refunds",
+      "keywords": [
+        "cursed outfitters no refunds"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-minefield",
+      "keywords": [
+        "neon minefield"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pastel-knots",
+      "keywords": [
+        "pastel knots"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "molecule 3d",
+    "doodle driver",
+    "midnight cascade",
+    "lost sold",
+    "merge blaze",
+    "ant kingdom under the hill",
+    "stick shadow legends",
+    "neon prism overdrive 100",
+    "frost trails",
+    "add me up",
+    "zendrive sonsuz otoban",
+    "spark swarm",
+    "ant trail",
+    "deep dig 3d",
+    "zombie forest zombie shooter",
+    "coin cascade",
+    "virus takeover io",
+    "cloud floors",
+    "neon moto cyber rush 3d",
+    "fourteen grounds cricket 3d",
+    "lost winter flesh and frost",
+    "orbit factory",
+    "lattice run",
+    "castle brick blast",
+    "lightpath",
+    "toward the summit",
+    "rickshaw rumble 3d",
+    "one oven kitchen",
+    "circle kill",
+    "nimbrelle sky paths",
+    "moon cleaner rockonaut",
+    "fruit merge mania watermelon king",
+    "raft days",
+    "sprouty town",
+    "paws pals match puzzle",
+    "braces boss",
+    "cat bowling strike",
+    "glide circuit",
+    "cat rail rescue",
+    "abhimart",
+    "silverline",
+    "slime lab merge",
+    "we come in peace",
+    "sausage man adventure",
+    "upgrade to the top game",
+    "void vanguard",
+    "cozy screw jam",
+    "heliofront war command 2",
+    "kart battle arena",
+    "dragon roost merge defense",
+    "orbit salvage",
+    "merge gems",
+    "tower garden defense",
+    "the listener wrong door",
+    "busy ants",
+    "blade spinner 3d 6000 draw arena clash",
+    "space shooter galaxy blast",
+    "mech strike frozen sky",
+    "may mochi",
+    "bastion merge tower defense",
+    "deep claw",
+    "x ray scanner",
+    "cute aquarium triple match",
+    "top rush car",
+    "laneway links",
+    "orbix",
+    "find gatotopo",
+    "merry merge ornament drop",
+    "pull io",
+    "triviaguess",
+    "tray",
+    "istanbul corn hero",
+    "veloce gp",
+    "ducky drift",
+    "chomp tennis",
+    "card club 369",
+    "clockwork sanctum",
+    "sliding puzzle portal gardens",
+    "parking tangle",
+    "last metro",
+    "goal guard",
+    "missile dodge x",
+    "stunt bike",
+    "paw post",
+    "penalty kick master 3d",
+    "santa s gift drop",
+    "starline breaker",
+    "match a pose",
+    "nadir bathysphere rpg",
+    "neon piano tiles 3d cyber beat",
+    "cozy knit 3d 6000 yarn sort wool jam",
+    "language broker",
+    "realistic 3d bowling strike master golden championship",
+    "cityhole",
+    "fruit arrow",
+    "arrow puzzle combo battle",
+    "putot",
+    "knuckle run",
+    "cursed outfitters no refunds",
+    "neon minefield",
+    "pastel knots"
+  ]
+}

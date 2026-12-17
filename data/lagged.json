@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-16T22:56:49.851180+00:00",
+  "fetched_at": "2026-12-17T20:23:18.310895+00:00",
   "baseline": false,
   "urls": [
     {
@@ -69013,6 +69013,12 @@
       "url": "https://lagged.com/en/g/noob-car-builder",
       "keywords": [
         "noob car builder"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/christmas-snake-run",
+      "keywords": [
+        "christmas snake run"
       ]
     },
     {

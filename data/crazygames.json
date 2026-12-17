@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-16T22:56:49.851180+00:00",
+  "fetched_at": "2026-12-17T20:23:18.310895+00:00",
   "baseline": false,
   "urls": [
     {
@@ -249,6 +249,10 @@
     },
     {
       "url": "https://www.crazygames.com/sitemap/games/50",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/sitemap/games/51",
       "keywords": []
     },
     {
@@ -3241,6 +3245,12 @@
       "url": "https://www.crazygames.com/game/mountain-operation",
       "keywords": [
         "mountain operation"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/cricket-world-cup",
+      "keywords": [
+        "cricket world cup"
       ]
     },
     {
@@ -12721,12 +12731,6 @@
       "url": "https://www.crazygames.com/game/color-farm",
       "keywords": [
         "color farm"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/game/king-s-landing---arcade-idle",
-      "keywords": [
-        "king s landing arcade idle"
       ]
     },
     {
@@ -27118,12 +27122,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/game/reel-rich-idle-fishing",
-      "keywords": [
-        "reel rich idle fishing"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/game/don-t-trust-the-tutorial-igy",
       "keywords": [
         "don t trust the tutorial igy"
@@ -28084,6 +28082,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/make-a-dress",
+      "keywords": [
+        "make a dress"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/blockforge-ypb",
       "keywords": [
         "blockforge ypb"
@@ -28447,6 +28451,12 @@
       "url": "https://www.crazygames.com/game/zero-gravity-battleground",
       "keywords": [
         "zero gravity battleground"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/grand-survival-cfk",
+      "keywords": [
+        "grand survival cfk"
       ]
     },
     {
@@ -29716,6 +29726,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/don-t-drop-the-cargo-fvh",
+      "keywords": [
+        "don t drop the cargo fvh"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/helicopter-flight-pilot-simulator",
       "keywords": [
         "helicopter flight pilot simulator"
@@ -30166,6 +30182,18 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/my-mochi",
+      "keywords": [
+        "my mochi"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/shiro-spider-hero",
+      "keywords": [
+        "shiro spider hero"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/airport-tycoon-iwz",
       "keywords": [
         "airport tycoon iwz"
@@ -30202,6 +30230,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/ferry-empire-tycoon",
+      "keywords": [
+        "ferry empire tycoon"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/rollworks-dice-clicker",
       "keywords": [
         "rollworks dice clicker"
@@ -30214,9 +30248,21 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/stickman-vs-giants",
+      "keywords": [
+        "stickman vs giants"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/hookshift-wby",
       "keywords": [
         "hookshift wby"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/blocklands-smash-sandbox",
+      "keywords": [
+        "blocklands smash sandbox"
       ]
     },
     {
@@ -30229,6 +30275,12 @@
       "url": "https://www.crazygames.com/game/happy-catch",
       "keywords": [
         "happy catch"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/siren-rush-iln",
+      "keywords": [
+        "siren rush iln"
       ]
     },
     {
@@ -30259,6 +30311,18 @@
       "url": "https://www.crazygames.com/game/popstar-dress-up",
       "keywords": [
         "popstar dress up"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/strike-or-shatter",
+      "keywords": [
+        "strike or shatter"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/steez-gag",
+      "keywords": [
+        "steez gag"
       ]
     },
     {
@@ -30769,6 +30833,10 @@
     },
     {
       "url": "https://www.crazygames.com/t/physics/8",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/physics/9",
       "keywords": []
     },
     {
@@ -32902,6 +32970,10 @@
       "keywords": []
     },
     {
+      "url": "https://www.crazygames.com/t/fashion/3",
+      "keywords": []
+    },
+    {
       "url": "https://www.crazygames.com/t/makeup",
       "keywords": [
         "makeup"
@@ -32974,6 +33046,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/t/cricket",
+      "keywords": [
+        "cricket"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/t/train-your-brain",
       "keywords": [
         "train your brain"
@@ -32999,12 +33077,6 @@
       "url": "https://www.crazygames.com/t/adrenaline",
       "keywords": [
         "adrenaline"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/t/cricket",
-      "keywords": [
-        "cricket"
       ]
     },
     {
