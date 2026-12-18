@@ -1,8 +1,26 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-17T20:23:18.310895+00:00",
+  "fetched_at": "2026-12-18T20:23:58.246119+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/jelly-diy-master",
+      "keywords": [
+        "jelly diy master"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/boba-please",
+      "keywords": [
+        "boba please"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/jumpy-tower",
+      "keywords": [
+        "jumpy tower"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/talking-tom-cooking-corner",
       "keywords": [
@@ -277,12 +295,6 @@
       "url": "https://poki.com/en/g/machine-eater",
       "keywords": [
         "machine eater"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/boba-please",
-      "keywords": [
-        "boba please"
       ]
     },
     {

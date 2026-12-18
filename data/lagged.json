@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-17T20:23:18.310895+00:00",
+  "fetched_at": "2026-12-18T20:23:58.246119+00:00",
   "baseline": false,
   "urls": [
     {
@@ -68827,6 +68827,12 @@
       "url": "https://lagged.com/en/g/honey-hex",
       "keywords": [
         "honey hex"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/burger-stack-xxl",
+      "keywords": [
+        "burger stack xxl"
       ]
     },
     {
