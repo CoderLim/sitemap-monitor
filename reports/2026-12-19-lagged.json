@@ -1,0 +1,66 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-19",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/kitty-corners-catdoku-puzzle",
+      "keywords": [
+        "kitty corners catdoku puzzle"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/cork--cauldron",
+      "keywords": [
+        "cork cauldron"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/obby-build-a-pyramid",
+      "keywords": [
+        "obby build a pyramid"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/cube-rivals",
+      "keywords": [
+        "cube rivals"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/1-speed-superhero-obby",
+      "keywords": [
+        "1 speed superhero obby"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/besties-sunset-scooter-rider",
+      "keywords": [
+        "besties sunset scooter rider"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/santa-sleigh-racing",
+      "keywords": [
+        "santa sleigh racing"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/animal-hospital-anomaly-online",
+      "keywords": [
+        "animal hospital anomaly online"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "kitty corners catdoku puzzle",
+    "cork cauldron",
+    "obby build a pyramid",
+    "cube rivals",
+    "1 speed superhero obby",
+    "besties sunset scooter rider",
+    "santa sleigh racing",
+    "animal hospital anomaly online"
+  ]
+}
