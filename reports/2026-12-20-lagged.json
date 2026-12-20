@@ -1,0 +1,31 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-20",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/wildblocks--a-tiny-living-world",
+      "keywords": [
+        "wildblocks a tiny living world"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/rim-rebels-3v3",
+      "keywords": [
+        "rim rebels 3v3"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/trending-aesthetic-fashion-wheels",
+      "keywords": [
+        "trending aesthetic fashion wheels"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "wildblocks a tiny living world",
+    "rim rebels 3v3",
+    "trending aesthetic fashion wheels"
+  ]
+}

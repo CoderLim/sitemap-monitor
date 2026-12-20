@@ -1,8 +1,20 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-19T19:36:50.852055+00:00",
+  "fetched_at": "2026-12-20T19:51:32.974977+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/blab-stealth",
+      "keywords": [
+        "blab stealth"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/crown-city",
+      "keywords": [
+        "crown city"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/merge-battler",
       "keywords": [
@@ -253,12 +265,6 @@
       "url": "https://poki.com/en/g/claw-defense",
       "keywords": [
         "claw defense"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/crown-city",
-      "keywords": [
-        "crown city"
       ]
     },
     {

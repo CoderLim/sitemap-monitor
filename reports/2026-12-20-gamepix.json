@@ -1,0 +1,612 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-20",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/core-rush-deep-drill-miner",
+      "keywords": [
+        "core rush deep drill miner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tic-tac-toe-afterglow",
+      "keywords": [
+        "tic tac toe afterglow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tidyrail-lost-found",
+      "keywords": [
+        "tidyrail lost found"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cosmo-colony",
+      "keywords": [
+        "cosmo colony"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mini-golf-island",
+      "keywords": [
+        "mini golf island"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tower-demolisher",
+      "keywords": [
+        "tower demolisher"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cripta-dos-ecos",
+      "keywords": [
+        "cripta dos ecos"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blackhead-removal-game",
+      "keywords": [
+        "blackhead removal game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/umbra-blades-cursed-flip",
+      "keywords": [
+        "umbra blades cursed flip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/brick-climber",
+      "keywords": [
+        "brick climber"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/animals-fight",
+      "keywords": [
+        "animals fight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jungle-dash-heroes",
+      "keywords": [
+        "jungle dash heroes"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbfall",
+      "keywords": [
+        "orbfall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/word-scramble-rush",
+      "keywords": [
+        "word scramble rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blockforge",
+      "keywords": [
+        "blockforge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-gift-factory",
+      "keywords": [
+        "santa s gift factory"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/shipwreck-dig",
+      "keywords": [
+        "shipwreck dig"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puff-drop",
+      "keywords": [
+        "puff drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/koshary-rush",
+      "keywords": [
+        "koshary rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-drop-bombs",
+      "keywords": [
+        "sky drop bombs"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loothitch",
+      "keywords": [
+        "loothitch"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/zazagolf",
+      "keywords": [
+        "zazagolf"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/quiz-journey-trivia-adventure",
+      "keywords": [
+        "quiz journey trivia adventure"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/perfect-park",
+      "keywords": [
+        "perfect park"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sled-fox",
+      "keywords": [
+        "sled fox"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/baby-clover-s-christmas-cake",
+      "keywords": [
+        "baby clover s christmas cake"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blight",
+      "keywords": [
+        "blight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/prism-pulses",
+      "keywords": [
+        "prism pulses"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ox-gamepix",
+      "keywords": [
+        "ox gamepix"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lantern-keepers-nightfall",
+      "keywords": [
+        "lantern keepers nightfall"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puffloop-grove",
+      "keywords": [
+        "puffloop grove"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/white-cloud-the-oblivion-surveyor",
+      "keywords": [
+        "white cloud the oblivion surveyor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/void-tether-eclipse",
+      "keywords": [
+        "void tether eclipse"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/game-set-rivolta",
+      "keywords": [
+        "game set rivolta"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/prism-flow",
+      "keywords": [
+        "prism flow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/inkwind",
+      "keywords": [
+        "inkwind"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/afterlight",
+      "keywords": [
+        "afterlight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrow-workshop",
+      "keywords": [
+        "arrow workshop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/plus-1-tnt-ore-rush",
+      "keywords": [
+        "plus 1 tnt ore rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/turbo-traffic-racer",
+      "keywords": [
+        "turbo traffic racer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fairies-memory-match",
+      "keywords": [
+        "fairies memory match"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-water-sort-3d-color-lab",
+      "keywords": [
+        "neon water sort 3d color lab"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/delivery-next-door",
+      "keywords": [
+        "delivery next door"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nightfall-pool-one-more-rack",
+      "keywords": [
+        "nightfall pool one more rack"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/turbo-kart-clash-3d",
+      "keywords": [
+        "turbo kart clash 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jigsaw-sudoku",
+      "keywords": [
+        "jigsaw sudoku"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/firefly-frog",
+      "keywords": [
+        "firefly frog"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wake-rivals",
+      "keywords": [
+        "wake rivals"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sunpatch-tiles",
+      "keywords": [
+        "sunpatch tiles"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pore-pop-squeeze-clinic",
+      "keywords": [
+        "pore pop squeeze clinic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cat-cube-crush",
+      "keywords": [
+        "cat cube crush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jigsaw-mender-mosaic-puzzle",
+      "keywords": [
+        "jigsaw mender mosaic puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wormpath",
+      "keywords": [
+        "wormpath"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-koi-pond-cozy-idle",
+      "keywords": [
+        "pocket koi pond cozy idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cue-8-ball-duel",
+      "keywords": [
+        "cue 8 ball duel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deep-dig-tycoon-idle-miner",
+      "keywords": [
+        "deep dig tycoon idle miner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/knock-putt-mini-golf-tour",
+      "keywords": [
+        "knock putt mini golf tour"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hotel-valet-parking",
+      "keywords": [
+        "hotel valet parking"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-whiskers",
+      "keywords": [
+        "sky whiskers"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stop-doomsday",
+      "keywords": [
+        "stop doomsday"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/midnight-asphalt",
+      "keywords": [
+        "midnight asphalt"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/junkyard-empire",
+      "keywords": [
+        "junkyard empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bannerbloom",
+      "keywords": [
+        "bannerbloom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/road-star-sky-rush",
+      "keywords": [
+        "road star sky rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nebula-runner",
+      "keywords": [
+        "nebula runner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/metro-dash",
+      "keywords": [
+        "metro dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/constellune",
+      "keywords": [
+        "constellune"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mimic-mart",
+      "keywords": [
+        "mimic mart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/screw-pop-3d",
+      "keywords": [
+        "screw pop 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-spot-the-difference",
+      "keywords": [
+        "christmas spot the difference"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/galaxy-invaders-game",
+      "keywords": [
+        "galaxy invaders game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/15-second-takoyaki-stand",
+      "keywords": [
+        "15 second takoyaki stand"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/heliofront-hypercar-pursuit-3d",
+      "keywords": [
+        "heliofront hypercar pursuit 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mini-rush-game",
+      "keywords": [
+        "mini rush game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bowling-alley",
+      "keywords": [
+        "bowling alley"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/polar-kart",
+      "keywords": [
+        "polar kart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/point-catcher",
+      "keywords": [
+        "point catcher"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flappy-santa-sky-rush",
+      "keywords": [
+        "flappy santa sky rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rm-street-drive",
+      "keywords": [
+        "rm street drive"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blast",
+      "keywords": [
+        "blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/voxelia",
+      "keywords": [
+        "voxelia"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mumbasa-city",
+      "keywords": [
+        "mumbasa city"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bloobi-boop",
+      "keywords": [
+        "bloobi boop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/red-light-green-light",
+      "keywords": [
+        "red light green light"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/realistic-3d-dragon-egg-gem-bubble-shooter-volcano-temple",
+      "keywords": [
+        "realistic 3d dragon egg gem bubble shooter volcano temple"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/critter-corner-shop",
+      "keywords": [
+        "critter corner shop"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "core rush deep drill miner",
+    "tic tac toe afterglow",
+    "tidyrail lost found",
+    "cosmo colony",
+    "mini golf island",
+    "tower demolisher",
+    "cripta dos ecos",
+    "blackhead removal game",
+    "umbra blades cursed flip",
+    "brick climber",
+    "animals fight",
+    "jungle dash heroes",
+    "orbfall",
+    "word scramble rush",
+    "blockforge",
+    "santa s gift factory",
+    "shipwreck dig",
+    "puff drop",
+    "koshary rush",
+    "sky drop bombs",
+    "loothitch",
+    "zazagolf",
+    "quiz journey trivia adventure",
+    "perfect park",
+    "sled fox",
+    "baby clover s christmas cake",
+    "blight",
+    "prism pulses",
+    "ox gamepix",
+    "lantern keepers nightfall",
+    "puffloop grove",
+    "white cloud the oblivion surveyor",
+    "void tether eclipse",
+    "game set rivolta",
+    "prism flow",
+    "inkwind",
+    "afterlight",
+    "arrow workshop",
+    "plus 1 tnt ore rush",
+    "turbo traffic racer",
+    "fairies memory match",
+    "neon water sort 3d color lab",
+    "delivery next door",
+    "nightfall pool one more rack",
+    "turbo kart clash 3d",
+    "jigsaw sudoku",
+    "firefly frog",
+    "wake rivals",
+    "sunpatch tiles",
+    "pore pop squeeze clinic",
+    "cat cube crush",
+    "jigsaw mender mosaic puzzle",
+    "wormpath",
+    "pocket koi pond cozy idle",
+    "cue 8 ball duel",
+    "deep dig tycoon idle miner",
+    "knock putt mini golf tour",
+    "hotel valet parking",
+    "sky whiskers",
+    "stop doomsday",
+    "midnight asphalt",
+    "junkyard empire",
+    "bannerbloom",
+    "road star sky rush",
+    "nebula runner",
+    "metro dash",
+    "constellune",
+    "mimic mart",
+    "screw pop 3d",
+    "christmas spot the difference",
+    "galaxy invaders game",
+    "15 second takoyaki stand",
+    "heliofront hypercar pursuit 3d",
+    "mini rush game",
+    "bowling alley",
+    "polar kart",
+    "point catcher",
+    "flappy santa sky rush",
+    "rm street drive",
+    "blast",
+    "voxelia",
+    "mumbasa city",
+    "bloobi boop",
+    "red light green light",
+    "realistic 3d dragon egg gem bubble shooter volcano temple",
+    "critter corner shop"
+  ]
+}
