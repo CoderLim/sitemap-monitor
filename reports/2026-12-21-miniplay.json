@@ -1,0 +1,73 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-21",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/aftershock",
+      "keywords": [
+        "aftershock"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/ear-cleaner",
+      "keywords": [
+        "ear cleaner"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/enem-io",
+      "keywords": [
+        "enem io"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/capybara-simulator-my-pets",
+      "keywords": [
+        "capybara simulator my pets"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/vikings-monster-catch",
+      "keywords": [
+        "vikings monster catch"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/city-smash",
+      "keywords": [
+        "city smash"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/tinygods",
+      "keywords": [
+        "tinygods"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/sand-loop-flow",
+      "keywords": [
+        "sand loop flow"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/ragdoll-wallop",
+      "keywords": [
+        "ragdoll wallop"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "aftershock",
+    "ear cleaner",
+    "enem io",
+    "capybara simulator my pets",
+    "vikings monster catch",
+    "city smash",
+    "tinygods",
+    "sand loop flow",
+    "ragdoll wallop"
+  ]
+}

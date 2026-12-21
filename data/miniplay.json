@@ -1,8 +1,68 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-20T19:51:32.974977+00:00",
+  "fetched_at": "2026-12-21T22:52:29.963637+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/aftershock",
+      "keywords": [
+        "aftershock"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/ear-cleaner",
+      "keywords": [
+        "ear cleaner"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/nose-blackhead-removal",
+      "keywords": [
+        "nose blackhead removal"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/enem-io",
+      "keywords": [
+        "enem io"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/capybara-simulator-my-pets",
+      "keywords": [
+        "capybara simulator my pets"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/vikings-monster-catch",
+      "keywords": [
+        "vikings monster catch"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/city-smash",
+      "keywords": [
+        "city smash"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/tinygods",
+      "keywords": [
+        "tinygods"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/sand-loop-flow",
+      "keywords": [
+        "sand loop flow"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/ragdoll-wallop",
+      "keywords": [
+        "ragdoll wallop"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/crazy-taxi",
       "keywords": [
@@ -25,12 +85,6 @@
       "url": "https://www.miniplay.com/game/fnf-multiplayer",
       "keywords": [
         "fnf multiplayer"
-      ]
-    },
-    {
-      "url": "https://www.miniplay.com/game/nose-blackhead-removal",
-      "keywords": [
-        "nose blackhead removal"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "site_id": "kizi",
-  "fetched_at": "2026-12-20T19:51:32.974977+00:00",
+  "fetched_at": "2026-12-21T22:52:29.963637+00:00",
   "baseline": false,
   "urls": [
     {
@@ -7595,12 +7595,6 @@
       "url": "https://kizi.com/games/stickman-army-the-defenders",
       "keywords": [
         "stickman army the defenders"
-      ]
-    },
-    {
-      "url": "https://kizi.com/games/towers-vs-ice-cubes",
-      "keywords": [
-        "towers vs ice cubes"
       ]
     },
     {
@@ -33110,12 +33104,6 @@
       ]
     },
     {
-      "url": "https://kizi.com/games/steal-brainrot-duel",
-      "keywords": [
-        "steal brainrot duel"
-      ]
-    },
-    {
       "url": "https://kizi.com/games/frost-land-snow-survival",
       "keywords": [
         "frost land snow survival"
@@ -33701,12 +33689,6 @@
       "url": "https://kizi.com/games/woods-of-nevia-forest-survival",
       "keywords": [
         "woods of nevia forest survival"
-      ]
-    },
-    {
-      "url": "https://kizi.com/games/steal-brainrot-eggs",
-      "keywords": [
-        "steal brainrot eggs"
       ]
     },
     {
@@ -36419,6 +36401,66 @@
       "url": "https://kizi.com/games/drownle",
       "keywords": [
         "drownle"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/santa-christmas-opera",
+      "keywords": [
+        "santa christmas opera"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/k-pop-hunters-christmas-party",
+      "keywords": [
+        "k pop hunters christmas party"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/santa-rockstar-dx",
+      "keywords": [
+        "santa rockstar dx"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/mirage-stop",
+      "keywords": [
+        "mirage stop"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/lampbearer",
+      "keywords": [
+        "lampbearer"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/snow-rescue",
+      "keywords": [
+        "snow rescue"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/snow-rush-3d",
+      "keywords": [
+        "snow rush 3d"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/parcelstorm",
+      "keywords": [
+        "parcelstorm"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/fish-sort",
+      "keywords": [
+        "fish sort"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/downhill-snowboard",
+      "keywords": [
+        "downhill snowboard"
       ]
     }
   ]

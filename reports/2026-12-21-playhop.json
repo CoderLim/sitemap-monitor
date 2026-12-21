@@ -1,0 +1,31 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-21",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/lopni-puzyri-584795",
+      "keywords": [
+        "lopni puzyri"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/merge-ores-reach-the-last-one-591119",
+      "keywords": [
+        "merge ores reach the last one"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bitva-sundukov-602689",
+      "keywords": [
+        "bitva sundukov"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "lopni puzyri",
+    "merge ores reach the last one",
+    "bitva sundukov"
+  ]
+}

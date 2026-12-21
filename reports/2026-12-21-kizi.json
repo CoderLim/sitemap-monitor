@@ -1,0 +1,80 @@
+{
+  "site_id": "kizi",
+  "date": "2026-12-21",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://kizi.com/games/santa-christmas-opera",
+      "keywords": [
+        "santa christmas opera"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/k-pop-hunters-christmas-party",
+      "keywords": [
+        "k pop hunters christmas party"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/santa-rockstar-dx",
+      "keywords": [
+        "santa rockstar dx"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/mirage-stop",
+      "keywords": [
+        "mirage stop"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/lampbearer",
+      "keywords": [
+        "lampbearer"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/snow-rescue",
+      "keywords": [
+        "snow rescue"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/snow-rush-3d",
+      "keywords": [
+        "snow rush 3d"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/parcelstorm",
+      "keywords": [
+        "parcelstorm"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/fish-sort",
+      "keywords": [
+        "fish sort"
+      ]
+    },
+    {
+      "url": "https://kizi.com/games/downhill-snowboard",
+      "keywords": [
+        "downhill snowboard"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "santa christmas opera",
+    "k pop hunters christmas party",
+    "santa rockstar dx",
+    "mirage stop",
+    "lampbearer",
+    "snow rescue",
+    "snow rush 3d",
+    "parcelstorm",
+    "fish sort",
+    "downhill snowboard"
+  ]
+}

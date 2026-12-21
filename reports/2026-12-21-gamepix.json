@@ -1,0 +1,808 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-21",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/parkour-race-proto",
+      "keywords": [
+        "parkour race proto"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/my-style-hotel-empire",
+      "keywords": [
+        "my style hotel empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/police-car-games-police-game",
+      "keywords": [
+        "police car games police game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/perfect-tidy",
+      "keywords": [
+        "perfect tidy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blast-resort",
+      "keywords": [
+        "blast resort"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/immortal-sect-idle",
+      "keywords": [
+        "immortal sect idle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rune-realms-sovereign",
+      "keywords": [
+        "rune realms sovereign"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/trick-your-brain-puzzle",
+      "keywords": [
+        "trick your brain puzzle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nimbo-s-rain-garden",
+      "keywords": [
+        "nimbo s rain garden"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snowball-strike",
+      "keywords": [
+        "snowball strike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stack-bounce-3d",
+      "keywords": [
+        "stack bounce 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crispy-squishy",
+      "keywords": [
+        "crispy squishy"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jelly-flask",
+      "keywords": [
+        "jelly flask"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/braveward",
+      "keywords": [
+        "braveward"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kitty-drop",
+      "keywords": [
+        "kitty drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crownhorde",
+      "keywords": [
+        "crownhorde"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cooking-utopia-restaurant-game",
+      "keywords": [
+        "cooking utopia restaurant game"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-hidden-objects",
+      "keywords": [
+        "christmas hidden objects"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/veloce-gp",
+      "keywords": [
+        "veloce gp"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/digit-works",
+      "keywords": [
+        "digit works"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/beauty-salon-roselin",
+      "keywords": [
+        "beauty salon roselin"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kingblue",
+      "keywords": [
+        "kingblue"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/joker-encore",
+      "keywords": [
+        "joker encore"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/primordia",
+      "keywords": [
+        "primordia"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/match-pop-blast",
+      "keywords": [
+        "match pop blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dino-memory-find-dragon",
+      "keywords": [
+        "dino memory find dragon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frost-trails",
+      "keywords": [
+        "frost trails"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merging-easter-eggs",
+      "keywords": [
+        "merging easter eggs"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/line-escape",
+      "keywords": [
+        "line escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sky-strike",
+      "keywords": [
+        "sky strike"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dune-brigade",
+      "keywords": [
+        "dune brigade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-clicker",
+      "keywords": [
+        "santa clicker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deer-hunting-wild-hunter-3d",
+      "keywords": [
+        "deer hunting wild hunter 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blendlings",
+      "keywords": [
+        "blendlings"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/grow-a-garden-tycoon",
+      "keywords": [
+        "grow a garden tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/arrow-oasis",
+      "keywords": [
+        "arrow oasis"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blitz-t20-cricket-league",
+      "keywords": [
+        "blitz t20 cricket league"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/volt-vanguard",
+      "keywords": [
+        "volt vanguard"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/vanquish",
+      "keywords": [
+        "vanquish"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rip-that-parcel",
+      "keywords": [
+        "rip that parcel"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/candy-coil-retro",
+      "keywords": [
+        "candy coil retro"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bird-blitz",
+      "keywords": [
+        "bird blitz"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/traffic-chase",
+      "keywords": [
+        "traffic chase"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/recycling-empire",
+      "keywords": [
+        "recycling empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lumen-reef-sea-sort",
+      "keywords": [
+        "lumen reef sea sort"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/recall-arena",
+      "keywords": [
+        "recall arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pond-archer-wind-reading-archery",
+      "keywords": [
+        "pond archer wind reading archery"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/initial-3d-drift",
+      "keywords": [
+        "initial 3d drift"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/grime-blaster-survivors",
+      "keywords": [
+        "grime blaster survivors"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/last-circle-arena",
+      "keywords": [
+        "last circle arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/domino-park",
+      "keywords": [
+        "domino park"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/horde-bowl",
+      "keywords": [
+        "horde bowl"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/street-dash",
+      "keywords": [
+        "street dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-siege",
+      "keywords": [
+        "neon siege"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/one-stroke-exorcist",
+      "keywords": [
+        "one stroke exorcist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/block-sort-master",
+      "keywords": [
+        "block sort master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/doodle-strike-2027",
+      "keywords": [
+        "doodle strike 2027"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fox-chase-runner",
+      "keywords": [
+        "fox chase runner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fossil-wake-dino-dig",
+      "keywords": [
+        "fossil wake dino dig"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hot-plates-co-op-kitchen",
+      "keywords": [
+        "hot plates co op kitchen"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/turbo-drift-sky-highway",
+      "keywords": [
+        "turbo drift sky highway"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puzzle-journey-challenge",
+      "keywords": [
+        "puzzle journey challenge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/idol-dream",
+      "keywords": [
+        "idol dream"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rubik-master-ai",
+      "keywords": [
+        "rubik master ai"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hyperglyph",
+      "keywords": [
+        "hyperglyph"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/lucky-gold-rush",
+      "keywords": [
+        "lucky gold rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pinbloom",
+      "keywords": [
+        "pinbloom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/milk-bottle-water-sort",
+      "keywords": [
+        "milk bottle water sort"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flingstorm",
+      "keywords": [
+        "flingstorm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/garden-fences",
+      "keywords": [
+        "garden fences"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-empire",
+      "keywords": [
+        "tiny empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/marzipan-lane",
+      "keywords": [
+        "marzipan lane"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/salleeny-snake-arena",
+      "keywords": [
+        "salleeny snake arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/million-straws",
+      "keywords": [
+        "million straws"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/world-tour-runner",
+      "keywords": [
+        "world tour runner"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/panada-munch-mania",
+      "keywords": [
+        "panada munch mania"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/juicy-pop-blast",
+      "keywords": [
+        "juicy pop blast"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/i-am-naughty-cat-3d-6000-kitty-chaos",
+      "keywords": [
+        "i am naughty cat 3d 6000 kitty chaos"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bubble-lagoon",
+      "keywords": [
+        "bubble lagoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/idle-forge-clicker",
+      "keywords": [
+        "idle forge clicker"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/blade-bastion",
+      "keywords": [
+        "blade bastion"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gem-snake-arena",
+      "keywords": [
+        "gem snake arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puffo-dash",
+      "keywords": [
+        "puffo dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/antipodes",
+      "keywords": [
+        "antipodes"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pocket-planet",
+      "keywords": [
+        "pocket planet"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/magic-academy-tycoon",
+      "keywords": [
+        "magic academy tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/highway-chaos",
+      "keywords": [
+        "highway chaos"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/echo-heist",
+      "keywords": [
+        "echo heist"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/toothpaste-tycoon",
+      "keywords": [
+        "toothpaste tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tiny-port-tycoon",
+      "keywords": [
+        "tiny port tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/space-pipes",
+      "keywords": [
+        "space pipes"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spades-harbor",
+      "keywords": [
+        "spades harbor"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/goal-rush-legends",
+      "keywords": [
+        "goal rush legends"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbital-merge-cosmic-core",
+      "keywords": [
+        "orbital merge cosmic core"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/obby-hop",
+      "keywords": [
+        "obby hop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/air-riders",
+      "keywords": [
+        "air riders"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/chamber-zero",
+      "keywords": [
+        "chamber zero"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/thunder-hammer",
+      "keywords": [
+        "thunder hammer"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/clockwork-cafe-one-more-order",
+      "keywords": [
+        "clockwork cafe one more order"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pond-tiles-calm-tile-matching",
+      "keywords": [
+        "pond tiles calm tile matching"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/flying-myth",
+      "keywords": [
+        "flying myth"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/railflip",
+      "keywords": [
+        "railflip"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hawser-bay",
+      "keywords": [
+        "hawser bay"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-hardest-ride-western-edition",
+      "keywords": [
+        "the hardest ride western edition"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/super-fish-modernized",
+      "keywords": [
+        "super fish modernized"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/realistic-3d-sushi-street-food-chef-rush-tokyo-grill",
+      "keywords": [
+        "realistic 3d sushi street food chef rush tokyo grill"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bounce-warriors-copiar",
+      "keywords": [
+        "bounce warriors copiar"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tidal-water-sort",
+      "keywords": [
+        "tidal water sort"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pipe-master",
+      "keywords": [
+        "pipe master"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stardust-merge",
+      "keywords": [
+        "stardust merge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-escape",
+      "keywords": [
+        "the escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/nella-rocca-di-montefiore-conca",
+      "keywords": [
+        "nella rocca di montefiore conca"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/my-little-phone-2",
+      "keywords": [
+        "my little phone 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/shrapit-ganjifa",
+      "keywords": [
+        "shrapit ganjifa"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "parkour race proto",
+    "my style hotel empire",
+    "police car games police game",
+    "perfect tidy",
+    "blast resort",
+    "immortal sect idle",
+    "rune realms sovereign",
+    "trick your brain puzzle",
+    "nimbo s rain garden",
+    "snowball strike",
+    "stack bounce 3d",
+    "crispy squishy",
+    "jelly flask",
+    "braveward",
+    "kitty drop",
+    "crownhorde",
+    "cooking utopia restaurant game",
+    "christmas hidden objects",
+    "veloce gp",
+    "digit works",
+    "beauty salon roselin",
+    "kingblue",
+    "joker encore",
+    "primordia",
+    "match pop blast",
+    "dino memory find dragon",
+    "frost trails",
+    "merging easter eggs",
+    "line escape",
+    "sky strike",
+    "dune brigade",
+    "santa clicker",
+    "deer hunting wild hunter 3d",
+    "blendlings",
+    "grow a garden tycoon",
+    "arrow oasis",
+    "blitz t20 cricket league",
+    "volt vanguard",
+    "vanquish",
+    "rip that parcel",
+    "candy coil retro",
+    "bird blitz",
+    "traffic chase",
+    "recycling empire",
+    "lumen reef sea sort",
+    "recall arena",
+    "pond archer wind reading archery",
+    "initial 3d drift",
+    "grime blaster survivors",
+    "last circle arena",
+    "domino park",
+    "horde bowl",
+    "street dash",
+    "neon siege",
+    "one stroke exorcist",
+    "block sort master",
+    "doodle strike 2027",
+    "fox chase runner",
+    "fossil wake dino dig",
+    "hot plates co op kitchen",
+    "turbo drift sky highway",
+    "puzzle journey challenge",
+    "idol dream",
+    "rubik master ai",
+    "hyperglyph",
+    "lucky gold rush",
+    "pinbloom",
+    "milk bottle water sort",
+    "flingstorm",
+    "garden fences",
+    "tiny empire",
+    "marzipan lane",
+    "salleeny snake arena",
+    "million straws",
+    "world tour runner",
+    "panada munch mania",
+    "juicy pop blast",
+    "i am naughty cat 3d 6000 kitty chaos",
+    "bubble lagoon",
+    "idle forge clicker",
+    "blade bastion",
+    "gem snake arena",
+    "puffo dash",
+    "antipodes",
+    "pocket planet",
+    "magic academy tycoon",
+    "highway chaos",
+    "echo heist",
+    "toothpaste tycoon",
+    "tiny port tycoon",
+    "space pipes",
+    "spades harbor",
+    "goal rush legends",
+    "orbital merge cosmic core",
+    "obby hop",
+    "air riders",
+    "chamber zero",
+    "thunder hammer",
+    "clockwork cafe one more order",
+    "pond tiles calm tile matching",
+    "flying myth",
+    "railflip",
+    "hawser bay",
+    "the hardest ride western edition",
+    "super fish modernized",
+    "realistic 3d sushi street food chef rush tokyo grill",
+    "bounce warriors copiar",
+    "tidal water sort",
+    "pipe master",
+    "stardust merge",
+    "the escape",
+    "nella rocca di montefiore conca",
+    "my little phone 2",
+    "shrapit ganjifa"
+  ]
+}

@@ -1,8 +1,32 @@
 {
   "site_id": "poki",
-  "fetched_at": "2026-12-20T19:51:32.974977+00:00",
+  "fetched_at": "2026-12-21T22:52:29.963637+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://poki.com/en/g/pickcrafter",
+      "keywords": [
+        "pickcrafter"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/dunkers-2",
+      "keywords": [
+        "dunkers 2"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/obby-parkour-escape-runner-games",
+      "keywords": [
+        "obby parkour escape runner games"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/crash-lab-sandbox",
+      "keywords": [
+        "crash lab sandbox"
+      ]
+    },
     {
       "url": "https://poki.com/en/g/blab-stealth",
       "keywords": [
@@ -3238,12 +3262,6 @@
       ]
     },
     {
-      "url": "https://poki.com/en/g/pickcrafter",
-      "keywords": [
-        "pickcrafter"
-      ]
-    },
-    {
       "url": "https://poki.com/en/g/cafe-simulator",
       "keywords": [
         "cafe simulator"
@@ -3547,12 +3565,6 @@
       "url": "https://poki.com/en/g/fixing-time",
       "keywords": [
         "fixing time"
-      ]
-    },
-    {
-      "url": "https://poki.com/en/g/dunkers-2",
-      "keywords": [
-        "dunkers 2"
       ]
     },
     {

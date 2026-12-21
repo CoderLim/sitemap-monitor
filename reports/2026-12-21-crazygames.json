@@ -1,0 +1,81 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-12-21",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/bayday-io",
+      "keywords": [
+        "bayday io"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/water-the-plant-qiv",
+      "keywords": [
+        "water the plant qiv"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/gearevolution",
+      "keywords": [
+        "gearevolution"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/hungry-slimes",
+      "keywords": [
+        "hungry slimes"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/obby-break-an-egg-qjn",
+      "keywords": [
+        "obby break an egg qjn"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/money-mountain",
+      "keywords": [
+        "money mountain"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/i-am-the-manager",
+      "keywords": [
+        "i am the manager"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/dogfight-squadron",
+      "keywords": [
+        "dogfight squadron"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/metal-detector-simulator-ycc",
+      "keywords": [
+        "metal detector simulator ycc"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/story/2",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/t/sorting/2",
+      "keywords": []
+    }
+  ],
+  "new_keywords": [
+    "bayday io",
+    "water the plant qiv",
+    "gearevolution",
+    "hungry slimes",
+    "obby break an egg qjn",
+    "money mountain",
+    "i am the manager",
+    "dogfight squadron",
+    "metal detector simulator ycc"
+  ]
+}

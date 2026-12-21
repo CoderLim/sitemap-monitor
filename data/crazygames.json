@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-20T19:51:32.974977+00:00",
+  "fetched_at": "2026-12-21T22:52:29.963637+00:00",
   "baseline": false,
   "urls": [
     {
@@ -11435,12 +11435,6 @@
       "url": "https://www.crazygames.com/game/conq",
       "keywords": [
         "conq"
-      ]
-    },
-    {
-      "url": "https://www.crazygames.com/game/merge-run",
-      "keywords": [
-        "merge run"
       ]
     },
     {
@@ -29054,6 +29048,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/bayday-io",
+      "keywords": [
+        "bayday io"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/cliff-crash",
       "keywords": [
         "cliff crash"
@@ -29498,6 +29498,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/water-the-plant-qiv",
+      "keywords": [
+        "water the plant qiv"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/final-checkpoint-kpv",
       "keywords": [
         "final checkpoint kpv"
@@ -29531,6 +29537,12 @@
       "url": "https://www.crazygames.com/game/deadly-drive",
       "keywords": [
         "deadly drive"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/gearevolution",
+      "keywords": [
+        "gearevolution"
       ]
     },
     {
@@ -29729,6 +29741,12 @@
       "url": "https://www.crazygames.com/game/kubop",
       "keywords": [
         "kubop"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/hungry-slimes",
+      "keywords": [
+        "hungry slimes"
       ]
     },
     {
@@ -30122,6 +30140,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/obby-break-an-egg-qjn",
+      "keywords": [
+        "obby break an egg qjn"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/toast-to-the-moon-uri",
       "keywords": [
         "toast to the moon uri"
@@ -30233,6 +30257,12 @@
       "url": "https://www.crazygames.com/game/last-frontier-cym",
       "keywords": [
         "last frontier cym"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/money-mountain",
+      "keywords": [
+        "money mountain"
       ]
     },
     {
@@ -30392,6 +30422,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/i-am-the-manager",
+      "keywords": [
+        "i am the manager"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/funny-battle-simulator-3",
       "keywords": [
         "funny battle simulator 3"
@@ -30512,6 +30548,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/dogfight-squadron",
+      "keywords": [
+        "dogfight squadron"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/bridge-disaster",
       "keywords": [
         "bridge disaster"
@@ -30545,6 +30587,12 @@
       "url": "https://www.crazygames.com/game/rubble-town-xga",
       "keywords": [
         "rubble town xga"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/metal-detector-simulator-ycc",
+      "keywords": [
+        "metal detector simulator ycc"
       ]
     },
     {
@@ -33150,12 +33198,6 @@
       ]
     },
     {
-      "url": "https://www.crazygames.com/t/christmas",
-      "keywords": [
-        "christmas"
-      ]
-    },
-    {
       "url": "https://www.crazygames.com/t/third-person-shooter",
       "keywords": [
         "third person shooter"
@@ -33244,6 +33286,10 @@
       "keywords": [
         "story"
       ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/story/2",
+      "keywords": []
     },
     {
       "url": "https://www.crazygames.com/t/dress-up",
@@ -33342,6 +33388,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/t/christmas",
+      "keywords": [
+        "christmas"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/t/cricket",
       "keywords": [
         "cricket"
@@ -33380,6 +33432,10 @@
       "keywords": [
         "sorting"
       ]
+    },
+    {
+      "url": "https://www.crazygames.com/t/sorting/2",
+      "keywords": []
     },
     {
       "url": "https://www.crazygames.com/t/shark",
