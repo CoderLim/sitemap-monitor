@@ -1,0 +1,66 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-22",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/labirint-zagadochnykh-istorii-510221",
+      "keywords": [
+        "labirint zagadochnykh istorii"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/dangerous-fellows-zombie-survival-566282",
+      "keywords": [
+        "dangerous fellows zombie survival"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/biostation-x-17-589804",
+      "keywords": [
+        "biostation x 17"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/dropped-593487",
+      "keywords": [
+        "dropped"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/detective-the-last-clue-597673",
+      "keywords": [
+        "detective the last clue"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/worm-apple-trail-604092",
+      "keywords": [
+        "worm apple trail"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/juicy-island-605080",
+      "keywords": [
+        "juicy island"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/jelly-buddies-611901",
+      "keywords": [
+        "jelly buddies"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "labirint zagadochnykh istorii",
+    "dangerous fellows zombie survival",
+    "biostation x 17",
+    "dropped",
+    "detective the last clue",
+    "worm apple trail",
+    "juicy island",
+    "jelly buddies"
+  ]
+}

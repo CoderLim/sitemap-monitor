@@ -1,0 +1,647 @@
+{
+  "site_id": "gamepix",
+  "date": "2026-12-22",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.gamepix.com/play/rubber-band-cutting-tycoon",
+      "keywords": [
+        "rubber band cutting tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parcel-switch",
+      "keywords": [
+        "parcel switch"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ashen-kingdom",
+      "keywords": [
+        "ashen kingdom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/parking-rush-3d",
+      "keywords": [
+        "parking rush 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/frostcrumb",
+      "keywords": [
+        "frostcrumb"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/corners-apart",
+      "keywords": [
+        "corners apart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crosswind-archers",
+      "keywords": [
+        "crosswind archers"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rescue-claus-3d",
+      "keywords": [
+        "rescue claus 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/buoy-shift",
+      "keywords": [
+        "buoy shift"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/school-hustle",
+      "keywords": [
+        "school hustle"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/switchyard-tower-defense",
+      "keywords": [
+        "switchyard tower defense"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pattern-mover",
+      "keywords": [
+        "pattern mover"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/puppet-knockout",
+      "keywords": [
+        "puppet knockout"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rainbound-home",
+      "keywords": [
+        "rainbound home"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-coloring",
+      "keywords": [
+        "christmas coloring"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/butter-io",
+      "keywords": [
+        "butter io"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/loothitch",
+      "keywords": [
+        "loothitch"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/scorchline",
+      "keywords": [
+        "scorchline"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/golu-gang-merge-drop",
+      "keywords": [
+        "golu gang merge drop"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/meow-sudoku-mania",
+      "keywords": [
+        "meow sudoku mania"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pif-paf",
+      "keywords": [
+        "pif paf"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/little-monster-guardians",
+      "keywords": [
+        "little monster guardians"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/deadblock",
+      "keywords": [
+        "deadblock"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-brick-breaker-arcade",
+      "keywords": [
+        "neon brick breaker arcade"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bay-rush",
+      "keywords": [
+        "bay rush"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/steel-swarm",
+      "keywords": [
+        "steel swarm"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/test-cars-evolution",
+      "keywords": [
+        "test cars evolution"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pack-empire",
+      "keywords": [
+        "pack empire"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/treasure-hunt-co",
+      "keywords": [
+        "treasure hunt co"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/skyline-chopper",
+      "keywords": [
+        "skyline chopper"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/rock-paper-scissors-challenge",
+      "keywords": [
+        "rock paper scissors challenge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/buddy-the-wise-whale",
+      "keywords": [
+        "buddy the wise whale"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/cat-astrophe",
+      "keywords": [
+        "cat astrophe"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/crow-poop-dodge",
+      "keywords": [
+        "crow poop dodge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/melaka-hidden-story",
+      "keywords": [
+        "melaka hidden story"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/kaiju-fall-dusk-ark",
+      "keywords": [
+        "kaiju fall dusk ark"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/one-hit-salvage",
+      "keywords": [
+        "one hit salvage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/neon-stack-3d",
+      "keywords": [
+        "neon stack 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/road-to-president",
+      "keywords": [
+        "road to president"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/tile-bloom",
+      "keywords": [
+        "tile bloom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wing-dash",
+      "keywords": [
+        "wing dash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/aurora-sudoku",
+      "keywords": [
+        "aurora sudoku"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mancala-classic",
+      "keywords": [
+        "mancala classic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snakes-and-ladders-safari",
+      "keywords": [
+        "snakes and ladders safari"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dragon-devour",
+      "keywords": [
+        "dragon devour"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/highway-rivals",
+      "keywords": [
+        "highway rivals"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/gingerbread-girl-christmas-party",
+      "keywords": [
+        "gingerbread girl christmas party"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/shadow-fox",
+      "keywords": [
+        "shadow fox"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ayakashi-senki",
+      "keywords": [
+        "ayakashi senki"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/jelly-blast-classic",
+      "keywords": [
+        "jelly blast classic"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/k-pop-christmas-idol",
+      "keywords": [
+        "k pop christmas idol"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/ball-vacuum-simulator-3d",
+      "keywords": [
+        "ball vacuum simulator 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hole-city-black-hole-rampage",
+      "keywords": [
+        "hole city black hole rampage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/bheru-game-zone",
+      "keywords": [
+        "bheru game zone"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/drift-rampage",
+      "keywords": [
+        "drift rampage"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-supernova",
+      "keywords": [
+        "snake supernova"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/world-s-deepest-hole",
+      "keywords": [
+        "world s deepest hole"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dustlift-zombie-survival",
+      "keywords": [
+        "dustlift zombie survival"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/spot-kick-cup",
+      "keywords": [
+        "spot kick cup"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/the-eighth-alley",
+      "keywords": [
+        "the eighth alley"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/christmas-ornament-merge",
+      "keywords": [
+        "christmas ornament merge"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/indian-traffic-escape",
+      "keywords": [
+        "indian traffic escape"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/hypercoil-neon-serpent-arena",
+      "keywords": [
+        "hypercoil neon serpent arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/sneaker-glow-up",
+      "keywords": [
+        "sneaker glow up"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/snake-blast-arena",
+      "keywords": [
+        "snake blast arena"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/river-crossing",
+      "keywords": [
+        "river crossing"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pirate-overboard-3d",
+      "keywords": [
+        "pirate overboard 3d"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/santa-s-gift-atelier-wrap-wow",
+      "keywords": [
+        "santa s gift atelier wrap wow"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/anak-kampung",
+      "keywords": [
+        "anak kampung"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/outrun-yourself",
+      "keywords": [
+        "outrun yourself"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/stacky-tower",
+      "keywords": [
+        "stacky tower"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/overgrown",
+      "keywords": [
+        "overgrown"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/make-the-shot",
+      "keywords": [
+        "make the shot"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/mise",
+      "keywords": [
+        "mise"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/krazy-bash",
+      "keywords": [
+        "krazy bash"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pickaxe-tycoon",
+      "keywords": [
+        "pickaxe tycoon"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fragile-freight",
+      "keywords": [
+        "fragile freight"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/monster-mart",
+      "keywords": [
+        "monster mart"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/detto-man-2",
+      "keywords": [
+        "detto man 2"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/dig-to-space",
+      "keywords": [
+        "dig to space"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/alien-bloom",
+      "keywords": [
+        "alien bloom"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/roselin-salon-games-3-in-1",
+      "keywords": [
+        "roselin salon games 3 in 1"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/block-drops",
+      "keywords": [
+        "block drops"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/math-tables-star",
+      "keywords": [
+        "math tables star"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/fincremental-studio",
+      "keywords": [
+        "fincremental studio"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/air-hockey-blitz",
+      "keywords": [
+        "air hockey blitz"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/orbit-flipp",
+      "keywords": [
+        "orbit flipp"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/pengu-jump",
+      "keywords": [
+        "pengu jump"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/riot-riders",
+      "keywords": [
+        "riot riders"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/merge-resolve-conflicts",
+      "keywords": [
+        "merge resolve conflicts"
+      ]
+    },
+    {
+      "url": "https://www.gamepix.com/play/wob-phy",
+      "keywords": [
+        "wob phy"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "rubber band cutting tycoon",
+    "parcel switch",
+    "ashen kingdom",
+    "parking rush 3d",
+    "frostcrumb",
+    "corners apart",
+    "crosswind archers",
+    "rescue claus 3d",
+    "buoy shift",
+    "school hustle",
+    "switchyard tower defense",
+    "pattern mover",
+    "puppet knockout",
+    "rainbound home",
+    "christmas coloring",
+    "butter io",
+    "loothitch",
+    "scorchline",
+    "golu gang merge drop",
+    "meow sudoku mania",
+    "pif paf",
+    "little monster guardians",
+    "deadblock",
+    "neon brick breaker arcade",
+    "bay rush",
+    "steel swarm",
+    "test cars evolution",
+    "pack empire",
+    "treasure hunt co",
+    "skyline chopper",
+    "rock paper scissors challenge",
+    "buddy the wise whale",
+    "cat astrophe",
+    "crow poop dodge",
+    "melaka hidden story",
+    "kaiju fall dusk ark",
+    "one hit salvage",
+    "neon stack 3d",
+    "road to president",
+    "tile bloom",
+    "wing dash",
+    "aurora sudoku",
+    "mancala classic",
+    "snakes and ladders safari",
+    "dragon devour",
+    "highway rivals",
+    "gingerbread girl christmas party",
+    "shadow fox",
+    "ayakashi senki",
+    "jelly blast classic",
+    "k pop christmas idol",
+    "ball vacuum simulator 3d",
+    "hole city black hole rampage",
+    "bheru game zone",
+    "drift rampage",
+    "snake supernova",
+    "world s deepest hole",
+    "dustlift zombie survival",
+    "spot kick cup",
+    "the eighth alley",
+    "christmas ornament merge",
+    "indian traffic escape",
+    "hypercoil neon serpent arena",
+    "sneaker glow up",
+    "snake blast arena",
+    "river crossing",
+    "pirate overboard 3d",
+    "santa s gift atelier wrap wow",
+    "anak kampung",
+    "outrun yourself",
+    "stacky tower",
+    "overgrown",
+    "make the shot",
+    "mise",
+    "krazy bash",
+    "pickaxe tycoon",
+    "fragile freight",
+    "monster mart",
+    "detto man 2",
+    "dig to space",
+    "alien bloom",
+    "roselin salon games 3 in 1",
+    "block drops",
+    "math tables star",
+    "fincremental studio",
+    "air hockey blitz",
+    "orbit flipp",
+    "pengu jump",
+    "riot riders",
+    "merge resolve conflicts",
+    "wob phy"
+  ]
+}

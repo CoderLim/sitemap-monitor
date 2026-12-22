@@ -1,6 +1,6 @@
 {
   "site_id": "lagged",
-  "fetched_at": "2026-12-21T22:52:29.963637+00:00",
+  "fetched_at": "2026-12-22T21:16:17.098472+00:00",
   "baseline": false,
   "urls": [
     {
@@ -69082,6 +69082,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/party-snowball-battle",
+      "keywords": [
+        "party snowball battle"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/loot-hole",
       "keywords": [
         "loot hole"
@@ -69148,6 +69154,12 @@
       ]
     },
     {
+      "url": "https://lagged.com/en/g/santa-clicker",
+      "keywords": [
+        "santa clicker"
+      ]
+    },
+    {
       "url": "https://lagged.com/en/g/steal-a-dragon-egg",
       "keywords": [
         "steal a dragon egg"
@@ -69169,6 +69181,12 @@
       "url": "https://lagged.com/en/g/get-ready-with-me-for-christmas",
       "keywords": [
         "get ready with me for christmas"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/gingerbread-girl-christmas-party",
+      "keywords": [
+        "gingerbread girl christmas party"
       ]
     },
     {
