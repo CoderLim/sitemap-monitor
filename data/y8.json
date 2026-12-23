@@ -1,8 +1,1220 @@
 {
   "site_id": "y8",
-  "fetched_at": "2026-12-22T21:16:17.098472+00:00",
+  "fetched_at": "2026-12-23T21:08:06.849813+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.y8.com/games/war_robots_battle_mech_arena",
+      "keywords": [
+        "war robots battle mech arena"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tsunami_race",
+      "keywords": [
+        "tsunami race"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bubble_spinner_pro",
+      "keywords": [
+        "bubble spinner pro"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/formula_speed",
+      "keywords": [
+        "formula speed"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/save_the_capybara_",
+      "keywords": [
+        "save the capybara"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/domino_world",
+      "keywords": [
+        "domino world"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zoo_2_animal_park",
+      "keywords": [
+        "zoo 2 animal park"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mahjong_pop",
+      "keywords": [
+        "mahjong pop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/date_night_grwm",
+      "keywords": [
+        "date night grwm"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/stunt_bike_rider_bros",
+      "keywords": [
+        "stunt bike rider bros"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/incargnito",
+      "keywords": [
+        "incargnito"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pusha_pusha",
+      "keywords": [
+        "pusha pusha"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunkilairity",
+      "keywords": [
+        "sprunkilairity"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wild_west_match_2_the_gold_rush",
+      "keywords": [
+        "wild west match 2 the gold rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/smart_block_link",
+      "keywords": [
+        "smart block link"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/celebrities_get_ready_for_christmas",
+      "keywords": [
+        "celebrities get ready for christmas"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/girlfriend_from_hell",
+      "keywords": [
+        "girlfriend from hell"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_clicker_original",
+      "keywords": [
+        "sprunki clicker original"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blocks_breaker",
+      "keywords": [
+        "blocks breaker"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/demolition_derby_",
+      "keywords": [
+        "demolition derby"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/build_a_bridge",
+      "keywords": [
+        "build a bridge"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/parking_master_urban_challenges",
+      "keywords": [
+        "parking master urban challenges"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/word_scramble_family_tales",
+      "keywords": [
+        "word scramble family tales"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/magic_sorting",
+      "keywords": [
+        "magic sorting"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/flowers_merge_2048",
+      "keywords": [
+        "flowers merge 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ancient_wonders_jigsaw",
+      "keywords": [
+        "ancient wonders jigsaw"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/guess_the_word_html5",
+      "keywords": [
+        "guess the word html5"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bunny_boy_online",
+      "keywords": [
+        "bunny boy online"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/decor_my_bakery",
+      "keywords": [
+        "decor my bakery"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/girly_old_european",
+      "keywords": [
+        "girly old european"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/teen_frutiger_aero",
+      "keywords": [
+        "teen frutiger aero"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/knee_case_simulator",
+      "keywords": [
+        "knee case simulator"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/baby_cathy_ep42_christmas_eve",
+      "keywords": [
+        "baby cathy ep42 christmas eve"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merge_the_cats",
+      "keywords": [
+        "merge the cats"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/100_hidden_capybaras",
+      "keywords": [
+        "100 hidden capybaras"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/grukkle_onslaught",
+      "keywords": [
+        "grukkle onslaught"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/data_diggers",
+      "keywords": [
+        "data diggers"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/robby_the_lava_tsunami",
+      "keywords": [
+        "robby the lava tsunami"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/scroll_and_spot",
+      "keywords": [
+        "scroll and spot"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/skatescape",
+      "keywords": [
+        "skatescape"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/felt_knight",
+      "keywords": [
+        "felt knight"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/museum_servivit",
+      "keywords": [
+        "museum servivit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/press_x_to_operate",
+      "keywords": [
+        "press x to operate"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/burger_cafe",
+      "keywords": [
+        "burger cafe"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/christmas_find_the_differences_",
+      "keywords": [
+        "christmas find the differences"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/horror_forest_bear",
+      "keywords": [
+        "horror forest bear"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/connect_2_cars",
+      "keywords": [
+        "connect 2 cars"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/boo_are_you_scared_the_chests",
+      "keywords": [
+        "boo are you scared the chests"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/shooting_balls_",
+      "keywords": [
+        "shooting balls"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gun_racing",
+      "keywords": [
+        "gun racing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/archery_ragdoll",
+      "keywords": [
+        "archery ragdoll"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/animal_puzzles_",
+      "keywords": [
+        "animal puzzles"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rubik_s_cube_webgl",
+      "keywords": [
+        "rubik s cube webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cutting_ropes_webgl",
+      "keywords": [
+        "cutting ropes webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/coloring_book_game",
+      "keywords": [
+        "coloring book game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/klondike_solitaire_webgl",
+      "keywords": [
+        "klondike solitaire webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spaceship_attack_webgl",
+      "keywords": [
+        "spaceship attack webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/capsule_shooting",
+      "keywords": [
+        "capsule shooting"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/object_slicing_game",
+      "keywords": [
+        "object slicing game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/season_pass",
+      "keywords": [
+        "season pass"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/paint_and_draw",
+      "keywords": [
+        "paint and draw"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fluxride_io",
+      "keywords": [
+        "fluxride io"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bloons_td_6_scratch_remake",
+      "keywords": [
+        "bloons td 6 scratch remake"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_phase_56",
+      "keywords": [
+        "sprunki phase 56"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_3d_mod",
+      "keywords": [
+        "sprunki 3d mod"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/block_blasty_saga",
+      "keywords": [
+        "block blasty saga"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/a_pico-sized_holiday_ninja",
+      "keywords": [
+        "a pico sized holiday ninja"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/block_puzzle_webgl",
+      "keywords": [
+        "block puzzle webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/russian_checkers",
+      "keywords": [
+        "russian checkers"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/special_holiday_solitaire_html5",
+      "keywords": [
+        "special holiday solitaire html5"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/facechart",
+      "keywords": [
+        "facechart"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/game_of_15",
+      "keywords": [
+        "game of 15"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/color_mix_jelly_merge",
+      "keywords": [
+        "color mix jelly merge"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zombie_defense_survival",
+      "keywords": [
+        "zombie defense survival"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/elevator_fight",
+      "keywords": [
+        "elevator fight"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bird_in_a_pot",
+      "keywords": [
+        "bird in a pot"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/grid_run",
+      "keywords": [
+        "grid run"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fright_night",
+      "keywords": [
+        "fright night"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_best_gift_there_is",
+      "keywords": [
+        "the best gift there is"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wonders_of_egypt_mahjong",
+      "keywords": [
+        "wonders of egypt mahjong"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_jolly_of_sprunki_scratch_edition",
+      "keywords": [
+        "the jolly of sprunki scratch edition"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/memorywala",
+      "keywords": [
+        "memorywala"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/frozen_sisters_wedding_bliss",
+      "keywords": [
+        "frozen sisters wedding bliss"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/car_derby_arena",
+      "keywords": [
+        "car derby arena"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/christmas_snowball_arena",
+      "keywords": [
+        "christmas snowball arena"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/basket_sport_stars",
+      "keywords": [
+        "basket sport stars"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pantagruel_double_klondike",
+      "keywords": [
+        "pantagruel double klondike"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/brick_drop_bash",
+      "keywords": [
+        "brick drop bash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/charlie_the_talking_steak",
+      "keywords": [
+        "charlie the talking steak"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_extended",
+      "keywords": [
+        "sprunki extended"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/christmas_sorting",
+      "keywords": [
+        "christmas sorting"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/park_the_taxi_3",
+      "keywords": [
+        "park the taxi 3"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/palkovil_the_way_home",
+      "keywords": [
+        "palkovil the way home"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sweetsu_tile_puzzle",
+      "keywords": [
+        "sweetsu tile puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/klondike_classic_solitaire_webgl",
+      "keywords": [
+        "klondike classic solitaire webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/2048_curry_craze",
+      "keywords": [
+        "2048 curry craze"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/queen_of_mahjong",
+      "keywords": [
+        "queen of mahjong"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_phase_777",
+      "keywords": [
+        "sprunki phase 777"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_phase_8",
+      "keywords": [
+        "sprunki phase 8"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fruit_fusion",
+      "keywords": [
+        "fruit fusion"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wordsnap",
+      "keywords": [
+        "wordsnap"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tetromino_master",
+      "keywords": [
+        "tetromino master"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fright_night_defense",
+      "keywords": [
+        "fright night defense"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wordler",
+      "keywords": [
+        "wordler"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/devil_duck",
+      "keywords": [
+        "devil duck"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/vault_breaker",
+      "keywords": [
+        "vault breaker"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ragdoll_football_2_players",
+      "keywords": [
+        "ragdoll football 2 players"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/monster_merge_legends_alive",
+      "keywords": [
+        "monster merge legends alive"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/epic_mine",
+      "keywords": [
+        "epic mine"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/billy_the_box",
+      "keywords": [
+        "billy the box"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sum_shuffle",
+      "keywords": [
+        "sum shuffle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_find_the_differences",
+      "keywords": [
+        "sprunki find the differences"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/memory_wars",
+      "keywords": [
+        "memory wars"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cards_solitaire_carpet",
+      "keywords": [
+        "cards solitaire carpet"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/train_jam",
+      "keywords": [
+        "train jam"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/with_you_webgl",
+      "keywords": [
+        "with you webgl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_playtime",
+      "keywords": [
+        "sprunki playtime"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/stop_the_zombies",
+      "keywords": [
+        "stop the zombies"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/real_motorbike_simulator_race_3d",
+      "keywords": [
+        "real motorbike simulator race 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rebound_star",
+      "keywords": [
+        "rebound star"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/4_colors_card_mania",
+      "keywords": [
+        "4 colors card mania"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/battleship_game",
+      "keywords": [
+        "battleship game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/flag_puzzle_jam_collect_flags",
+      "keywords": [
+        "flag puzzle jam collect flags"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spot_the_odd_one",
+      "keywords": [
+        "spot the odd one"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/a_prison_for_dreams",
+      "keywords": [
+        "a prison for dreams"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spot_the_cat",
+      "keywords": [
+        "spot the cat"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lol_omg_doll",
+      "keywords": [
+        "lol omg doll"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/run_lala_run",
+      "keywords": [
+        "run lala run"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/santa_car_cookie",
+      "keywords": [
+        "santa car cookie"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/christmas_deer",
+      "keywords": [
+        "christmas deer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/talking_ishowspeed",
+      "keywords": [
+        "talking ishowspeed"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/funny_balls_2048",
+      "keywords": [
+        "funny balls 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pearls_of_atlantis",
+      "keywords": [
+        "pearls of atlantis"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/monster_slayer_merge_survive",
+      "keywords": [
+        "monster slayer merge survive"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/adversator_moba",
+      "keywords": [
+        "adversator moba"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/jingled_pieces",
+      "keywords": [
+        "jingled pieces"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/god_s_land_from_block_to_island",
+      "keywords": [
+        "god s land from block to island"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/basebrawl",
+      "keywords": [
+        "basebrawl"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_mystery_of_the_treehouse",
+      "keywords": [
+        "the mystery of the treehouse"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_3d",
+      "keywords": [
+        "sprunki 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/flip_knife",
+      "keywords": [
+        "flip knife"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/decor_my_library",
+      "keywords": [
+        "decor my library"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/decor_cute_garden",
+      "keywords": [
+        "decor cute garden"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/diary_maggie_winter_holiday",
+      "keywords": [
+        "diary maggie winter holiday"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toddie_onesies",
+      "keywords": [
+        "toddie onesies"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/girly_angelic_etherial",
+      "keywords": [
+        "girly angelic etherial"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/solitaire_king",
+      "keywords": [
+        "solitaire king"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merry_christmas_stickman",
+      "keywords": [
+        "merry christmas stickman"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/2048_wood_block",
+      "keywords": [
+        "2048 wood block"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kiwi_story",
+      "keywords": [
+        "kiwi story"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/on_the_edge_",
+      "keywords": [
+        "on the edge"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bubble_shoot_park",
+      "keywords": [
+        "bubble shoot park"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/marble_spiral_clash",
+      "keywords": [
+        "marble spiral clash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/holy_night_7",
+      "keywords": [
+        "holy night 7"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/speed_squared",
+      "keywords": [
+        "speed squared"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tic_tactic",
+      "keywords": [
+        "tic tactic"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bratz_dollmaker",
+      "keywords": [
+        "bratz dollmaker"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mine_fps_shooter_noob_arena",
+      "keywords": [
+        "mine fps shooter noob arena"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_depths_",
+      "keywords": [
+        "the depths"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/superwings_subway",
+      "keywords": [
+        "superwings subway"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/jewel_match_solitaire_winterscapes",
+      "keywords": [
+        "jewel match solitaire winterscapes"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/we_will_not_survive",
+      "keywords": [
+        "we will not survive"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merchant_billionaire",
+      "keywords": [
+        "merchant billionaire"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/conveyor_sushi",
+      "keywords": [
+        "conveyor sushi"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fortress_of_the_sinister",
+      "keywords": [
+        "fortress of the sinister"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tanks_battle_game_online",
+      "keywords": [
+        "tanks battle game online"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/roblox_christmas_dress_up",
+      "keywords": [
+        "roblox christmas dress up"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_grench_couple_holiday_dress_up",
+      "keywords": [
+        "the grench couple holiday dress up"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_retake_but_memes",
+      "keywords": [
+        "sprunki retake but memes"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fnf_childhood_memories",
+      "keywords": [
+        "fnf childhood memories"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fierce_battle_breakout",
+      "keywords": [
+        "fierce battle breakout"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bubble_merge_2048",
+      "keywords": [
+        "bubble merge 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/escape_the_horror_craft",
+      "keywords": [
+        "escape the horror craft"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/find_it_find_differences",
+      "keywords": [
+        "find it find differences"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/moto_obby",
+      "keywords": [
+        "moto obby"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snake_2048",
+      "keywords": [
+        "snake 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tower_merge_defense",
+      "keywords": [
+        "tower merge defense"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/penguin_bonanza",
+      "keywords": [
+        "penguin bonanza"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merge_planets",
+      "keywords": [
+        "merge planets"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tasty_shawarma",
+      "keywords": [
+        "tasty shawarma"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/real_street_fighter_3d",
+      "keywords": [
+        "real street fighter 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/black_pink_christmas_concert",
+      "keywords": [
+        "black pink christmas concert"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/another_waves",
+      "keywords": [
+        "another waves"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/jolly_jumble",
+      "keywords": [
+        "jolly jumble"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_happy_tree_friends",
+      "keywords": [
+        "sprunki happy tree friends"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blend_fruits",
+      "keywords": [
+        "blend fruits"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pyramid_mahjong_html5",
+      "keywords": [
+        "pyramid mahjong html5"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/2048_puzzle_connect_the_balls",
+      "keywords": [
+        "2048 puzzle connect the balls"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/obby_royal_races_in_flight",
+      "keywords": [
+        "obby royal races in flight"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/obby_the_legendary_dragon",
+      "keywords": [
+        "obby the legendary dragon"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cowboys_duel",
+      "keywords": [
+        "cowboys duel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_solve_and_sing",
+      "keywords": [
+        "sprunki solve and sing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/talking_santaclaus",
+      "keywords": [
+        "talking santaclaus"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merge_heroes_game",
+      "keywords": [
+        "merge heroes game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hero_rabbit",
+      "keywords": [
+        "hero rabbit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toca_boca_fan_dress_up_toca_boca",
+      "keywords": [
+        "toca boca fan dress up toca boca"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toca_boca_house_by_the_sea",
+      "keywords": [
+        "toca boca house by the sea"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sprunki_toca",
+      "keywords": [
+        "sprunki toca"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toca_boca_hidden_objects",
+      "keywords": [
+        "toca boca hidden objects"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/nutcracker_new_years_adventures",
+      "keywords": [
+        "nutcracker new years adventures"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hexa_sort_winter_edition",
+      "keywords": [
+        "hexa sort winter edition"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hexon_rush",
+      "keywords": [
+        "hexon rush"
+      ]
+    },
     {
       "url": "https://www.y8.com/games/obby_prison_craft_escape",
       "keywords": [
@@ -1921,12 +3133,6 @@
       "url": "https://www.y8.com/games/arthisio_the_vanishing_point",
       "keywords": [
         "arthisio the vanishing point"
-      ]
-    },
-    {
-      "url": "https://www.y8.com/games/crimson_ties",
-      "keywords": [
-        "crimson ties"
       ]
     },
     {
@@ -10705,12 +11911,6 @@
       "url": "https://www.y8.com/games/obby_1_power",
       "keywords": [
         "obby 1 power"
-      ]
-    },
-    {
-      "url": "https://www.y8.com/games/quackventure",
-      "keywords": [
-        "quackventure"
       ]
     },
     {
@@ -29122,12 +30322,6 @@
       ]
     },
     {
-      "url": "https://www.y8.com/games/world_cup_juggles",
-      "keywords": [
-        "world cup juggles"
-      ]
-    },
-    {
       "url": "https://www.y8.com/games/pop_the_bubble_",
       "keywords": [
         "pop the bubble"
@@ -35188,6 +36382,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/block_13_night_shift",
+      "keywords": [
+        "block 13 night shift"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/cargo_grid_flight_planner",
       "keywords": [
         "cargo grid flight planner"
@@ -35518,6 +36718,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/dino_hunt_dinosaur_hunter",
+      "keywords": [
+        "dino hunt dinosaur hunter"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/gunsmith_lab",
       "keywords": [
         "gunsmith lab"
@@ -35539,6 +36745,12 @@
       "url": "https://www.y8.com/games/bubble_sort_html5",
       "keywords": [
         "bubble sort html5"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fox_escape_dodge_run",
+      "keywords": [
+        "fox escape dodge run"
       ]
     },
     {
@@ -36121,6 +37333,12 @@
       "url": "https://www.y8.com/games/mahjong_onet_deluxe",
       "keywords": [
         "mahjong onet deluxe"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/echo_free_version",
+      "keywords": [
+        "echo free version"
       ]
     },
     {
@@ -39976,6 +41194,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/good_tidy_cozy_shelf_puzzle",
+      "keywords": [
+        "good tidy cozy shelf puzzle"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/soft_cartoon_travel_tile_match",
       "keywords": [
         "soft cartoon travel tile match"
@@ -41218,6 +42442,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/tumblefluff",
+      "keywords": [
+        "tumblefluff"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/rim_rebels_3v3_streetball",
       "keywords": [
         "rim rebels 3v3 streetball"
@@ -41482,6 +42712,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/glup",
+      "keywords": [
+        "glup"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/vivienne_s_lifestyle_alpine_retreat",
       "keywords": [
         "vivienne s lifestyle alpine retreat"
@@ -41641,6 +42877,12 @@
       "url": "https://www.y8.com/games/bounce_pit",
       "keywords": [
         "bounce pit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/beep_out",
+      "keywords": [
+        "beep out"
       ]
     },
     {
@@ -42692,6 +43934,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/lantern_drift",
+      "keywords": [
+        "lantern drift"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/glow_sort",
       "keywords": [
         "glow sort"
@@ -43604,6 +44852,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/marscargo",
+      "keywords": [
+        "marscargo"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/zoo_elephant_simulator_city_attack",
       "keywords": [
         "zoo elephant simulator city attack"
@@ -44045,6 +45299,12 @@
       "url": "https://www.y8.com/games/crate_courier",
       "keywords": [
         "crate courier"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/double_take",
+      "keywords": [
+        "double take"
       ]
     },
     {
@@ -44720,6 +45980,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/stickman_cricket_fever",
+      "keywords": [
+        "stickman cricket fever"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/lumen_s_paths",
       "keywords": [
         "lumen s paths"
@@ -45002,6 +46268,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/sanctuary_iovela",
+      "keywords": [
+        "sanctuary iovela"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/brainrot_fusion_lab",
       "keywords": [
         "brainrot fusion lab"
@@ -45164,9 +46436,9 @@
       ]
     },
     {
-      "url": "https://www.y8.com/games/antfall_incremental_ant_idle",
+      "url": "https://www.y8.com/games/antfall",
       "keywords": [
-        "antfall incremental ant idle"
+        "antfall"
       ]
     },
     {
@@ -45350,6 +46622,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/true_name",
+      "keywords": [
+        "true name"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/chess_armies",
       "keywords": [
         "chess armies"
@@ -45419,12 +46697,6 @@
       "url": "https://www.y8.com/games/zoo_bloom",
       "keywords": [
         "zoo bloom"
-      ]
-    },
-    {
-      "url": "https://www.y8.com/games/mecha_war",
-      "keywords": [
-        "mecha war"
       ]
     },
     {
@@ -45506,6 +46778,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/skulls_of_earth",
+      "keywords": [
+        "skulls of earth"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/subway_surfers_reborn",
       "keywords": [
         "subway surfers reborn"
@@ -45581,6 +46859,12 @@
       "url": "https://www.y8.com/games/meme_cats_puzzle",
       "keywords": [
         "meme cats puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/brainrot_escape_diamond_quest",
+      "keywords": [
+        "brainrot escape diamond quest"
       ]
     },
     {
@@ -45686,6 +46970,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ball_to_ball",
+      "keywords": [
+        "ball to ball"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/worlds_adventure",
       "keywords": [
         "worlds adventure"
@@ -45788,6 +47078,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ossuario",
+      "keywords": [
+        "ossuario"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/monster_valley",
       "keywords": [
         "monster valley"
@@ -45839,6 +47135,12 @@
       "url": "https://www.y8.com/games/destroy_ball",
       "keywords": [
         "destroy ball"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/chubby_stair_dash_",
+      "keywords": [
+        "chubby stair dash"
       ]
     },
     {
@@ -45929,6 +47231,12 @@
       "url": "https://www.y8.com/games/bunny_barrage",
       "keywords": [
         "bunny barrage"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/corner_cook",
+      "keywords": [
+        "corner cook"
       ]
     },
     {
@@ -46334,6 +47642,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/rope_dash",
+      "keywords": [
+        "rope dash"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/little_shell_lagoon",
       "keywords": [
         "little shell lagoon"
@@ -46652,6 +47966,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/santa_hop_christmas_game",
+      "keywords": [
+        "santa hop christmas game"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/8baller",
       "keywords": [
         "8baller"
@@ -46718,6 +48038,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/undead_doorstep",
+      "keywords": [
+        "undead doorstep"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/hue_hold",
       "keywords": [
         "hue hold"
@@ -46727,6 +48053,12 @@
       "url": "https://www.y8.com/games/jelly_merge_classic",
       "keywords": [
         "jelly merge classic"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/galewright",
+      "keywords": [
+        "galewright"
       ]
     },
     {
@@ -46748,6 +48080,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/vectavoid",
+      "keywords": [
+        "vectavoid"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/mannequin_mall_escape_before_dawn",
       "keywords": [
         "mannequin mall escape before dawn"
@@ -46757,6 +48095,12 @@
       "url": "https://www.y8.com/games/roadside_rescue_mobile_mechanic",
       "keywords": [
         "roadside rescue mobile mechanic"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/grand_crime_theft_2027",
+      "keywords": [
+        "grand crime theft 2027"
       ]
     },
     {
@@ -46910,6 +48254,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/santa_pong_christmas_game_",
+      "keywords": [
+        "santa pong christmas game"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/needle_in_haystack",
       "keywords": [
         "needle in haystack"
@@ -46949,6 +48299,12 @@
       "url": "https://www.y8.com/games/hex_voyage",
       "keywords": [
         "hex voyage"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tile_clear",
+      "keywords": [
+        "tile clear"
       ]
     },
     {
@@ -47180,6 +48536,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/jungle_ladders",
+      "keywords": [
+        "jungle ladders"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/blossom_bliss",
       "keywords": [
         "blossom bliss"
@@ -47213,6 +48575,12 @@
       "url": "https://www.y8.com/games/collision_hit",
       "keywords": [
         "collision hit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/glowshroom",
+      "keywords": [
+        "glowshroom"
       ]
     },
     {
@@ -47267,6 +48635,12 @@
       "url": "https://www.y8.com/games/hoop_king",
       "keywords": [
         "hoop king"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spectra_rise",
+      "keywords": [
+        "spectra rise"
       ]
     },
     {
@@ -47327,6 +48701,12 @@
       "url": "https://www.y8.com/games/retro_finds",
       "keywords": [
         "retro finds"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/banner_rush_gate_breakers",
+      "keywords": [
+        "banner rush gate breakers"
       ]
     },
     {
@@ -47588,6 +48968,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/frozen_lake_ice_fishing_empire",
+      "keywords": [
+        "frozen lake ice fishing empire"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/mogurado",
       "keywords": [
         "mogurado"
@@ -47639,6 +49025,12 @@
       "url": "https://www.y8.com/games/flood_lift",
       "keywords": [
         "flood lift"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rolling_ball_run_numbers_game",
+      "keywords": [
+        "rolling ball run numbers game"
       ]
     },
     {
@@ -47732,6 +49124,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/my_mini_airport_idle_tycoon",
+      "keywords": [
+        "my mini airport idle tycoon"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/smash_buildings_fest_destroy",
       "keywords": [
         "smash buildings fest destroy"
@@ -47759,6 +49157,12 @@
       "url": "https://www.y8.com/games/steal_a_dino_egg",
       "keywords": [
         "steal a dino egg"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cute_aquarium_triple_match",
+      "keywords": [
+        "cute aquarium triple match"
       ]
     },
     {
@@ -47822,6 +49226,18 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/paintball_squad",
+      "keywords": [
+        "paintball squad"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/melon_craft_ragdoll",
+      "keywords": [
+        "melon craft ragdoll"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/habibi_care",
       "keywords": [
         "habibi care"
@@ -47855,6 +49271,12 @@
       "url": "https://www.y8.com/games/country_football",
       "keywords": [
         "country football"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zombie_parkour_escape",
+      "keywords": [
+        "zombie parkour escape"
       ]
     },
     {
@@ -47930,6 +49352,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/goblinfall",
+      "keywords": [
+        "goblinfall"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/vidrado",
       "keywords": [
         "vidrado"
@@ -47939,6 +49367,12 @@
       "url": "https://www.y8.com/games/master_of_table_tennis",
       "keywords": [
         "master of table tennis"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/paper_lantern_swing",
+      "keywords": [
+        "paper lantern swing"
       ]
     },
     {
@@ -47978,6 +49412,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/flip_shot_heist",
+      "keywords": [
+        "flip shot heist"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/tiny_wizard_arena",
       "keywords": [
         "tiny wizard arena"
@@ -47993,6 +49433,12 @@
       "url": "https://www.y8.com/games/the_other_way_around",
       "keywords": [
         "the other way around"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merge_cats_defender",
+      "keywords": [
+        "merge cats defender"
       ]
     },
     {
@@ -48080,6 +49526,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/voidbreak_the_last_signal",
+      "keywords": [
+        "voidbreak the last signal"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/fizz_lane",
       "keywords": [
         "fizz lane"
@@ -48134,9 +49586,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/tag_runner",
+      "keywords": [
+        "tag runner"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/pastel_stack",
       "keywords": [
         "pastel stack"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/yeet_bob",
+      "keywords": [
+        "yeet bob"
       ]
     },
     {
@@ -48161,6 +49625,12 @@
       "url": "https://www.y8.com/games/glow_hop_endless",
       "keywords": [
         "glow hop endless"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tsunami_run",
+      "keywords": [
+        "tsunami run"
       ]
     },
     {
@@ -48224,6 +49694,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/trace_rivals",
+      "keywords": [
+        "trace rivals"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/worst_repair_shop",
       "keywords": [
         "worst repair shop"
@@ -48257,6 +49733,12 @@
       "url": "https://www.y8.com/games/merge_drop_2048",
       "keywords": [
         "merge drop 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lamp_bearer",
+      "keywords": [
+        "lamp bearer"
       ]
     },
     {
@@ -48308,9 +49790,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/supermarket_go_shopping",
+      "keywords": [
+        "supermarket go shopping"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/hexa_bloom",
       "keywords": [
         "hexa bloom"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harbor_havoc",
+      "keywords": [
+        "harbor havoc"
       ]
     },
     {
@@ -48341,6 +49835,18 @@
       "url": "https://www.y8.com/games/arrow_escape_hidden_picture_puzzle",
       "keywords": [
         "arrow escape hidden picture puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/soul_hunter_online",
+      "keywords": [
+        "soul hunter online"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mundilume",
+      "keywords": [
+        "mundilume"
       ]
     },
     {
@@ -48422,12 +49928,6 @@
       ]
     },
     {
-      "url": "https://www.y8.com/games/my_cozy_boba_cafe",
-      "keywords": [
-        "my cozy boba cafe"
-      ]
-    },
-    {
       "url": "https://www.y8.com/games/stadium_titans",
       "keywords": [
         "stadium titans"
@@ -48488,9 +49988,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/blackline_strike",
+      "keywords": [
+        "blackline strike"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/prismhold",
       "keywords": [
         "prismhold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/flailstorm",
+      "keywords": [
+        "flailstorm"
       ]
     },
     {
@@ -48596,6 +50108,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/lost_but_found",
+      "keywords": [
+        "lost but found"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/meowteor",
       "keywords": [
         "meowteor"
@@ -48623,6 +50141,12 @@
       "url": "https://www.y8.com/games/demolition_dash_tnt_race",
       "keywords": [
         "demolition dash tnt race"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tank_rampage",
+      "keywords": [
+        "tank rampage"
       ]
     },
     {
@@ -48656,9 +50180,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/color_sort_snake_puzzle",
+      "keywords": [
+        "color sort snake puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/glam_girl_clash_2player_style_studio",
+      "keywords": [
+        "glam girl clash 2player style studio"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/save_the_cock",
       "keywords": [
         "save the cock"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/funambule",
+      "keywords": [
+        "funambule"
       ]
     },
     {
@@ -48692,6 +50234,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/koi_dash",
+      "keywords": [
+        "koi dash"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/peekapiles",
       "keywords": [
         "peekapiles"
@@ -48701,6 +50249,18 @@
       "url": "https://www.y8.com/games/shoot_hideout_elite_",
       "keywords": [
         "shoot hideout elite"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sniper_strike_elite",
+      "keywords": [
+        "sniper strike elite"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/strike_zone_fps",
+      "keywords": [
+        "strike zone fps"
       ]
     },
     {
@@ -48725,6 +50285,12 @@
       "url": "https://www.y8.com/games/slpey",
       "keywords": [
         "slpey"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/funky_wobble_kings",
+      "keywords": [
+        "funky wobble kings"
       ]
     },
     {
@@ -48818,6 +50384,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/elements_demo",
+      "keywords": [
+        "elements demo"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/only_one_can_win",
       "keywords": [
         "only one can win"
@@ -48860,15 +50432,33 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/turbo_tunnel_run",
+      "keywords": [
+        "turbo tunnel run"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/hoop_flick",
       "keywords": [
         "hoop flick"
       ]
     },
     {
+      "url": "https://www.y8.com/games/dig_kit_lab",
+      "keywords": [
+        "dig kit lab"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/forge_or_fry",
       "keywords": [
         "forge or fry"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/potion_bazaar_tycoon",
+      "keywords": [
+        "potion bazaar tycoon"
       ]
     },
     {
@@ -48887,6 +50477,12 @@
       "url": "https://www.y8.com/games/zarhold",
       "keywords": [
         "zarhold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mech_arena_robots_war",
+      "keywords": [
+        "mech arena robots war"
       ]
     },
     {
@@ -49052,6 +50648,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/tower_hero_clash",
+      "keywords": [
+        "tower hero clash"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/museum_heist",
       "keywords": [
         "museum heist"
@@ -49100,6 +50702,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/auto_battle_power_picks",
+      "keywords": [
+        "auto battle power picks"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/zombie_shooting_game",
       "keywords": [
         "zombie shooting game"
@@ -49130,9 +50738,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/slipstream_gp",
+      "keywords": [
+        "slipstream gp"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/winter_cottage_connect",
+      "keywords": [
+        "winter cottage connect"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/spud_duty",
       "keywords": [
         "spud duty"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/trident_hero",
+      "keywords": [
+        "trident hero"
       ]
     },
     {
@@ -49166,9 +50792,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/sky_hopper_3d",
+      "keywords": [
+        "sky hopper 3d"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/neon_jet",
       "keywords": [
         "neon jet"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/quack_army",
+      "keywords": [
+        "quack army"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bubble_cup",
+      "keywords": [
+        "bubble cup"
       ]
     },
     {
@@ -49196,9 +50840,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ghost_guardians",
+      "keywords": [
+        "ghost guardians"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/vectaswarms",
+      "keywords": [
+        "vectaswarms"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/footbolol",
       "keywords": [
         "footbolol"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/flume_frenzy_io",
+      "keywords": [
+        "flume frenzy io"
       ]
     },
     {
@@ -49214,9 +50876,39 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/save_your_love",
+      "keywords": [
+        "save your love"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fort_escape",
+      "keywords": [
+        "fort escape"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/gilded_leap",
       "keywords": [
         "gilded leap"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merigami",
+      "keywords": [
+        "merigami"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ragdoll_revolver",
+      "keywords": [
+        "ragdoll revolver"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ludo_raja",
+      "keywords": [
+        "ludo raja"
       ]
     },
     {
@@ -49244,6 +50936,18 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/brawl_blitz",
+      "keywords": [
+        "brawl blitz"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lurk",
+      "keywords": [
+        "lurk"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/phone_case_maker_diy",
       "keywords": [
         "phone case maker diy"
@@ -49259,6 +50963,18 @@
       "url": "https://www.y8.com/games/capybara_sort",
       "keywords": [
         "capybara sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/word_pagoda",
+      "keywords": [
+        "word pagoda"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/summit_shred",
+      "keywords": [
+        "summit shred"
       ]
     },
     {
@@ -49283,6 +50999,18 @@
       "url": "https://www.y8.com/games/tall_load_rush",
       "keywords": [
         "tall load rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tilt_garden",
+      "keywords": [
+        "tilt garden"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/digit_works",
+      "keywords": [
+        "digit works"
       ]
     },
     {
@@ -49370,9 +51098,39 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/rogue_parking",
+      "keywords": [
+        "rogue parking"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/draw_the_rest_-_chart_puzzles",
+      "keywords": [
+        "draw the rest chart puzzles"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/race_rumble",
+      "keywords": [
+        "race rumble"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/crazy_kora",
       "keywords": [
         "crazy kora"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_firefly_lanterns",
+      "keywords": [
+        "the firefly lanterns"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/one_more_take",
+      "keywords": [
+        "one more take"
       ]
     },
     {
@@ -49382,9 +51140,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/pets_pay_rent",
+      "keywords": [
+        "pets pay rent"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/bolt_bay",
       "keywords": [
         "bolt bay"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/stack_rush_pocket_city",
+      "keywords": [
+        "stack rush pocket city"
       ]
     },
     {
@@ -49412,6 +51182,24 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/zombie_tower_defense_uprise",
+      "keywords": [
+        "zombie tower defense uprise"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/helicopter_battle",
+      "keywords": [
+        "helicopter battle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crazy_car_park",
+      "keywords": [
+        "crazy car park"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/pirueto",
       "keywords": [
         "pirueto"
@@ -49421,6 +51209,12 @@
       "url": "https://www.y8.com/games/fish_sort_puzzle",
       "keywords": [
         "fish sort puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hiss_clicker_chubby_cat",
+      "keywords": [
+        "hiss clicker chubby cat"
       ]
     },
     {
@@ -49436,9 +51230,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/boing_rush",
+      "keywords": [
+        "boing rush"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/tower_rush_neon_defense",
       "keywords": [
         "tower rush neon defense"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/alien_egg_factory",
+      "keywords": [
+        "alien egg factory"
       ]
     },
     {
@@ -49448,9 +51254,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/eat_smaller",
+      "keywords": [
+        "eat smaller"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/combat_bees",
       "keywords": [
         "combat bees"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lookieloom_fashion_studio",
+      "keywords": [
+        "lookieloom fashion studio"
       ]
     },
     {
@@ -49466,6 +51284,18 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/bouncy_bubble",
+      "keywords": [
+        "bouncy bubble"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/meow_rush_merge_run",
+      "keywords": [
+        "meow rush merge run"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/meow_sudoku",
       "keywords": [
         "meow sudoku"
@@ -49478,9 +51308,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/serendipity_match",
+      "keywords": [
+        "serendipity match"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/chicago_mayhem",
       "keywords": [
         "chicago mayhem"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/maelstrom_rush_3d",
+      "keywords": [
+        "maelstrom rush 3d"
       ]
     },
     {
@@ -49502,6 +51344,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/parcel_station",
+      "keywords": [
+        "parcel station"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/conveyor_chaos",
       "keywords": [
         "conveyor chaos"
@@ -49511,6 +51359,24 @@
       "url": "https://www.y8.com/games/math_swap_master_fix_the_equation",
       "keywords": [
         "math swap master fix the equation"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/frosty_boulder",
+      "keywords": [
+        "frosty boulder"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/paw_dash_magical_island",
+      "keywords": [
+        "paw dash magical island"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rust_shine",
+      "keywords": [
+        "rust shine"
       ]
     },
     {
@@ -49532,6 +51398,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/bull_run_ranch",
+      "keywords": [
+        "bull run ranch"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/shifthauler",
       "keywords": [
         "shifthauler"
@@ -49541,6 +51413,18 @@
       "url": "https://www.y8.com/games/monkey_jungle",
       "keywords": [
         "monkey jungle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toolbox_tumble",
+      "keywords": [
+        "toolbox tumble"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ashes_of_camelot",
+      "keywords": [
+        "ashes of camelot"
       ]
     },
     {
@@ -49556,9 +51440,39 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/step_rivals",
+      "keywords": [
+        "step rivals"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/8_ball_pool_dream",
+      "keywords": [
+        "8 ball pool dream"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/infernal_outpost",
       "keywords": [
         "infernal outpost"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gravshift_3d",
+      "keywords": [
+        "gravshift 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/starlight_stories",
+      "keywords": [
+        "starlight stories"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/skyprism",
+      "keywords": [
+        "skyprism"
       ]
     },
     {
@@ -49574,9 +51488,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/tiltint",
+      "keywords": [
+        "tiltint"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/star_catcher_insane",
       "keywords": [
         "star catcher insane"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/putt_park",
+      "keywords": [
+        "putt park"
       ]
     },
     {
@@ -49592,9 +51518,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/pickup_pals",
+      "keywords": [
+        "pickup pals"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/knightcraft_castle_survival",
       "keywords": [
         "knightcraft castle survival"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/stick_arsenal",
+      "keywords": [
+        "stick arsenal"
       ]
     },
     {
@@ -49610,9 +51548,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/letter_minute",
+      "keywords": [
+        "letter minute"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/streetborn",
       "keywords": [
         "streetborn"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ion_breaker",
+      "keywords": [
+        "ion breaker"
       ]
     },
     {
@@ -49628,6 +51578,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/brick_pong_duel",
+      "keywords": [
+        "brick pong duel"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/doors_escape_stories",
       "keywords": [
         "doors escape stories"
@@ -49640,9 +51596,33 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/midnight_graveyard_crypt_of_bosses",
+      "keywords": [
+        "midnight graveyard crypt of bosses"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/slitherlink_garden",
+      "keywords": [
+        "slitherlink garden"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/egg_escape_tycoon",
       "keywords": [
         "egg escape tycoon"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blobolution",
+      "keywords": [
+        "blobolution"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/meow_by_number",
+      "keywords": [
+        "meow by number"
       ]
     },
     {
@@ -49658,15 +51638,57 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/iso_legend",
+      "keywords": [
+        "iso legend"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/fruit_slash",
       "keywords": [
         "fruit slash"
       ]
     },
     {
+      "url": "https://www.y8.com/games/room_tidy_up",
+      "keywords": [
+        "room tidy up"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cozy_tidy",
+      "keywords": [
+        "cozy tidy"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/boom_crush_3d",
+      "keywords": [
+        "boom crush 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blast_quarry",
+      "keywords": [
+        "blast quarry"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/unit_zero_survivor",
       "keywords": [
         "unit zero survivor"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/golden_bell_slots",
+      "keywords": [
+        "golden bell slots"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dust_bunny",
+      "keywords": [
+        "dust bunny"
       ]
     },
     {
@@ -49712,15 +51734,51 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ninjolt",
+      "keywords": [
+        "ninjolt"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/last_layout",
+      "keywords": [
+        "last layout"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/absolute_kickboxer",
+      "keywords": [
+        "absolute kickboxer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/funky_stickman_zombie_mayhem",
+      "keywords": [
+        "funky stickman zombie mayhem"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/glowing_beauty_summer_spa_makeover",
       "keywords": [
         "glowing beauty summer spa makeover"
       ]
     },
     {
+      "url": "https://www.y8.com/games/fruit_commotion",
+      "keywords": [
+        "fruit commotion"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/stick_arsenal_2",
       "keywords": [
         "stick arsenal 2"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/1left",
+      "keywords": [
+        "1left"
       ]
     },
     {
@@ -49742,6 +51800,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/spellclick",
+      "keywords": [
+        "spellclick"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/champions_of_io",
       "keywords": [
         "champions of io"
@@ -49760,6 +51824,18 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/terra_loom",
+      "keywords": [
+        "terra loom"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/color_cube_shooter",
+      "keywords": [
+        "color cube shooter"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/rickshaw_rumble",
       "keywords": [
         "rickshaw rumble"
@@ -49769,6 +51845,12 @@
       "url": "https://www.y8.com/games/bus_fever_escape",
       "keywords": [
         "bus fever escape"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dragonspree",
+      "keywords": [
+        "dragonspree"
       ]
     },
     {
@@ -49784,6 +51866,30 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ocean_evolution",
+      "keywords": [
+        "ocean evolution"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mini_burger_shawarma_express",
+      "keywords": [
+        "mini burger shawarma express"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_word_cube_2",
+      "keywords": [
+        "the word cube 2"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rockpool_pals",
+      "keywords": [
+        "rockpool pals"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/sudoka",
       "keywords": [
         "sudoka"
@@ -49796,9 +51902,33 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/the_groupie_was_a_ferret",
+      "keywords": [
+        "the groupie was a ferret"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/penguin_downhill",
+      "keywords": [
+        "penguin downhill"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gun_run_2",
+      "keywords": [
+        "gun run 2"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/under_the_sea_-_all_that_glistens_is_not_gold",
       "keywords": [
         "under the sea all that glistens is not gold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/neon_madness",
+      "keywords": [
+        "neon madness"
       ]
     },
     {
@@ -49808,9 +51938,39 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/galaxicat",
+      "keywords": [
+        "galaxicat"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zip_arrows",
+      "keywords": [
+        "zip arrows"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/grumpy_gnomes",
+      "keywords": [
+        "grumpy gnomes"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/candy_parade",
+      "keywords": [
+        "candy parade"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/dress_up_67",
       "keywords": [
         "dress up 67"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/city_without_time",
+      "keywords": [
+        "city without time"
       ]
     },
     {
@@ -49820,9 +51980,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/bungeoppang_tycoon",
+      "keywords": [
+        "bungeoppang tycoon"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/midnight_k-mart",
       "keywords": [
         "midnight k mart"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sneaky_six",
+      "keywords": [
+        "sneaky six"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dots_castles",
+      "keywords": [
+        "dots castles"
       ]
     },
     {
@@ -49838,15 +52016,57 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/pimple_panic",
+      "keywords": [
+        "pimple panic"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/arrow_secrets",
       "keywords": [
         "arrow secrets"
       ]
     },
     {
+      "url": "https://www.y8.com/games/hollow_woods",
+      "keywords": [
+        "hollow woods"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/draw_road",
+      "keywords": [
+        "draw road"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/football_owners_empire",
       "keywords": [
         "football owners empire"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/osiria_s_diner",
+      "keywords": [
+        "osiria s diner"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/recall_reactor",
+      "keywords": [
+        "recall reactor"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bang_drive",
+      "keywords": [
+        "bang drive"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zarpa",
+      "keywords": [
+        "zarpa"
       ]
     },
     {
@@ -49880,9 +52100,51 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/crossroad_rush",
+      "keywords": [
+        "crossroad rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gem_run",
+      "keywords": [
+        "gem run"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spinlegends",
+      "keywords": [
+        "spinlegends"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/downhill_dash_motocross_edition",
       "keywords": [
         "downhill dash motocross edition"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/turbo_rush_3d",
+      "keywords": [
+        "turbo rush 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lucky_depths_hook_mutate_collect_",
+      "keywords": [
+        "lucky depths hook mutate collect"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/midnight_bandit",
+      "keywords": [
+        "midnight bandit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crash_lab_launch_the_dummy_",
+      "keywords": [
+        "crash lab launch the dummy"
       ]
     },
     {
@@ -49892,15 +52154,51 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/clack_out",
+      "keywords": [
+        "clack out"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/outpost_blitz_merge",
       "keywords": [
         "outpost blitz merge"
       ]
     },
     {
+      "url": "https://www.y8.com/games/day_and_night_chase",
+      "keywords": [
+        "day and night chase"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fox_finds",
+      "keywords": [
+        "fox finds"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/garden_bridges",
       "keywords": [
         "garden bridges"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kaiju_bath_time",
+      "keywords": [
+        "kaiju bath time"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/glow_rush_racing",
+      "keywords": [
+        "glow rush racing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/arrow_escape_-_puzzle",
+      "keywords": [
+        "arrow escape puzzle"
       ]
     },
     {
@@ -49916,6 +52214,12 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/ether_crown",
+      "keywords": [
+        "ether crown"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/light_heist_laser_lab",
       "keywords": [
         "light heist laser lab"
@@ -49925,6 +52229,42 @@
       "url": "https://www.y8.com/games/bascketpop_vs_gz",
       "keywords": [
         "bascketpop vs gz"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ghost_cleaners",
+      "keywords": [
+        "ghost cleaners"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cosmic_fill",
+      "keywords": [
+        "cosmic fill"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tuli_s_muddy_mystery",
+      "keywords": [
+        "tuli s muddy mystery"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ghost_porter",
+      "keywords": [
+        "ghost porter"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/strike_pov",
+      "keywords": [
+        "strike pov"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blockwild",
+      "keywords": [
+        "blockwild"
       ]
     },
     {
@@ -49946,9 +52286,45 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/pocket_realm_conqueror",
+      "keywords": [
+        "pocket realm conqueror"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/shelf_help",
+      "keywords": [
+        "shelf help"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/outcube",
+      "keywords": [
+        "outcube"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/arrow_cube_3d",
       "keywords": [
         "arrow cube 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kitesnip_tangram",
+      "keywords": [
+        "kitesnip tangram"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/windchime_mahjong_solitaire",
+      "keywords": [
+        "windchime mahjong solitaire"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rodeo_dominoes",
+      "keywords": [
+        "rodeo dominoes"
       ]
     },
     {
@@ -49958,9 +52334,33 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/zombie_farm_till_dusk",
+      "keywords": [
+        "zombie farm till dusk"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/king_of_the_world",
       "keywords": [
         "king of the world"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/geometry_infinity",
+      "keywords": [
+        "geometry infinity"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/archive_13",
+      "keywords": [
+        "archive 13"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/night_shift_sweets",
+      "keywords": [
+        "night shift sweets"
       ]
     },
     {
@@ -49976,9 +52376,21 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/mischief_mutt",
+      "keywords": [
+        "mischief mutt"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/kerb_crashers",
       "keywords": [
         "kerb crashers"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/planetling",
+      "keywords": [
+        "planetling"
       ]
     },
     {
@@ -49988,9 +52400,27 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/moledown",
+      "keywords": [
+        "moledown"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/fashion_dream_studio",
       "keywords": [
         "fashion dream studio"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/trazo_de_oro",
+      "keywords": [
+        "trazo de oro"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sultan_s_mancala",
+      "keywords": [
+        "sultan s mancala"
       ]
     },
     {
@@ -50006,9 +52436,45 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/golden_egg_breaker",
+      "keywords": [
+        "golden egg breaker"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/merge_heroes_endless_battle",
+      "keywords": [
+        "merge heroes endless battle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wallsnooker",
+      "keywords": [
+        "wallsnooker"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/azulejo",
+      "keywords": [
+        "azulejo"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/_1_power_fps",
       "keywords": [
         "1 power fps"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/star_vanguard",
+      "keywords": [
+        "star vanguard"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pet_rescue_asmr",
+      "keywords": [
+        "pet rescue asmr"
       ]
     },
     {
@@ -50021,6 +52487,36 @@
       "url": "https://www.y8.com/games/cinderkeep_survivors",
       "keywords": [
         "cinderkeep survivors"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/scraplash",
+      "keywords": [
+        "scraplash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fight_for_eggs",
+      "keywords": [
+        "fight for eggs"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/race_to_the_finish_marathon_tactics",
+      "keywords": [
+        "race to the finish marathon tactics"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blockworld_",
+      "keywords": [
+        "blockworld"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dreambound_trials_of_the_night",
+      "keywords": [
+        "dreambound trials of the night"
       ]
     },
     {
@@ -50042,6 +52538,24 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/bowmigo",
+      "keywords": [
+        "bowmigo"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/colourmancer",
+      "keywords": [
+        "colourmancer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/apex_shift",
+      "keywords": [
+        "apex shift"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/tidewatch_defense",
       "keywords": [
         "tidewatch defense"
@@ -50054,9 +52568,39 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/old_car_2000",
+      "keywords": [
+        "old car 2000"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fire_escape_",
+      "keywords": [
+        "fire escape"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/screwball_sort",
+      "keywords": [
+        "screwball sort"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/dead_shot",
       "keywords": [
         "dead shot"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/colortogether_io",
+      "keywords": [
+        "colortogether io"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crane_crash",
+      "keywords": [
+        "crane crash"
       ]
     },
     {
@@ -50066,15 +52610,69 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/don_t_spill",
+      "keywords": [
+        "don t spill"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/gloam_outpost",
       "keywords": [
         "gloam outpost"
       ]
     },
     {
+      "url": "https://www.y8.com/games/retro_zombies",
+      "keywords": [
+        "retro zombies"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cubix_neon_block_puzzle",
+      "keywords": [
+        "cubix neon block puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snowdrop_studio",
+      "keywords": [
+        "snowdrop studio"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bacon_packer",
+      "keywords": [
+        "bacon packer"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/puffin_airmail",
       "keywords": [
         "puffin airmail"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sky_orchard",
+      "keywords": [
+        "sky orchard"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/petalwise",
+      "keywords": [
+        "petalwise"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gourd_duel",
+      "keywords": [
+        "gourd duel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tumble_cleaver",
+      "keywords": [
+        "tumble cleaver"
       ]
     },
     {
@@ -50090,9 +52688,45 @@
       ]
     },
     {
+      "url": "https://www.y8.com/games/wild_turn_online",
+      "keywords": [
+        "wild turn online"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/word_unbolt",
+      "keywords": [
+        "word unbolt"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lightbait",
+      "keywords": [
+        "lightbait"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bounce_empire",
+      "keywords": [
+        "bounce empire"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/twin_loops",
+      "keywords": [
+        "twin loops"
+      ]
+    },
+    {
       "url": "https://www.y8.com/games/crownforge_defender",
       "keywords": [
         "crownforge defender"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tomato_gears_bloom",
+      "keywords": [
+        "tomato gears bloom"
       ]
     },
     {
@@ -50111,6 +52745,1410 @@
       "url": "https://www.y8.com/games/aureawing",
       "keywords": [
         "aureawing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/chill_sort",
+      "keywords": [
+        "chill sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sigil_rails",
+      "keywords": [
+        "sigil rails"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kitchen_clash",
+      "keywords": [
+        "kitchen clash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/juice_dojo",
+      "keywords": [
+        "juice dojo"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/issen_neon_samurai_duel",
+      "keywords": [
+        "issen neon samurai duel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/street_brawl_3d_beat_em_up_fighter",
+      "keywords": [
+        "street brawl 3d beat em up fighter"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/geode_smash",
+      "keywords": [
+        "geode smash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rift_riot",
+      "keywords": [
+        "rift riot"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/block_strategy_puzzles",
+      "keywords": [
+        "block strategy puzzles"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rescue_claus_3d",
+      "keywords": [
+        "rescue claus 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/shoreline_game",
+      "keywords": [
+        "shoreline game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crazy_delivery",
+      "keywords": [
+        "crazy delivery"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zlup",
+      "keywords": [
+        "zlup"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/poppix",
+      "keywords": [
+        "poppix"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tidy_vacuum",
+      "keywords": [
+        "tidy vacuum"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cozy_room_sort",
+      "keywords": [
+        "cozy room sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/apex_velocity_3d_racing_championship_",
+      "keywords": [
+        "apex velocity 3d racing championship"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/escape_the_school",
+      "keywords": [
+        "escape the school"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ralli",
+      "keywords": [
+        "ralli"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hexaturn",
+      "keywords": [
+        "hexaturn"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/coil-rush",
+      "keywords": [
+        "coil rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/oakie_flip",
+      "keywords": [
+        "oakie flip"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/nullroll",
+      "keywords": [
+        "nullroll"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/comet_hook",
+      "keywords": [
+        "comet hook"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/split_slime",
+      "keywords": [
+        "split slime"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harvest_hollow",
+      "keywords": [
+        "harvest hollow"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rover_rush",
+      "keywords": [
+        "rover rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/project_bunkie_bye",
+      "keywords": [
+        "project bunkie bye"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blackjack_grand_royal_vip",
+      "keywords": [
+        "blackjack grand royal vip"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/drop_four_connect_win",
+      "keywords": [
+        "drop four connect win"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/shop_panic",
+      "keywords": [
+        "shop panic"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/waddle_home",
+      "keywords": [
+        "waddle home"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fight_nights",
+      "keywords": [
+        "fight nights"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crowd_surge",
+      "keywords": [
+        "crowd surge"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/popplewick",
+      "keywords": [
+        "popplewick"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/neon_racing_game",
+      "keywords": [
+        "neon racing game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/escape_the_temple_of_kukulkan",
+      "keywords": [
+        "escape the temple of kukulkan"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/outsource_inc",
+      "keywords": [
+        "outsource inc"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dots_boxes_duel",
+      "keywords": [
+        "dots boxes duel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sweet_jelly_match",
+      "keywords": [
+        "sweet jelly match"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/last_knight_standing",
+      "keywords": [
+        "last knight standing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/macaron_gift_shop",
+      "keywords": [
+        "macaron gift shop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/copycat_heist",
+      "keywords": [
+        "copycat heist"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/overgrowth_bloom_shooter",
+      "keywords": [
+        "overgrowth bloom shooter"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/siege_isles",
+      "keywords": [
+        "siege isles"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crystal_defense_tower_wars",
+      "keywords": [
+        "crystal defense tower wars"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/masterpiece_maze",
+      "keywords": [
+        "masterpiece maze"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fossil_wake_dino_dig",
+      "keywords": [
+        "fossil wake dino dig"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snug_as_a_spell",
+      "keywords": [
+        "snug as a spell"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lastlifelive_com",
+      "keywords": [
+        "lastlifelive com"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/overgun_rv",
+      "keywords": [
+        "overgun rv"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/my_cozy_candy_shop",
+      "keywords": [
+        "my cozy candy shop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/endless_random_td",
+      "keywords": [
+        "endless random td"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fresh_cut",
+      "keywords": [
+        "fresh cut"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fruit_merge_drop_",
+      "keywords": [
+        "fruit merge drop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/the_100th_door",
+      "keywords": [
+        "the 100th door"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/whiskerline_deep_sea_fishing",
+      "keywords": [
+        "whiskerline deep sea fishing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/alchemy_vial_mystery_sort",
+      "keywords": [
+        "alchemy vial mystery sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cooking_utopia_restaurant_games",
+      "keywords": [
+        "cooking utopia restaurant games"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tile_match_garden",
+      "keywords": [
+        "tile match garden"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ripplejam",
+      "keywords": [
+        "ripplejam"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cube_cascade_3d",
+      "keywords": [
+        "cube cascade 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bowfall",
+      "keywords": [
+        "bowfall"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/steak_shift",
+      "keywords": [
+        "steak shift"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gemhold",
+      "keywords": [
+        "gemhold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spellblaze",
+      "keywords": [
+        "spellblaze"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bolt_pop",
+      "keywords": [
+        "bolt pop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hook_drift_rush",
+      "keywords": [
+        "hook drift rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/starlight_drift",
+      "keywords": [
+        "starlight drift"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/header_chaos_cup",
+      "keywords": [
+        "header chaos cup"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mist_bay",
+      "keywords": [
+        "mist bay"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dewthread",
+      "keywords": [
+        "dewthread"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/treadfall_iron_frontline",
+      "keywords": [
+        "treadfall iron frontline"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/faunalia_merge_animal_worlds",
+      "keywords": [
+        "faunalia merge animal worlds"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tether_twins_crystal_caves",
+      "keywords": [
+        "tether twins crystal caves"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snake_exit_",
+      "keywords": [
+        "snake exit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/soft_crash_car_crash_simulator",
+      "keywords": [
+        "soft crash car crash simulator"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/notebook_tanks",
+      "keywords": [
+        "notebook tanks"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lane_fever",
+      "keywords": [
+        "lane fever"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/wingman_2_rogue_swarm",
+      "keywords": [
+        "wingman 2 rogue swarm"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/paws_gears",
+      "keywords": [
+        "paws gears"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/vault_dash_3d",
+      "keywords": [
+        "vault dash 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/survival_desert",
+      "keywords": [
+        "survival desert"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/one_crash_road",
+      "keywords": [
+        "one crash road"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snugbox_cozy_pet_puzzle",
+      "keywords": [
+        "snugbox cozy pet puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/battle_sharks",
+      "keywords": [
+        "battle sharks"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/zodiac_rascal_run",
+      "keywords": [
+        "zodiac rascal run"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cholao_rush",
+      "keywords": [
+        "cholao rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/exofront",
+      "keywords": [
+        "exofront"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/_1_tnt_ore_rush",
+      "keywords": [
+        "1 tnt ore rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/river_crossing",
+      "keywords": [
+        "river crossing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/strife",
+      "keywords": [
+        "strife"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rickshaw_jam_traffic_puzzle",
+      "keywords": [
+        "rickshaw jam traffic puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/putt_isles",
+      "keywords": [
+        "putt isles"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harbor_loop",
+      "keywords": [
+        "harbor loop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/vivienne_lifestyle_paris_couture",
+      "keywords": [
+        "vivienne lifestyle paris couture"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cook_wander",
+      "keywords": [
+        "cook wander"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sand_art_sort",
+      "keywords": [
+        "sand art sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/arrow_exit",
+      "keywords": [
+        "arrow exit"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snip_sip",
+      "keywords": [
+        "snip sip"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/color_belt_blast",
+      "keywords": [
+        "color belt blast"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blocky_world",
+      "keywords": [
+        "blocky world"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/alchemist_drop",
+      "keywords": [
+        "alchemist drop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/garden_siege",
+      "keywords": [
+        "garden siege"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/three_kingdoms_grand_stratagem",
+      "keywords": [
+        "three kingdoms grand stratagem"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/happy_flock",
+      "keywords": [
+        "happy flock"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/classic_arena_shooter",
+      "keywords": [
+        "classic arena shooter"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spartan_defence",
+      "keywords": [
+        "spartan defence"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bloxie_block_puzzle",
+      "keywords": [
+        "bloxie block puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/jelly_jar_2048",
+      "keywords": [
+        "jelly jar 2048"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/garden_triple_mahjong",
+      "keywords": [
+        "garden triple mahjong"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gravity_sort_puzzle",
+      "keywords": [
+        "gravity sort puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/taksi_brate_balkan_cab",
+      "keywords": [
+        "taksi brate balkan cab"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/carved_fighter",
+      "keywords": [
+        "carved fighter"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/matrix",
+      "keywords": [
+        "matrix"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dead_zone_shooter_3d",
+      "keywords": [
+        "dead zone shooter 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bumper_clash",
+      "keywords": [
+        "bumper clash"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/basketball_rimduel",
+      "keywords": [
+        "basketball rimduel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/knot_free",
+      "keywords": [
+        "knot free"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/moto_gp_rally",
+      "keywords": [
+        "moto gp rally"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/domino_park",
+      "keywords": [
+        "domino park"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/closet_flip",
+      "keywords": [
+        "closet flip"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/watch_repair_shop",
+      "keywords": [
+        "watch repair shop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/city_town_3d",
+      "keywords": [
+        "city town 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gridlock_ruins",
+      "keywords": [
+        "gridlock ruins"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crazy_disaster_world_",
+      "keywords": [
+        "crazy disaster world"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tael",
+      "keywords": [
+        "tael"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fix-it_flip",
+      "keywords": [
+        "fix it flip"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mermaid_strike_3d",
+      "keywords": [
+        "mermaid strike 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bolt_lobber_junkyard_robot_knockdown",
+      "keywords": [
+        "bolt lobber junkyard robot knockdown"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/slice_for_penguins",
+      "keywords": [
+        "slice for penguins"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/arcane_army_rush",
+      "keywords": [
+        "arcane army rush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/clean_the_ocean_3d",
+      "keywords": [
+        "clean the ocean 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/block_puzzle_rescue",
+      "keywords": [
+        "block puzzle rescue"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bonbon_belt",
+      "keywords": [
+        "bonbon belt"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/foxlight_trails",
+      "keywords": [
+        "foxlight trails"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/baa_exe",
+      "keywords": [
+        "baa exe"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rain_shepherd",
+      "keywords": [
+        "rain shepherd"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harbor_bakery",
+      "keywords": [
+        "harbor bakery"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/arrow_maze_2200",
+      "keywords": [
+        "arrow maze 2200"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/monster_hotel",
+      "keywords": [
+        "monster hotel"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/knock_putt_mini_golf_tour",
+      "keywords": [
+        "knock putt mini golf tour"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/catch_the_tide",
+      "keywords": [
+        "catch the tide"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ac_130_convoy_guardian",
+      "keywords": [
+        "ac 130 convoy guardian"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/smash_city_hero_rebuilt",
+      "keywords": [
+        "smash city hero rebuilt"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/ink_bridge_canyon_run",
+      "keywords": [
+        "ink bridge canyon run"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crocodile_bricks",
+      "keywords": [
+        "crocodile bricks"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/asmr_coloring_quest",
+      "keywords": [
+        "asmr coloring quest"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/moon_lander_race",
+      "keywords": [
+        "moon lander race"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/leaf_mahjong",
+      "keywords": [
+        "leaf mahjong"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/riftpoint",
+      "keywords": [
+        "riftpoint"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/penguin_net_fishing",
+      "keywords": [
+        "penguin net fishing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harbor_hopper",
+      "keywords": [
+        "harbor hopper"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/skyward",
+      "keywords": [
+        "skyward"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/draw_sort",
+      "keywords": [
+        "draw sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toy_riot_pack_them_all",
+      "keywords": [
+        "toy riot pack them all"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/skyhop_flight_simulator",
+      "keywords": [
+        "skyhop flight simulator"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/car_clash_3",
+      "keywords": [
+        "car clash 3"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dummy_blast",
+      "keywords": [
+        "dummy blast"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/geode_asteroid_digger",
+      "keywords": [
+        "geode asteroid digger"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/block_puzzle_2026",
+      "keywords": [
+        "block puzzle 2026"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snow_ridge_3d",
+      "keywords": [
+        "snow ridge 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/astral_foundry",
+      "keywords": [
+        "astral foundry"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sky_stack_towers",
+      "keywords": [
+        "sky stack towers"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/scoot_over",
+      "keywords": [
+        "scoot over"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/draw_flow",
+      "keywords": [
+        "draw flow"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blade_odyssey_monster_slayer",
+      "keywords": [
+        "blade odyssey monster slayer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tangent_hop",
+      "keywords": [
+        "tangent hop"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kizma_birader_ludo",
+      "keywords": [
+        "kizma birader ludo"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cranefold",
+      "keywords": [
+        "cranefold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/don_t_wake_grandpa",
+      "keywords": [
+        "don t wake grandpa"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/lumi_vs_the_night",
+      "keywords": [
+        "lumi vs the night"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/bounce_buggy",
+      "keywords": [
+        "bounce buggy"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/little_postman",
+      "keywords": [
+        "little postman"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/escapethehospital",
+      "keywords": [
+        "escapethehospital"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hidden_objects_romantic_escape",
+      "keywords": [
+        "hidden objects romantic escape"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hidden_objects_the_holiday_heist",
+      "keywords": [
+        "hidden objects the holiday heist"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hidden_objects_the_broken_hearts_agency",
+      "keywords": [
+        "hidden objects the broken hearts agency"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sky_ramp",
+      "keywords": [
+        "sky ramp"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/postcard_journey",
+      "keywords": [
+        "postcard journey"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dyno_climb",
+      "keywords": [
+        "dyno climb"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/line_escape_3d",
+      "keywords": [
+        "line escape 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/harbor_air",
+      "keywords": [
+        "harbor air"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/candy_crusher",
+      "keywords": [
+        "candy crusher"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tidebite",
+      "keywords": [
+        "tidebite"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/galaxy_wayfarer",
+      "keywords": [
+        "galaxy wayfarer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/prismbound",
+      "keywords": [
+        "prismbound"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/it_hears_the_water",
+      "keywords": [
+        "it hears the water"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/emberdeep",
+      "keywords": [
+        "emberdeep"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/crane_rescue_flooded_station",
+      "keywords": [
+        "crane rescue flooded station"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/maruhide_cinema_king",
+      "keywords": [
+        "maruhide cinema king"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/empty_the_ocean",
+      "keywords": [
+        "empty the ocean"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/slime_to_calamity",
+      "keywords": [
+        "slime to calamity"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/empires_divergent_ages",
+      "keywords": [
+        "empires divergent ages"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/_monochrome_random_td",
+      "keywords": [
+        "monochrome random td"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pompom_pals",
+      "keywords": [
+        "pompom pals"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/brickfun",
+      "keywords": [
+        "brickfun"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spot_the_difference_akage",
+      "keywords": [
+        "spot the difference akage"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/sand_portrait",
+      "keywords": [
+        "sand portrait"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/gem_grid_crush",
+      "keywords": [
+        "gem grid crush"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/dust_rally_3d",
+      "keywords": [
+        "dust rally 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/spinblade_io",
+      "keywords": [
+        "spinblade io"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/patchwork_connect_mahjong_link",
+      "keywords": [
+        "patchwork connect mahjong link"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/stellar_atlas_sky_home_builders",
+      "keywords": [
+        "stellar atlas sky home builders"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/amsterdam_movers",
+      "keywords": [
+        "amsterdam movers"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/feed_the_dog_puzzle",
+      "keywords": [
+        "feed the dog puzzle"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toss_tame_throw_food_catch_animals",
+      "keywords": [
+        "toss tame throw food catch animals"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snowanddrift",
+      "keywords": [
+        "snowanddrift"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/market_hero",
+      "keywords": [
+        "market hero"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/cozy_yarn_sort",
+      "keywords": [
+        "cozy yarn sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rough_ridge_offroad_4x4",
+      "keywords": [
+        "rough ridge offroad 4x4"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/nations_snake_cup",
+      "keywords": [
+        "nations snake cup"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/hooked_infinite_swing",
+      "keywords": [
+        "hooked infinite swing"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/snap_k_o_",
+      "keywords": [
+        "snap k o"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/neon_void",
+      "keywords": [
+        "neon void"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tiny_planet_merge",
+      "keywords": [
+        "tiny planet merge"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/fob_zero",
+      "keywords": [
+        "fob zero"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/light_spider",
+      "keywords": [
+        "light spider"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/kitty_big_catch",
+      "keywords": [
+        "kitty big catch"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pc_fix_flip_tycoon",
+      "keywords": [
+        "pc fix flip tycoon"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/nimbu_s_broken_sky",
+      "keywords": [
+        "nimbu s broken sky"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/pet_parade_escape",
+      "keywords": [
+        "pet parade escape"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/rickshaw_rumble_3d",
+      "keywords": [
+        "rickshaw rumble 3d"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mergefold",
+      "keywords": [
+        "mergefold"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/plate_drive",
+      "keywords": [
+        "plate drive"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blacksite_last_signal",
+      "keywords": [
+        "blacksite last signal"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/toilet_cleaning_master",
+      "keywords": [
+        "toilet cleaning master"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/shibuya_mart",
+      "keywords": [
+        "shibuya mart"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/tintburst_lab_color_sort",
+      "keywords": [
+        "tintburst lab color sort"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/until_the_fire_dies",
+      "keywords": [
+        "until the fire dies"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/veggie_soccer",
+      "keywords": [
+        "veggie soccer"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/blackhead_removal_game",
+      "keywords": [
+        "blackhead removal game"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/charm_bracelet_diy",
+      "keywords": [
+        "charm bracelet diy"
+      ]
+    },
+    {
+      "url": "https://www.y8.com/games/mia_s_celeb_diary",
+      "keywords": [
+        "mia s celeb diary"
       ]
     },
     {

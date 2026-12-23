@@ -1,8 +1,32 @@
 {
   "site_id": "miniplay",
-  "fetched_at": "2026-12-22T21:16:17.098472+00:00",
+  "fetched_at": "2026-12-23T21:08:06.849813+00:00",
   "baseline": false,
   "urls": [
+    {
+      "url": "https://www.miniplay.com/game/slop-qwop",
+      "keywords": [
+        "slop qwop"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/scarab-3d-bubbles",
+      "keywords": [
+        "scarab 3d bubbles"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/street-life",
+      "keywords": [
+        "street life"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/boas-io",
+      "keywords": [
+        "boas io"
+      ]
+    },
     {
       "url": "https://www.miniplay.com/game/aftershock",
       "keywords": [
