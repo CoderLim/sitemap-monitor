@@ -1,0 +1,80 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-12-24",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/game/chess-pawnbound",
+      "keywords": [
+        "chess pawnbound"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/skyedge-carrier-air-combat",
+      "keywords": [
+        "skyedge carrier air combat"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/money-titans-mio",
+      "keywords": [
+        "money titans mio"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/splash-waterpark-kingdom-tycoon",
+      "keywords": [
+        "splash waterpark kingdom tycoon"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/army-hero-city-strike",
+      "keywords": [
+        "army hero city strike"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/goo-gold",
+      "keywords": [
+        "goo gold"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/nail-beauty-salon",
+      "keywords": [
+        "nail beauty salon"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/international-robo-league-rrp",
+      "keywords": [
+        "international robo league rrp"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/monster-tower-clicker",
+      "keywords": [
+        "monster tower clicker"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/monster-annihilation",
+      "keywords": [
+        "monster annihilation"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "chess pawnbound",
+    "skyedge carrier air combat",
+    "money titans mio",
+    "splash waterpark kingdom tycoon",
+    "army hero city strike",
+    "goo gold",
+    "nail beauty salon",
+    "international robo league rrp",
+    "monster tower clicker",
+    "monster annihilation"
+  ]
+}

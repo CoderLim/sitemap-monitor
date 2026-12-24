@@ -1,0 +1,31 @@
+{
+  "site_id": "poki",
+  "date": "2026-12-24",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://poki.com/en/g/formula-rivals",
+      "keywords": [
+        "formula rivals"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/cannon-smash",
+      "keywords": [
+        "cannon smash"
+      ]
+    },
+    {
+      "url": "https://poki.com/en/g/king-of-crabs",
+      "keywords": [
+        "king of crabs"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "formula rivals",
+    "cannon smash",
+    "king of crabs"
+  ]
+}

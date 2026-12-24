@@ -1,0 +1,430 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-24",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/sheep-royale-474037",
+      "keywords": [
+        "sheep royale"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/obby-but-youre-tiny-516128",
+      "keywords": [
+        "obby but youre tiny"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/turbo-survivor-542522",
+      "keywords": [
+        "turbo survivor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/world-word-547886",
+      "keywords": [
+        "world word"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/zoo-merge-554083",
+      "keywords": [
+        "zoo merge"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/obby-ball-565572",
+      "keywords": [
+        "obby ball"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/checkers-with-ai-567751",
+      "keywords": [
+        "checkers with ai"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/brainrot-rush-evoliutsiia-memov-574359",
+      "keywords": [
+        "brainrot rush evoliutsiia memov"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/block-tide-578625",
+      "keywords": [
+        "block tide"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cozy-pantry-585636",
+      "keywords": [
+        "cozy pantry"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/lucky-blocks-save-squishies-from-zombies-587464",
+      "keywords": [
+        "lucky blocks save squishies from zombies"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/neon-rush-587920",
+      "keywords": [
+        "neon rush"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/detective-evelyn-march-hidden-object-588352",
+      "keywords": [
+        "detective evelyn march hidden object"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/castle-of-wonders-589094",
+      "keywords": [
+        "castle of wonders"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/musical-journey-ear-trainer-591784",
+      "keywords": [
+        "musical journey ear trainer"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/ferma-tri-v-riad-593859",
+      "keywords": [
+        "ferma tri v riad"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/skreshchivanie-dinozavrov-595892",
+      "keywords": [
+        "skreshchivanie dinozavrov"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bento-puzzles-597699",
+      "keywords": [
+        "bento puzzles"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/sweet-recipes-598524",
+      "keywords": [
+        "sweet recipes"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/baryga-simuliator-perekupa-601217",
+      "keywords": [
+        "baryga simuliator perekupa"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cute-animals-match-3-601854",
+      "keywords": [
+        "cute animals match 3"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/dig-boom-604247",
+      "keywords": [
+        "dig boom"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/angry-office-604721",
+      "keywords": [
+        "angry office"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/craft-clicker-604842",
+      "keywords": [
+        "craft clicker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/posle-vypuska-607453",
+      "keywords": [
+        "posle vypuska"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/basement-607520",
+      "keywords": [
+        "basement"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/outpost-siege-608727",
+      "keywords": [
+        "outpost siege"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/stained-glass-streets-match-3-608976",
+      "keywords": [
+        "stained glass streets match 3"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/sudoku-ostrov-610871",
+      "keywords": [
+        "sudoku ostrov"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/veselaia-ferma-main-611319",
+      "keywords": [
+        "veselaia ferma main"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/dice-hero-611860",
+      "keywords": [
+        "dice hero"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/gus-kliker-611866",
+      "keywords": [
+        "gus kliker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/seashell-merge-tropical-relax-612128",
+      "keywords": [
+        "seashell merge tropical relax"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/box-flipper-612258",
+      "keywords": [
+        "box flipper"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/tide-lanterns-612732",
+      "keywords": [
+        "tide lanterns"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/checkers-for-adults-reveal-me-612902",
+      "keywords": [
+        "checkers for adults reveal me"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/runy-sudby-612908",
+      "keywords": [
+        "runy sudby"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/harvest-farm-613289",
+      "keywords": [
+        "harvest farm"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/repair-and-recycle-factory-613670",
+      "keywords": [
+        "repair and recycle factory"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/puzzle-plan-613748",
+      "keywords": [
+        "puzzle plan"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/worm-miner-3d-613754",
+      "keywords": [
+        "worm miner 3d"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/grandpas-farm-614190",
+      "keywords": [
+        "grandpas farm"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fairytale-backpack-hero-battles-614242",
+      "keywords": [
+        "fairytale backpack hero battles"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/shades-of-north-614622",
+      "keywords": [
+        "shades of north"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/piatoe-solntse-615069",
+      "keywords": [
+        "piatoe solntse"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/veselaia-ferma-616203",
+      "keywords": [
+        "veselaia ferma"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/slaimoterapiia-616409",
+      "keywords": [
+        "slaimoterapiia"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/combat-helicopter-storm-front-616777",
+      "keywords": [
+        "combat helicopter storm front"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/im-a-seller-cases-pickups-sales-and-chats-616906",
+      "keywords": [
+        "im a seller cases pickups sales and chats"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/ugadai-anime-po-muzyke-616968",
+      "keywords": [
+        "ugadai anime po muzyke"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/skanvordy-krugozor-616983",
+      "keywords": [
+        "skanvordy krugozor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/melon-command-617191",
+      "keywords": [
+        "melon command"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bolt-workshop-617286",
+      "keywords": [
+        "bolt workshop"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/honey-hive-617502",
+      "keywords": [
+        "honey hive"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/otomsti-khomiaku-617812",
+      "keywords": [
+        "otomsti khomiaku"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/sharik-v-kletke-618665",
+      "keywords": [
+        "sharik v kletke"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/box-of-cats-619140",
+      "keywords": [
+        "box of cats"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/craft-island-survival-with-shaders-619188",
+      "keywords": [
+        "craft island survival with shaders"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/truck-island-620733",
+      "keywords": [
+        "truck island"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/color-royale-battle-622331",
+      "keywords": [
+        "color royale battle"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "sheep royale",
+    "obby but youre tiny",
+    "turbo survivor",
+    "world word",
+    "zoo merge",
+    "obby ball",
+    "checkers with ai",
+    "brainrot rush evoliutsiia memov",
+    "block tide",
+    "cozy pantry",
+    "lucky blocks save squishies from zombies",
+    "neon rush",
+    "detective evelyn march hidden object",
+    "castle of wonders",
+    "musical journey ear trainer",
+    "ferma tri v riad",
+    "skreshchivanie dinozavrov",
+    "bento puzzles",
+    "sweet recipes",
+    "baryga simuliator perekupa",
+    "cute animals match 3",
+    "dig boom",
+    "angry office",
+    "craft clicker",
+    "posle vypuska",
+    "basement",
+    "outpost siege",
+    "stained glass streets match 3",
+    "sudoku ostrov",
+    "veselaia ferma main",
+    "dice hero",
+    "gus kliker",
+    "seashell merge tropical relax",
+    "box flipper",
+    "tide lanterns",
+    "checkers for adults reveal me",
+    "runy sudby",
+    "harvest farm",
+    "repair and recycle factory",
+    "puzzle plan",
+    "worm miner 3d",
+    "grandpas farm",
+    "fairytale backpack hero battles",
+    "shades of north",
+    "piatoe solntse",
+    "veselaia ferma",
+    "slaimoterapiia",
+    "combat helicopter storm front",
+    "im a seller cases pickups sales and chats",
+    "ugadai anime po muzyke",
+    "skanvordy krugozor",
+    "melon command",
+    "bolt workshop",
+    "honey hive",
+    "otomsti khomiaku",
+    "sharik v kletke",
+    "box of cats",
+    "craft island survival with shaders",
+    "truck island",
+    "color royale battle"
+  ]
+}
