@@ -1,0 +1,24 @@
+{
+  "site_id": "miniplay",
+  "date": "2026-12-25",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.miniplay.com/game/carx-drift-racing-2",
+      "keywords": [
+        "carx drift racing 2"
+      ]
+    },
+    {
+      "url": "https://www.miniplay.com/game/idle-prison-life-christmas-dash",
+      "keywords": [
+        "idle prison life christmas dash"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "carx drift racing 2",
+    "idle prison life christmas dash"
+  ]
+}

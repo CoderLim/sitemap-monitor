@@ -1,6 +1,6 @@
 {
   "site_id": "crazygames",
-  "fetched_at": "2026-12-24T21:08:03.255340+00:00",
+  "fetched_at": "2026-12-25T21:10:13.712607+00:00",
   "baseline": false,
   "urls": [
     {
@@ -253,6 +253,10 @@
     },
     {
       "url": "https://www.crazygames.com/sitemap/games/51",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/sitemap/games/52",
       "keywords": []
     },
     {
@@ -23726,6 +23730,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/spaceburst",
+      "keywords": [
+        "spaceburst"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/rodha-2-fra",
       "keywords": [
         "rodha 2 fra"
@@ -27662,6 +27672,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/pickaxe-pirates-clicker-adventure",
+      "keywords": [
+        "pickaxe pirates clicker adventure"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/bat-bonkers",
       "keywords": [
         "bat bonkers"
@@ -28211,6 +28227,12 @@
       "url": "https://www.crazygames.com/game/european-futsal-championship",
       "keywords": [
         "european futsal championship"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/extreme-car-driving-simulator-gdw",
+      "keywords": [
+        "extreme car driving simulator gdw"
       ]
     },
     {
@@ -29852,6 +29874,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/merge-heroes-lta",
+      "keywords": [
+        "merge heroes lta"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/bring-it-down-sandbox",
       "keywords": [
         "bring it down sandbox"
@@ -30122,6 +30150,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/giant-egg-idle",
+      "keywords": [
+        "giant egg idle"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/elemental-fusion-vkq",
       "keywords": [
         "elemental fusion vkq"
@@ -30176,6 +30210,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/caveman-spear-stone-age-adventure",
+      "keywords": [
+        "caveman spear stone age adventure"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/mega-droid-afu",
       "keywords": [
         "mega droid afu"
@@ -30221,6 +30261,12 @@
       "url": "https://www.crazygames.com/game/crazy-hangman",
       "keywords": [
         "crazy hangman"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/shake-a-soda",
+      "keywords": [
+        "shake a soda"
       ]
     },
     {
@@ -30476,6 +30522,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/delve-quest",
+      "keywords": [
+        "delve quest"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/stormcoil",
       "keywords": [
         "stormcoil"
@@ -30638,6 +30690,12 @@
       ]
     },
     {
+      "url": "https://www.crazygames.com/game/punch-the-walls-rxh",
+      "keywords": [
+        "punch the walls rxh"
+      ]
+    },
+    {
       "url": "https://www.crazygames.com/game/gas-station-67",
       "keywords": [
         "gas station 67"
@@ -30749,6 +30807,12 @@
       "url": "https://www.crazygames.com/game/escape-the-temple-of-kukulkan",
       "keywords": [
         "escape the temple of kukulkan"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/peloton-racing-tactical",
+      "keywords": [
+        "peloton racing tactical"
       ]
     },
     {

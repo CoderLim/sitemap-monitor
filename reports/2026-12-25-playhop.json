@@ -1,0 +1,931 @@
+{
+  "site_id": "playhop",
+  "date": "2026-12-25",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://playhop.com/app/crazy-vikings-life-435877",
+      "keywords": [
+        "crazy vikings life"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cosmos-run-509741",
+      "keywords": [
+        "cosmos run"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/geougadaika-opredeli-stranu-po-fotografii-511390",
+      "keywords": [
+        "geougadaika opredeli stranu po fotografii"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/brainrot-match-3-match-3-puzzle-520233",
+      "keywords": [
+        "brainrot match 3 match 3 puzzle"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/card-match-527964",
+      "keywords": [
+        "card match"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kafe-sladostei-soediniai-i-stroi-532089",
+      "keywords": [
+        "kafe sladostei soediniai i stroi"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/planet-defense-roguelike-535680",
+      "keywords": [
+        "planet defense roguelike"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cs2-skins-higher-or-lower-536609",
+      "keywords": [
+        "cs2 skins higher or lower"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/race-fear-539272",
+      "keywords": [
+        "race fear"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/orbo-542730",
+      "keywords": [
+        "orbo"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/open-surprise-egg-543736",
+      "keywords": [
+        "open surprise egg"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/shawarma-timing-547624",
+      "keywords": [
+        "shawarma timing"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/foam-and-fortune-car-wash-550649",
+      "keywords": [
+        "foam and fortune car wash"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/monument-crew-551818",
+      "keywords": [
+        "monument crew"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/2187-553558",
+      "keywords": []
+    },
+    {
+      "url": "https://playhop.com/app/sapper-scout-554474",
+      "keywords": [
+        "sapper scout"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kosmoshliuz-557030",
+      "keywords": [
+        "kosmoshliuz"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/slime-heroes-557770",
+      "keywords": [
+        "slime heroes"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/drysiasisia-uspokoi-drysiu-i-drysiapusiu-558190",
+      "keywords": [
+        "drysiasisia uspokoi drysiu i drysiapusiu"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/udarnye-vertolioty-ognennyi-shtorm-559724",
+      "keywords": [
+        "udarnye vertolioty ognennyi shtorm"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kubograd-3d-razberi-postroiku-560882",
+      "keywords": [
+        "kubograd 3d razberi postroiku"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fruit-shooter-561356",
+      "keywords": [
+        "fruit shooter"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/it-startup-simulator-from-garage-to-billions-563714",
+      "keywords": [
+        "it startup simulator from garage to billions"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/chroma-bubble-magic-563760",
+      "keywords": [
+        "chroma bubble magic"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/aquarium-of-surprises-565318",
+      "keywords": [
+        "aquarium of surprises"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/chess-lektor-566179",
+      "keywords": [
+        "chess lektor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/mow-the-planets-567358",
+      "keywords": [
+        "mow the planets"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/apple-grub-568087",
+      "keywords": [
+        "apple grub"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/shapes-from-blocks-568236",
+      "keywords": [
+        "shapes from blocks"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-princes-portrait-569312",
+      "keywords": [
+        "the princes portrait"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/robot-onslaught-569599",
+      "keywords": [
+        "robot onslaught"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/poimai-krolika-570763",
+      "keywords": [
+        "poimai krolika"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/moti-chef-570850",
+      "keywords": [
+        "moti chef"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/path-of-the-blade-572517",
+      "keywords": [
+        "path of the blade"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/school-witches-with-clicks-573087",
+      "keywords": [
+        "school witches with clicks"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/jelly-bunch-575745",
+      "keywords": [
+        "jelly bunch"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/crystal-frontier-577012",
+      "keywords": [
+        "crystal frontier"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bananini-kliker-577453",
+      "keywords": [
+        "bananini kliker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/zombie-arena-581078",
+      "keywords": [
+        "zombie arena"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-ravenhall-case-581103",
+      "keywords": [
+        "the ravenhall case"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/carnival-shoot-581319",
+      "keywords": [
+        "carnival shoot"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/my-army-clicker-582506",
+      "keywords": [
+        "my army clicker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/sparky-island-582744",
+      "keywords": [
+        "sparky island"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bulldoku-583528",
+      "keywords": [
+        "bulldoku"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/black-water-584721",
+      "keywords": [
+        "black water"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/twist-and-match-585426",
+      "keywords": [
+        "twist and match"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kosmokot-zviozdnyi-kliker-585480",
+      "keywords": [
+        "kosmokot zviozdnyi kliker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-king-of-auction-585988",
+      "keywords": [
+        "the king of auction"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-unclean-path-586072",
+      "keywords": [
+        "the unclean path"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/stackburst-586304",
+      "keywords": [
+        "stackburst"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cosmoburger-orbital-kitchen-587733",
+      "keywords": [
+        "cosmoburger orbital kitchen"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/four-in-a-row-588698",
+      "keywords": [
+        "four in a row"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/zumomaniia-589464",
+      "keywords": [
+        "zumomaniia"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/pazl-cheremsha-i-brdyshch-589688",
+      "keywords": [
+        "pazl cheremsha i brdyshch"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/cat-defenders-tower-defense-590606",
+      "keywords": [
+        "cat defenders tower defense"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/s-nulia-biznes-imperiia-590771",
+      "keywords": [
+        "s nulia biznes imperiia"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/parcel-jam-591378",
+      "keywords": [
+        "parcel jam"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/hexbloom-591512",
+      "keywords": [
+        "hexbloom"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/riftblade-591781",
+      "keywords": [
+        "riftblade"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/moishchik-okon-592104",
+      "keywords": [
+        "moishchik okon"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/elements-clash-592305",
+      "keywords": [
+        "elements clash"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/uiutnaia-uborka-593432",
+      "keywords": [
+        "uiutnaia uborka"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/hedgehogs-prickly-logic-593460",
+      "keywords": [
+        "hedgehogs prickly logic"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/zashchita-bashni-poslednii-rubezh-594159",
+      "keywords": [
+        "zashchita bashni poslednii rubezh"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/usadba-solnechnykh-kholmov-594229",
+      "keywords": [
+        "usadba solnechnykh kholmov"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/slime-clicker-594468",
+      "keywords": [
+        "slime clicker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/find-the-mate-595544",
+      "keywords": [
+        "find the mate"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/trash-upgrader-597562",
+      "keywords": [
+        "trash upgrader"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/spark-power-the-grid-597958",
+      "keywords": [
+        "spark power the grid"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/reaction-test-598611",
+      "keywords": [
+        "reaction test"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/muravi-mozaika-598752",
+      "keywords": [
+        "muravi mozaika"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/mechanismus-workshop-598899",
+      "keywords": [
+        "mechanismus workshop"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bastion-599081",
+      "keywords": [
+        "bastion"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-wrong-side-of-riverdell-a-very-strange-puzzle-599313",
+      "keywords": [
+        "the wrong side of riverdell a very strange puzzle"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/tasty-corner-599498",
+      "keywords": [
+        "tasty corner"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/big-bang-599568",
+      "keywords": [
+        "big bang"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/8-ball-pool-and-russian-billiards-600532",
+      "keywords": [
+        "8 ball pool and russian billiards"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/golubinaia-artilleriia-601617",
+      "keywords": [
+        "golubinaia artilleriia"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/dont-wake-the-house-spirit-602280",
+      "keywords": [
+        "dont wake the house spirit"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/keyisland-letter-hunt-602946",
+      "keywords": [
+        "keyisland letter hunt"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/polnyi-otryv-603204",
+      "keywords": [
+        "polnyi otryv"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kingdom-frontiers-604022",
+      "keywords": [
+        "kingdom frontiers"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/zvezdnyi-istrebitel-proekt-kh01-607475",
+      "keywords": [
+        "zvezdnyi istrebitel proekt kh01"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/the-empire-of-cases-609169",
+      "keywords": [
+        "the empire of cases"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/slovo-v-slovo-610456",
+      "keywords": [
+        "slovo v slovo"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/puzyrchatyi-uluchshatel-611719",
+      "keywords": [
+        "puzyrchatyi uluchshatel"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/luchnik-protiv-zombi-612397",
+      "keywords": [
+        "luchnik protiv zombi"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/clipmaker-become-popular-612586",
+      "keywords": [
+        "clipmaker become popular"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/bystro-pechatai-613210",
+      "keywords": [
+        "bystro pechatai"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fruktovyi-vsplesk-614483",
+      "keywords": [
+        "fruktovyi vsplesk"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/polka-za-polkoi-614554",
+      "keywords": [
+        "polka za polkoi"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/arrow-jam-614790",
+      "keywords": [
+        "arrow jam"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/arrows-of-the-fallen-kingdom-614850",
+      "keywords": [
+        "arrows of the fallen kingdom"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/color-shift-maze-614948",
+      "keywords": [
+        "color shift maze"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/paintomet-615712",
+      "keywords": [
+        "paintomet"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/mine-rush-616086",
+      "keywords": [
+        "mine rush"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/ufo-big-catch-616124",
+      "keywords": [
+        "ufo big catch"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/wanderers-path-idle-rpg-616148",
+      "keywords": [
+        "wanderers path idle rpg"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/drift-krutye-virazhi-616386",
+      "keywords": [
+        "drift krutye virazhi"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/lighthouse-logic-616543",
+      "keywords": [
+        "lighthouse logic"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/fantasy-workshop-617001",
+      "keywords": [
+        "fantasy workshop"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/blox-stars-3d-617330",
+      "keywords": [
+        "blox stars 3d"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/begushchii-utenok-617339",
+      "keywords": [
+        "begushchii utenok"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/1-forge-craft-the-legend-617854",
+      "keywords": [
+        "1 forge craft the legend"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/overtake-the-truck-618273",
+      "keywords": [
+        "overtake the truck"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/save-the-tails-618388",
+      "keywords": [
+        "save the tails"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/neon-survivor-618746",
+      "keywords": [
+        "neon survivor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/park-the-truck-master-trucker-619089",
+      "keywords": [
+        "park the truck master trucker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/happy-forest-619205",
+      "keywords": [
+        "happy forest"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/clean-business-car-wash-idle-619240",
+      "keywords": [
+        "clean business car wash idle"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/shelves-and-petals-619376",
+      "keywords": [
+        "shelves and petals"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/ping-pong-retro-619965",
+      "keywords": [
+        "ping pong retro"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/splash-invaders-620706",
+      "keywords": [
+        "splash invaders"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/sweet-bolts-620782",
+      "keywords": [
+        "sweet bolts"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kosmo-krossvord-620843",
+      "keywords": [
+        "kosmo krossvord"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/my-shop-shelf-by-shelf-621128",
+      "keywords": [
+        "my shop shelf by shelf"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/pekarnia-zveriat-kliker-622256",
+      "keywords": [
+        "pekarnia zveriat kliker"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/orbital-ram-622386",
+      "keywords": [
+        "orbital ram"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/moon-post-622521",
+      "keywords": [
+        "moon post"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/witchy-622808",
+      "keywords": [
+        "witchy"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/anime-blogger-dress-up-622893",
+      "keywords": [
+        "anime blogger dress up"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/haywire-all-at-once-623345",
+      "keywords": [
+        "haywire all at once"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/shawarma-kiosk-simulator-624259",
+      "keywords": [
+        "shawarma kiosk simulator"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/kharon-624390",
+      "keywords": [
+        "kharon"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/block-garden-624890",
+      "keywords": [
+        "block garden"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/neon-dash-625083",
+      "keywords": [
+        "neon dash"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/astrovektor-625277",
+      "keywords": [
+        "astrovektor"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/blocks-cozy-garden-625791",
+      "keywords": [
+        "blocks cozy garden"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/odin-sled-625951",
+      "keywords": [
+        "odin sled"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/slow-and-throw-neon-knives-631479",
+      "keywords": [
+        "slow and throw neon knives"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/black-rain-survival-657188",
+      "keywords": [
+        "black rain survival"
+      ]
+    },
+    {
+      "url": "https://playhop.com/app/white-trail-671822",
+      "keywords": [
+        "white trail"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "crazy vikings life",
+    "cosmos run",
+    "geougadaika opredeli stranu po fotografii",
+    "brainrot match 3 match 3 puzzle",
+    "card match",
+    "kafe sladostei soediniai i stroi",
+    "planet defense roguelike",
+    "cs2 skins higher or lower",
+    "race fear",
+    "orbo",
+    "open surprise egg",
+    "shawarma timing",
+    "foam and fortune car wash",
+    "monument crew",
+    "sapper scout",
+    "kosmoshliuz",
+    "slime heroes",
+    "drysiasisia uspokoi drysiu i drysiapusiu",
+    "udarnye vertolioty ognennyi shtorm",
+    "kubograd 3d razberi postroiku",
+    "fruit shooter",
+    "it startup simulator from garage to billions",
+    "chroma bubble magic",
+    "aquarium of surprises",
+    "chess lektor",
+    "mow the planets",
+    "apple grub",
+    "shapes from blocks",
+    "the princes portrait",
+    "robot onslaught",
+    "poimai krolika",
+    "moti chef",
+    "path of the blade",
+    "school witches with clicks",
+    "jelly bunch",
+    "crystal frontier",
+    "bananini kliker",
+    "zombie arena",
+    "the ravenhall case",
+    "carnival shoot",
+    "my army clicker",
+    "sparky island",
+    "bulldoku",
+    "black water",
+    "twist and match",
+    "kosmokot zviozdnyi kliker",
+    "the king of auction",
+    "the unclean path",
+    "stackburst",
+    "cosmoburger orbital kitchen",
+    "four in a row",
+    "zumomaniia",
+    "pazl cheremsha i brdyshch",
+    "cat defenders tower defense",
+    "s nulia biznes imperiia",
+    "parcel jam",
+    "hexbloom",
+    "riftblade",
+    "moishchik okon",
+    "elements clash",
+    "uiutnaia uborka",
+    "hedgehogs prickly logic",
+    "zashchita bashni poslednii rubezh",
+    "usadba solnechnykh kholmov",
+    "slime clicker",
+    "find the mate",
+    "trash upgrader",
+    "spark power the grid",
+    "reaction test",
+    "muravi mozaika",
+    "mechanismus workshop",
+    "bastion",
+    "the wrong side of riverdell a very strange puzzle",
+    "tasty corner",
+    "big bang",
+    "8 ball pool and russian billiards",
+    "golubinaia artilleriia",
+    "dont wake the house spirit",
+    "keyisland letter hunt",
+    "polnyi otryv",
+    "kingdom frontiers",
+    "zvezdnyi istrebitel proekt kh01",
+    "the empire of cases",
+    "slovo v slovo",
+    "puzyrchatyi uluchshatel",
+    "luchnik protiv zombi",
+    "clipmaker become popular",
+    "bystro pechatai",
+    "fruktovyi vsplesk",
+    "polka za polkoi",
+    "arrow jam",
+    "arrows of the fallen kingdom",
+    "color shift maze",
+    "paintomet",
+    "mine rush",
+    "ufo big catch",
+    "wanderers path idle rpg",
+    "drift krutye virazhi",
+    "lighthouse logic",
+    "fantasy workshop",
+    "blox stars 3d",
+    "begushchii utenok",
+    "1 forge craft the legend",
+    "overtake the truck",
+    "save the tails",
+    "neon survivor",
+    "park the truck master trucker",
+    "happy forest",
+    "clean business car wash idle",
+    "shelves and petals",
+    "ping pong retro",
+    "splash invaders",
+    "sweet bolts",
+    "kosmo krossvord",
+    "my shop shelf by shelf",
+    "pekarnia zveriat kliker",
+    "orbital ram",
+    "moon post",
+    "witchy",
+    "anime blogger dress up",
+    "haywire all at once",
+    "shawarma kiosk simulator",
+    "kharon",
+    "block garden",
+    "neon dash",
+    "astrovektor",
+    "blocks cozy garden",
+    "odin sled",
+    "slow and throw neon knives",
+    "black rain survival",
+    "white trail"
+  ]
+}

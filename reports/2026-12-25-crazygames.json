@@ -1,0 +1,84 @@
+{
+  "site_id": "crazygames",
+  "date": "2026-12-25",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://www.crazygames.com/sitemap/games/52",
+      "keywords": []
+    },
+    {
+      "url": "https://www.crazygames.com/game/spaceburst",
+      "keywords": [
+        "spaceburst"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/pickaxe-pirates-clicker-adventure",
+      "keywords": [
+        "pickaxe pirates clicker adventure"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/extreme-car-driving-simulator-gdw",
+      "keywords": [
+        "extreme car driving simulator gdw"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/merge-heroes-lta",
+      "keywords": [
+        "merge heroes lta"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/giant-egg-idle",
+      "keywords": [
+        "giant egg idle"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/caveman-spear-stone-age-adventure",
+      "keywords": [
+        "caveman spear stone age adventure"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/shake-a-soda",
+      "keywords": [
+        "shake a soda"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/delve-quest",
+      "keywords": [
+        "delve quest"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/punch-the-walls-rxh",
+      "keywords": [
+        "punch the walls rxh"
+      ]
+    },
+    {
+      "url": "https://www.crazygames.com/game/peloton-racing-tactical",
+      "keywords": [
+        "peloton racing tactical"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "spaceburst",
+    "pickaxe pirates clicker adventure",
+    "extreme car driving simulator gdw",
+    "merge heroes lta",
+    "giant egg idle",
+    "caveman spear stone age adventure",
+    "shake a soda",
+    "delve quest",
+    "punch the walls rxh",
+    "peloton racing tactical"
+  ]
+}

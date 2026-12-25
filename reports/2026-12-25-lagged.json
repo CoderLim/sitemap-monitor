@@ -1,0 +1,31 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-25",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/sleigh-jam--christmas",
+      "keywords": [
+        "sleigh jam christmas"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/christmas-magic",
+      "keywords": [
+        "christmas magic"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/tint-tap",
+      "keywords": [
+        "tint tap"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "sleigh jam christmas",
+    "christmas magic",
+    "tint tap"
+  ]
+}
