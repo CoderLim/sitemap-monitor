@@ -1,0 +1,59 @@
+{
+  "site_id": "lagged",
+  "date": "2026-12-26",
+  "error": null,
+  "is_baseline": false,
+  "new_urls": [
+    {
+      "url": "https://lagged.com/en/g/obby-parkour-prison-escape",
+      "keywords": [
+        "obby parkour prison escape"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/ultimate-hole-digging-simulator",
+      "keywords": [
+        "ultimate hole digging simulator"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/jelly-sandbox-playground",
+      "keywords": [
+        "jelly sandbox playground"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/splinter-kick",
+      "keywords": [
+        "splinter kick"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/bestie-sleepover-party",
+      "keywords": [
+        "bestie sleepover party"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/jelly-funny-celebrity",
+      "keywords": [
+        "jelly funny celebrity"
+      ]
+    },
+    {
+      "url": "https://lagged.com/en/g/snowbound",
+      "keywords": [
+        "snowbound"
+      ]
+    }
+  ],
+  "new_keywords": [
+    "obby parkour prison escape",
+    "ultimate hole digging simulator",
+    "jelly sandbox playground",
+    "splinter kick",
+    "bestie sleepover party",
+    "jelly funny celebrity",
+    "snowbound"
+  ]
+}
